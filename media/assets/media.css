@@ -143,6 +143,19 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);bac
 .pnav a:hover{border-color:var(--head)}
 .pnav a.on{background:var(--head);border-color:var(--head);color:#fff}
 .count{font-size:.8rem;color:var(--ink-faint);margin-bottom:.4em}
+.allidx .all-sec{margin:2em 0 0}
+.allidx h2{font-size:1.15rem;line-height:1.5;margin:0 0 .5em;padding:.45em .7em;background:var(--surface-3);border-left:4px solid var(--head);color:var(--head)}
+.allidx h2 a{color:var(--head)}
+.allidx h2 a:hover{text-decoration:underline}
+.allidx h2 .count{margin:0 0 0 .6em;font-weight:400}
+.allidx .all-lead{color:#454e59;font-size:.92rem;margin:0 0 .6em}
+.all-series{list-style:none;margin:0 0 1em;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem}
+.all-series a{color:var(--head);text-decoration:underline}
+.all-series .count{margin:0 0 0 .3em}
+.all-list{margin:0;padding:0 0 0 1.3em;font-size:.94rem;line-height:1.7}
+.all-list li{margin:.15em 0}
+.all-list a{color:var(--head)}
+.all-list a:hover{text-decoration:underline}
 .pager{display:flex;flex-wrap:wrap;gap:7px;margin-top:30px;font-size:.85rem}
 .pager a,.pager span{padding:6px 12px;border-radius:6px;border:1px solid var(--line-strong);background:#fff}
 .pager span.on{background:var(--head);border-color:var(--head);color:#fff}

@@ -311,7 +311,8 @@ function foot() {
       </div>
       <div class="foot-links">
         <a href="/">求人広告代理店について</a>
-        <a href="/media/">記事一覧</a>
+        <a href="/media/">記事トップ</a>
+        <a href="/media/all/">記事一覧</a>
         ${PILLARS.map(p => `<a href="/media/${p.key}/">${esc(p.name)}</a>`).join('\n        ')}
         <a href="${escAttr(entryHref('media-footer'))}" data-cta="footer">お問い合わせ</a>
         <a href="https://www.agent-best.net/" target="_blank" rel="noopener">運営会社</a>
@@ -734,7 +735,7 @@ function topHtml(all, byPillar, page1, pages) {
       <h1>採用メディア</h1>
       <p class="mhero__lead">求人媒体の選び方と、申し込んだあとの運用を<strong>${all.length.toLocaleString()}本</strong>の記事で解説しています。OfferBox・Wantedly・ワンキャリア・Green・Infraの使いこなしから、業界・職種・規模ごとの媒体の選び方（媒体比較${byPillar.hikaku.length}本）まで。新卒・中途・インターンの求人媒体を扱う求人広告代理店の立場で、採用担当者が実務で判断に使える形にまとめています。</p>
       <nav class="jump" aria-label="記事の探し方">
-        <a href="#pickup">ピックアップ</a><a href="#latest">新着記事</a><a href="#worry">悩みから探す</a><a href="#industry">業界から探す</a><a href="#job">職種から探す</a><a href="#size">規模から探す</a><a href="#pillar">媒体から探す</a><a href="#tag">タグから探す</a>
+        <a href="#pickup">ピックアップ</a><a href="#latest">新着記事</a><a href="#worry">悩みから探す</a><a href="#industry">業界から探す</a><a href="#job">職種から探す</a><a href="#size">規模から探す</a><a href="#pillar">媒体から探す</a><a href="#tag">タグから探す</a><a href="/media/all/">記事一覧</a>
       </nav>
       <aside class="cta-inline">
         <p>読んでも決めきれないときは、採りたい職種・人数・時期から取り扱い媒体を横並びで比較します（${TRUST.slice(0, 3).map(esc).join('・')}）。</p>
@@ -786,6 +787,12 @@ function topHtml(all, byPillar, page1, pages) {
       <p class="more"><a href="/media/tag/">すべてのタグを見る（${LIVE_TAGS.size}タグ）→</a></p>
     </section>
 
+    <section class="msec" id="all">
+      <h2>記事一覧</h2>
+      <p class="msec__note">すべての記事（${all.length.toLocaleString()}本）を、媒体・シリーズごとにタイトルだけで並べています。</p>
+      <p class="more"><a href="/media/all/">記事一覧（すべての記事）を見る →</a></p>
+    </section>
+
     ${ctaBand('hikaku', 'media-top-mid')}
 
     ${ctaBand('knowhow', 'media-top-end')}
@@ -809,6 +816,53 @@ function topHtml(all, byPillar, page1, pages) {
   </aside>
   </div>
   </div>
+</main>` + foot();
+}
+/* ---------- 記事一覧（すべての記事）2026-11-29 ----------
+ * どのページからも2〜3クリックで全記事に届くように、フッターの「記事一覧」→ /media/all/ → 柱ごとの一覧 → 記事。
+ * 1ページのリンクが1,200本を超えるので、/media/all/（柱とシリーズの目次）＋柱ごとの /media/all/<柱>/ に分ける。
+ * 柱の中はシリーズ見出し（記事数の多い順）、シリーズの中は新しい順。画像なしのタイトルだけ。 */
+function seriesGroups(list) {
+  const m = new Map();
+  list.forEach(a => { const k = a.series || 'その他'; if (!m.has(k)) m.set(k, []); m.get(k).push(a); });
+  return [...m].sort((x, y) => y[1].length - x[1].length || x[0].localeCompare(y[0], 'ja'));
+}
+function allIndexHtml(all, byPillar) {
+  return head({ title: '記事一覧（すべての記事）｜求人広告代理店エージェントベスト',
+    desc: `採用メディアのすべての記事（${all.length.toLocaleString()}本）の一覧です。OfferBox・Wantedly・ワンキャリア・媒体比較・Green・Infra・採用ノウハウの柱ごと、シリーズごとに並べています。`,
+    url: '/media/all/', navCta: entryHref('media-all'), image: topImg() })
+    + crumbs([{ name: 'ホーム', url: '/' }, { name: '記事', url: '/media/' }, { name: '記事一覧' }])
+    + `<main class="wrap listing allidx">
+  <h1>記事一覧（すべての記事）</h1>
+  <p class="lead">採用メディアのすべての記事（${all.length.toLocaleString()}本）を、柱（媒体・テーマ）ごとにタイトルだけで並べています。柱を選ぶと、シリーズごとの記事一覧が開きます。</p>
+  ${PILLARS.map(p => {
+    const list = byPillar[p.key] || [];
+    return `<section class="all-sec">
+    <h2><a href="/media/all/${p.key}/">${esc(p.name)}の記事一覧</a><span class="count">${list.length}本</span></h2>
+    <p class="all-lead">${esc(p.lead)}</p>
+    <ul class="all-series">${seriesGroups(list).map(([sr, xs], i) => `<li><a href="/media/all/${p.key}/#s${i + 1}">${esc(sr)}</a><span class="count">${xs.length}</span></li>`).join('')}</ul>
+  </section>`;
+  }).join('\n  ')}
+  ${ctaBand('hikaku', 'media-all')}
+</main>` + foot();
+}
+function allPillarHtml(p, list) {
+  const groups = seriesGroups(list);
+  return head({ title: `${p.name}の記事一覧（すべての記事）｜求人広告代理店エージェントベスト`,
+    desc: `${p.name}のすべての記事（${list.length}本）をシリーズごとに並べた一覧です。${p.lead}`,
+    url: `/media/all/${p.key}/`, navCta: entryHref('media-all-' + p.key), image: topImg() })
+    + crumbs([{ name: 'ホーム', url: '/' }, { name: '記事', url: '/media/' }, { name: '記事一覧', url: '/media/all/' }, { name: p.name }])
+    + `<main class="wrap listing allidx">
+  <h1>${esc(p.name)}の記事一覧（すべての記事）</h1>
+  <p class="lead">${esc(p.lead)}（${list.length}本。シリーズごとに新しい順）</p>
+  <nav class="pnav">${PILLARS.map(q => `<a href="/media/all/${q.key}/"${q.key === p.key ? ' class="on"' : ''}>${esc(q.name)}</a>`).join('')}</nav>
+  <ul class="all-series">${groups.map(([sr, xs], i) => `<li><a href="#s${i + 1}">${esc(sr)}</a><span class="count">${xs.length}</span></li>`).join('')}</ul>
+  ${groups.map(([sr, xs], i) => `<section class="all-sec" id="s${i + 1}">
+    <h2>${esc(sr)}<span class="count">${xs.length}本</span></h2>
+    <ul class="all-list">${xs.map(a => `<li><a href="/media/${esc(a.slug)}/">${esc(shortTitle(a.title))}</a></li>`).join('')}</ul>
+  </section>`).join('\n  ')}
+  <p class="more"><a href="/media/all/">← 記事一覧（すべての柱）へ</a>　<a href="/media/${p.key}/">${esc(p.name)}の新着記事へ →</a></p>
+  ${ctaBand(p.key, 'media-all-' + p.key)}
 </main>` + foot();
 }
 function pillarNav(active) {
@@ -962,6 +1016,19 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);bac
 .pnav a:hover{border-color:var(--head)}
 .pnav a.on{background:var(--head);border-color:var(--head);color:#fff}
 .count{font-size:.8rem;color:var(--ink-faint);margin-bottom:.4em}
+.allidx .all-sec{margin:2em 0 0}
+.allidx h2{font-size:1.15rem;line-height:1.5;margin:0 0 .5em;padding:.45em .7em;background:var(--surface-3);border-left:4px solid var(--head);color:var(--head)}
+.allidx h2 a{color:var(--head)}
+.allidx h2 a:hover{text-decoration:underline}
+.allidx h2 .count{margin:0 0 0 .6em;font-weight:400}
+.allidx .all-lead{color:#454e59;font-size:.92rem;margin:0 0 .6em}
+.all-series{list-style:none;margin:0 0 1em;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem}
+.all-series a{color:var(--head);text-decoration:underline}
+.all-series .count{margin:0 0 0 .3em}
+.all-list{margin:0;padding:0 0 0 1.3em;font-size:.94rem;line-height:1.7}
+.all-list li{margin:.15em 0}
+.all-list a{color:var(--head)}
+.all-list a:hover{text-decoration:underline}
 .pager{display:flex;flex-wrap:wrap;gap:7px;margin-top:30px;font-size:.85rem}
 .pager a,.pager span{padding:6px 12px;border-radius:6px;border:1px solid var(--line-strong);background:#fff}
 .pager span.on{background:var(--head);border-color:var(--head);color:#fff}
@@ -1324,6 +1391,9 @@ function main() {
     }));
   }
 
+  w('all/index.html', allIndexHtml(all, byPillar));
+  PILLARS.forEach(p => w(`all/${p.key}/index.html`, allPillarHtml(p, byPillar[p.key])));
+
   w('tag/index.html', tagIndexHtml());
   for (const [t, list] of LIVE_TAGS) {
     const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
@@ -1352,7 +1422,7 @@ function main() {
   fs.writeFileSync(path.join(DIR, 'tools', 'eyecatch', 'og-specs.json'),
     JSON.stringify(OG_SPECS.filter(x => !seenOg.has(x.name) && seenOg.add(x.name)), null, 1), 'utf8');
 
-  const urls = ['/', '/wantedly/', '/media/', '/media/tag/'].concat([...LIVE_TAGS.keys()].map(tagUrl)).concat(PILLARS.map(p => `/media/${p.key}/`)).concat(all.map(a => `/media/${a.slug}/`));
+  const urls = ['/', '/wantedly/', '/media/', '/media/all/'].concat(PILLARS.map(p => `/media/all/${p.key}/`)).concat(['/media/tag/']).concat([...LIVE_TAGS.keys()].map(tagUrl)).concat(PILLARS.map(p => `/media/${p.key}/`)).concat(all.map(a => `/media/${a.slug}/`));
   fs.writeFileSync(path.join(DIR, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
     + urls.map(u => {
