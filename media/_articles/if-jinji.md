@@ -34,6 +34,10 @@ sources:
 
 採用業務を学生に任せるときは、仕事を三つに分けて考えると整理しやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **学生に任せやすい仕事**
 
 - 面接や面談の日程調整の連絡

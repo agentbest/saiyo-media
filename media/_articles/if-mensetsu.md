@@ -79,6 +79,10 @@ sources:
 
 長期インターンの面接は、30分から45分程度で組むことが多いです。目安の配分は次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 時間の目安 | 内容 | 担当 |
 |---|---|---|
 | 最初の数分 | 自己紹介と、面接の流れの説明 | 人事 |

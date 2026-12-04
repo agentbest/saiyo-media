@@ -23,6 +23,10 @@ sources:
 
 出勤日数が少ないと感じるとき、まず次のどれに当たるかを確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **最初から少ない**：受け入れた時点から、会社の期待より出勤が少ない
 - **途中から減った**：最初は予定どおり来ていたが、ある時期から減った
 - **予定は守っているが、会社の期待と合わない**：約束した日数は来ているが、現場はもっと来てほしいと感じている

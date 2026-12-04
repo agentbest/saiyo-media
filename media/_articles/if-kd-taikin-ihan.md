@@ -73,6 +73,10 @@ sources:
 
 長期インターン生の労働時間を考えるときは、学業との兼ね合いも外せません。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **試験期間やレポートの時期**：勤務を減らす、休むなどの扱いを先に決めておく
 - **時間をずらした勤務**：授業の合間や夜に働く場合、記録と休憩の扱いを決めておく
 - **在学中であることへの配慮**：学生の就業については、配慮を求める指針もあります

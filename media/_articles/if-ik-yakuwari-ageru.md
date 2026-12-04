@@ -35,6 +35,10 @@ sources:
 
 次の二つがそろったら、任せる仕事を広げる時期です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **いまの仕事を確認なしで回せている**：社員の確認を受けずに出しても、手直しがほとんど要らない。手順を自分で説明できる
 2. **詰まったときに自分から相談できる**：分からないことを抱え込まず、早い段階で聞きに来る。何が分からないかを言葉にできる
 

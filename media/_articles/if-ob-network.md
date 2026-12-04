@@ -23,6 +23,10 @@ sources:
 
 長期インターンの卒業生が、その後の採用に関わる形は、おおむね次の4つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/completion.jpg" alt="学生が最終出勤日にノートをかばんにしまう様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 形 | 内容 |
 |---|---|
 | 紹介 | 大学の後輩や友人に、自社の長期インターンや新卒採用を勧める |

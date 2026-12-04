@@ -25,6 +25,10 @@ sources:
 
 一人のインターン生を受け入れるとき、指導役は本人と一対一で向き合います。質問への対応も、仕事の確認も、振り返りも、すべて指導役と本人の間で完結します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 複数名を受け入れると、次のような変化が起こります。
 
 - **質問が重なる**：同じような質問が、別々のインターン生から何度も来る

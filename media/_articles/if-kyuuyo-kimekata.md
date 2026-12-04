@@ -23,6 +23,10 @@ sources:
 
 給与の決め方に迷っている会社では、次のような問題が起きていることがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-agreement.jpg" alt="机の上に置かれた契約書とペン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **応募が少ない**：給与の条件が、比べられる他の募集の中で目立たない
 - **応募はあるが、仕事との釣り合いがとれていない**：任せたい仕事に対して給与が低い、または高い
 - **長く働いても給与が変わらない**：昇給の仕組みがなく、続ける理由が薄れる

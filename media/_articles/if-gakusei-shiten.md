@@ -85,6 +85,10 @@ sources:
 
 学生の見ているところを、会社の打ち手に置き換えると次のようになります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **原稿で応える**：仕事内容の具体さ、勤務条件の下限と例外、時給の考え方、担当社員の紹介、選考の流れ
 - **面接で応える**：任せる業務の正直な説明、時間の確認、続けられなくなったときの相談の仕方
 - **受け入れで応える**：初日の段取り、担当社員の決定、最初の1か月の業務

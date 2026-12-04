@@ -23,6 +23,10 @@ sources:
 
 まず、二つの場を分けて考えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **本人の評価**：本人の成果と成長を見て、本人に返す。昇給や任せる仕事の判断につながる
 - **育成の振り返り**：会社の受け入れ方を見て、社内で共有する。次の受け入れの型を直す
 

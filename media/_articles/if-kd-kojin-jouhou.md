@@ -23,6 +23,10 @@ sources:
 
 最初に、起きたことを事実として整理します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/information-access.jpg" alt="情報へのアクセス制限を示す鍵のマークが表示されたパソコン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **誰の情報か**：インターン生本人の情報か、顧客・取引先・他の社員の情報か
 - **どこで扱われたか**：社内の共有フォルダ、個人の端末、チャット、紙の書類
 - **何が起きたか**：見せてはいけない人に見えた、持ち出された、置き忘れた、聞かれて答えられなかった

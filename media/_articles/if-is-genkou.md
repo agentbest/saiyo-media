@@ -35,6 +35,10 @@ sources:
 
 インサイドセールスのタイトルは、職種名だけでなく、連絡する相手と学生の始め方を入れます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **避けたい例**：「テレアポ・インサイドセールスのインターン募集」
 - **書き直した例**：「資料請求をした企業への連絡が中心｜メール対応から始めるインサイドセールス」
 

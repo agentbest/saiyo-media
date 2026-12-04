@@ -23,6 +23,10 @@ sources:
 
 機密情報の扱いで起きる困りごとは、二つの方向に分かれます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/information-access.jpg" alt="情報へのアクセス制限を示す鍵のマークが表示されたパソコン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **見せすぎで起きること**
 
 - 任せた仕事に関係のない社内の資料まで、インターン生が開ける状態になっている

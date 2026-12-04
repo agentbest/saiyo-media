@@ -21,6 +21,10 @@ sources:
 
 新規事業の仕事は、既存の事業の仕事と比べて次の特徴があります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/business-planning.jpg" alt="学生と社員が事業計画の資料を見ながら話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **やるべきことが決まっていない**：何を検証するかを、検証しながら決めていく
 - **方向が変わる**：顧客の反応を見て、狙う顧客や商品を変える
 - **成果が見えにくい**：売上が立つまでに時間がかかる

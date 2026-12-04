@@ -23,6 +23,10 @@ sources:
 
 断りの連絡を受けたら、反応する前に次の点を確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **決定なのか、迷っているのか**：すでに他社の内定を承諾しているのか、まだ比べている段階なのか
 - **インターンを続けるつもりか**：卒業まで勤務を続けたいのか、就職活動の終わりを区切りに辞めたいのか
 - **誰に伝えているか**：担当社員だけに伝えたのか、現場の社員も知っているのか

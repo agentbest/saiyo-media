@@ -23,6 +23,10 @@ sources:
 
 昇給の基準を作る前に、会社として「何に対して給与を上げるのか」を決めます。考え方は主に次の三つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-agreement.jpg" alt="机の上に置かれた契約書とペン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **任せる範囲**：確認なしで任せられる仕事が増えた、扱う仕事の難しさが上がった
 - **成果**：決めた目標に届いた、仕事の質が上がった
 - **継続**：一定の期間続けて、職場に欠かせない存在になった

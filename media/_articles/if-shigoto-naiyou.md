@@ -37,6 +37,10 @@ sources:
 
 仕事内容を書くときは、期間で区切ると具体的になります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **最初の2週間**：研修や同席、見て覚えること。誰に教わるか
 2. **1か月目**：一人でできるようになる業務。まだ確認を受けながら進める範囲
 3. **3か月目以降**：自分で判断して進める業務。数字や成果物を持つ範囲

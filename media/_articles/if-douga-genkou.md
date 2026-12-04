@@ -32,6 +32,10 @@ sources:
 
 ## 欄ごとに書くこと
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### タイトル
 
 「動画編集インターン」の後に、動画の種類と出す先を書きます。「動画クリエイター募集」より、「自社サービスの紹介動画の編集。SNS向けの短い動画が中心」のほうが、学生は一行で仕事を想像できます。タイトルの組み立て方は[Infraの求人タイトルの付け方](/media/if-title/)が参考になります。

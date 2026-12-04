@@ -23,6 +23,10 @@ sources:
 
 長期インターンの受け入れで、労務の面から起きやすい問題には次のようなものがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-agreement.jpg" alt="机の上に置かれた契約書とペン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **契約の内容が曖昧**：勤務日数や時間、給与、業務内容が書面で決まっていない
 - **勤務時間が記録されていない**：何時間働いたかが分からず、給与の計算や上限の管理ができない
 - **勤務時間の外の仕事**：チャットでの連絡や、自宅での作業が勤務時間として扱われていない

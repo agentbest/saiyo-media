@@ -33,6 +33,10 @@ sources:
 
 最初の週は、会社の商品とお客様、そして担当する数字を知る週です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 商品の説明資料と、お客様の事例を読む
 - 担当社員から、マーケティングの仕事が会社の売上のどこにつながっているかを聞く
 - 担当する領域で毎週見る数字の一覧を渡し、それぞれの意味を一緒に確かめる

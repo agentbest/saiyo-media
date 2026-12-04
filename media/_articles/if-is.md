@@ -25,6 +25,10 @@ sources:
 
 インサイドセールスの求人を見た学生が感じやすい不安は、次のようなものです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/customer-support.jpg" alt="担当者がヘッドセットとノートパソコンを使って顧客対応する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **電話が怖い**：知らない人に電話をかけた経験がほとんどない。断られるのがつらい
 - **単調そう**：同じことを繰り返すだけで、何も身につかないのでは
 - **数字に追われそう**：架電の件数や商談の数でノルマを課されるのでは

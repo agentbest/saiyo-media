@@ -21,6 +21,10 @@ sources:
 
 語学を生かす長期インターンに応募してくる学生は、背景がさまざまです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/international-work.jpg" alt="担当者が地球儀の近くでオンラインの会話をする様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **留学から戻った学生**：現地で身につけた語学を使い続けたい
 - **外国語を専攻する学生**：学んだ言葉を仕事で試したい
 - **帰国子女**：幼いころから外国語に触れてきた

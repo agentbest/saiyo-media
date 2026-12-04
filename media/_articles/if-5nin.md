@@ -50,6 +50,10 @@ sources:
 
 5名以下の会社が長期インターンを始める前に、最低限決めておきたいのは次の3つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **任せる仕事を一つに絞る**：営業リストの作成、SNSの運用、問い合わせの一次対応など、範囲がはっきりした仕事を一つ
 2. **勤務の型を決める**：週に何日、何時間。出社かリモートか。代表がいない日にどうするか
 3. **見る時間を決める**：週に一度、何曜日の何時から何分、という形で固定する

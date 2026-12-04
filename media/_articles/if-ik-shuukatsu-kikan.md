@@ -56,6 +56,10 @@ sources:
 
 長期インターン生が他社の選考を受けるのは、自然なことです。自社に入社してほしいと考えていても、本人が比べたうえで選ぶほうが、入社後の納得感は高くなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 会社が避けたいのは、次のような関わり方です。
 
 - 他社の選考状況を、面談のたびに聞く

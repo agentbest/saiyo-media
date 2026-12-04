@@ -33,6 +33,10 @@ sources:
 
 最初の週は、題材となる商品やサービスを学生自身が使い、事業の全体を知ることに使います。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **実際に使ってみる**：利用者の立場で使い、気づいたことを書き出す
 - **過去の企画書を読む**：採用された企画と、見送られた企画の両方
 - **社員から事業の説明を受ける**：誰に向けて、何を目指しているか

@@ -64,6 +64,10 @@ Webメディア、出版、動画のメディア。メディアの会社の長�
 
 メディアの仕事では、記事の内容の正確さが会社の信頼に直結します。学生の書いた記事が公開されるまでの流れを決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/writing.jpg" alt="担当者が原稿を読み、紙に修正を書き込む様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **学生が下書きする**
 2. **編集の担当者が内容を確認する**：構成、表現、読者に伝わるか
 3. **事実を確認する**：数字、固有名詞、引用の出典

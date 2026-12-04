@@ -36,6 +36,10 @@ sources:
 
 最初の週は、会社の事業と、これまでの調べ物を知ることに使います。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **事業の説明を受ける**：誰に何を届けていて、どこで判断に迷っているか
 - **過去の調査資料を読む**：よく使われた資料と、使われなかった資料の両方
 - **報告の形を覚える**：決めておいた形で書かれた見本を読む

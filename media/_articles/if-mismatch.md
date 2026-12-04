@@ -74,6 +74,10 @@ sources:
 
 内定を出してから入社までの期間も、ずれを埋める機会になります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **インターンを続ける場合**：任せる仕事を、新卒の1年目に近いものに切り替えていく。学生扱いから社員扱いへ、少しずつ期待の水準を上げる
 - **インターンを終える場合**：入社前に配属予定の部署の社員と話す機会を設ける。研修の内容を事前に伝える
 - **どちらの場合も**：インターンでの経験が入社後にどう活きるか、活きないかを率直に話す

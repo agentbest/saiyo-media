@@ -73,6 +73,10 @@ SaaSという言葉自体が、学生にはなじみの薄い言葉であるこ�
 
 複数の職種で長期インターンを受け入れるIT・SaaS企業では、運用の設計が必要になります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **受け入れの窓口を一つにする**：人事か、各部署の担当者か。応募の受付と最初の連絡は一か所でまとめる
 - **職種ごとの担当者を決める**：日々の仕事を見る社員を、職種ごとに一人
 - **情報の扱いの決まりを共通にする**：アカウントの権限、顧客情報の扱い、私物の端末の扱い

@@ -103,6 +103,10 @@ sources:
 
 育成に時間をかけられない会社ほど、受け入れる人数を慎重に決める必要があります。人数を決めるときは、次の順で考えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. 社員が週に何時間、インターン生のために使えるか
 2. 最初の1か月は、1人あたり週に何時間かかるか
 3. 慣れてからは、1人あたり週に何時間かかるか

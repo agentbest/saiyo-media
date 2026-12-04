@@ -21,6 +21,10 @@ sources:
 
 広報・PRの長期インターンに応募してくる学生は、SNSに慣れていて、文章を書くことが好きな学生が多い傾向があります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/public-relations.jpg" alt="担当者がマイクの前で発表資料を説明する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **会社の公式SNSを運用したい**
 - **記事やインタビューの文章を書きたい**
 - **メディアに取り上げられる仕事に関わりたい**

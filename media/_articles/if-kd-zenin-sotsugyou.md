@@ -23,6 +23,10 @@ sources:
 
 複数のインターン生が同じ時期に抜けると、次のようなことが起きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/completion.jpg" alt="学生が最終出勤日にノートをかばんにしまう様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - インターン生が担っていた仕事が、まとめて止まる
 - 仕事の手順や工夫が、本人の頭の中にしかなく、引き継げない
 - 次の募集が間に合わず、数か月の空白ができる

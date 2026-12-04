@@ -25,6 +25,10 @@ sources:
 
 学生は写真を見て、主に次の3つを確かめています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/social-media.jpg" alt="担当者がスマートフォンで商品を撮影する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **自分がここにいる姿を想像できるか**：同年代の人が働いているか、どんな机で、どんな服装か
 - **放っておかれないか**：社員と学生が話している様子があるか、教わる機会があるか
 - **求人の内容と合っているか**：営業の求人なら電話や打ち合わせ、ライターの求人なら書いている姿が写っているか

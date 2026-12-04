@@ -23,6 +23,10 @@ sources:
 
 まず、タイミングを外したときに何が起きるかを確かめておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 早すぎる場合
 
 - 学生がまだ就職活動を意識していない段階で案内すると、「囲い込まれている」と受け取られることがある

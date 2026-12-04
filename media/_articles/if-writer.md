@@ -25,6 +25,10 @@ sources:
 
 ライター・編集の求人を開いた学生が確かめていることは、主に次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/writing.jpg" alt="担当者が原稿を読み、紙に修正を書き込む様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **何を書くのか**：解説記事、取材記事、インタビュー、SNSの文章、広告の文章
 - **誰に向けて書くのか**：一般の読者、専門家、学生、取引先
 - **自分の名前が出るか**：署名記事か、会社の名義か

@@ -34,6 +34,10 @@ EC運営の長期インターンに関心を持つ学生は、マーケティン
 
 EC運営の原稿は、次の順番で組み立てます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **タイトルと冒頭**：「自社ECの運営インターン。商品ページの更新と売れ行きの集計」のように、扱う場と主な作業を書く
 2. **扱う商品とブランド**：何を、誰に向けて売っているか
 3. **日々の作業**：商品登録、ページの更新、受注の確認、問い合わせの一次対応など

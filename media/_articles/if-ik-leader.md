@@ -23,6 +23,10 @@ sources:
 
 リーダーを置く理由は会社によって違います。目的によって、任せる役割が変わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/team-meeting.jpg" alt="インターンと社員のチームがテーブルを囲んで意見を交わす様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **社員の手を空ける**：日々の質問への対応や、作業の割り振りを学生に任せる
 - **新しい学生の立ち上がりを早める**：手順の説明や、最初の数週間の伴走を任せる
 - **本人の成長の機会にする**：人をまとめる経験を、在学中に積んでもらう

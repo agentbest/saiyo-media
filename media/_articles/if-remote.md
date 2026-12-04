@@ -23,6 +23,10 @@ sources:
 
 すべての業務がリモートに向くわけではありません。分け方の目安は、「一人で進めて、成果物で確認できるか」です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/remote-work.jpg" alt="学生が自宅からノートパソコンでオンライン面談する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 向く業務 | 理由 |
 |---|---|
 | 記事の執筆・編集 | 原稿という成果物で確認できる |

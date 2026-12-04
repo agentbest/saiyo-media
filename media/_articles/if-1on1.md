@@ -25,6 +25,10 @@ sources:
 
 長期インターンの受け入れでは、担当社員と学生が話す場がいくつかあります。それぞれの目的を分けておくと、1on1で話すことがはっきりします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/one-on-one.jpg" alt="社員が向かい合った学生の話を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 場 | 目的 | 主な話題 |
 |---|---|---|
 | 毎日の確認 | その日の業務を進める | やること、詰まっていること |

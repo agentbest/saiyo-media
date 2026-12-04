@@ -23,6 +23,10 @@ sources:
 
 コンサルティング業界の新卒採用は、選考の時期が早く、選考の内容も独特です。ケース面接やグループでの議論など、他の業界とは違う選考を行う会社が多くあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/consulting.jpg" alt="担当者がテーブルを囲んで分析資料を説明する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 その中で、長期インターンは次の位置にあります。
 
 - **新卒採用の入口の一つ**：インターンで働いた学生を、新卒の選考に誘う

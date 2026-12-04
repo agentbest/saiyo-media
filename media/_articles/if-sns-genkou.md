@@ -35,6 +35,10 @@ SNS運用の原稿を開いた学生は、次の点を確かめています。
 
 タイトルには、運用するアカウントの性格と、学生が担う範囲を入れます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **避けたい例**：「SNS好き歓迎｜インスタ運用インターン」
 - **書き直した例**：「雑貨ブランドの公式アカウント担当｜投稿の企画と画像づくりから始めるSNS運用」
 

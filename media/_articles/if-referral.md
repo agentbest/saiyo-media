@@ -65,6 +65,10 @@ sources:
 
 紹介された学生の選考では、次の点に気をつけます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 紹介を理由に選考を甘くしない
 
 紹介されたからといって、面談を省いたり、基準を下げたりすると、受け入れ後に合わないことが分かったときに困ります。紹介された学生にも、媒体からの応募と同じように面談で確かめます。

@@ -21,6 +21,10 @@ sources:
 
 EC運営の長期インターンに応募してくる学生の動機は、大きく二つに分かれます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/ecommerce.jpg" alt="担当者が通販サイト向けに商品を撮影する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **ネットで物を売る仕組みを知りたい**：マーケティングや商品企画に関心がある
 - **作業が得意で、柔軟に働きたい**：在宅でも進められる仕事を探している
 

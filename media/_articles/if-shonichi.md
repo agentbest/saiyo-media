@@ -23,6 +23,10 @@ sources:
 
 初日の質は、前日までの準備でほぼ決まります。次の項目を、学生が来る前に済ませておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **道具**：パソコン、アカウント（メール、チャット、業務で使うツール）、入館証
 - **席**：座る場所、隣に誰がいるか（リモートなら、通話のリンク）
 - **書類**：雇用契約、勤怠の記録方法、守秘の約束などの書類

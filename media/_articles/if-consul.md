@@ -21,6 +21,10 @@ sources:
 
 コンサル補助の長期インターンに応募してくる学生の多くは、将来コンサルティング会社への就職を考えています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/consulting.jpg" alt="担当者がテーブルを囲んで分析資料を説明する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **資料作成の力を身につけたい**：論理的な構成、図表の作り方
 - **実際の案件に触れたい**：クライアントの課題がどう解かれるかを見たい
 - **コンサルタントの考え方を学びたい**：問いの立て方、仮説の作り方

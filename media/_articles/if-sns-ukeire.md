@@ -33,6 +33,10 @@ SNS運用の長期インターン生を受け入れると、会社の側は「�
 
 最初の週は、投稿をつくらずに、ルールとアカウントの目的を知る週です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - アカウントが何のためにあり、誰に向けて発信しているかを担当社員から聞く
 - 運用のルール（言葉づかい、使ってよい画像、触れない話題、公開の手順）を一緒に読む
 - ルールのそれぞれについて、なぜそう決めているかを話す

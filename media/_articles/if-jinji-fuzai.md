@@ -25,6 +25,10 @@ sources:
 
 専任の人事がいない会社では、採用の仕事は代表、総務や経理の担当者、現場のリーダーなどが兼務で担います。それぞれが本業を持っているため、採用に割ける時間は限られ、しかも時期によって大きく変わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 長期インターンの採用で発生する仕事を並べると、次のようになります。
 
 - **募集**：原稿を書く、掲載する、内容を更新する

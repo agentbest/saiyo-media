@@ -66,6 +66,10 @@ sources:
 
 掛け持ちを認めて受け入れたあとは、次のルールを本人と共有します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### シフトと連絡
 
 - 最低限確保してほしい時間を、曜日と時間帯で具体的に決める

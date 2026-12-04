@@ -73,6 +73,10 @@ sources:
 
 地方の長期インターンでは、大学の暦に合わせて運用を組むと無理がありません。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/study-planning.jpg" alt="学生が教科書とノートを広げて勉強する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **春（新学期の前後）**：時間割が決まる前に募集を出し、面接を進める
 2. **前期の授業期間**：週の勤務日を固定し、仕事に慣れてもらう
 3. **夏休み**：勤務日を増やせる時期。まとまった仕事を任せやすい

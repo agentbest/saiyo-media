@@ -37,6 +37,10 @@ sources:
 
 原稿全体の組み立て方は[Infraの求人原稿の書き方](/media/if-genkou/)にまとめていますが、デザイナー職では次の順番を勧めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **何のためのデザインか**：事業とサービスを一文で。誰に向けたデザインを作るのか
 2. **デザインする対象と、その割合の目安**：画面が中心か、販促物が中心か
 3. **意見を返す人と、その形**：社内のデザイナー、ディレクター、事業の担当者など

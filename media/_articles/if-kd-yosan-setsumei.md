@@ -53,6 +53,10 @@ sources:
 
 受け入れにかかる費用を、次の三つに分けて書き出します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/data-analysis.jpg" alt="学生がグラフを表示した画面と資料を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **1. 募集にかかるもの**
 
 求人媒体の利用料金、募集原稿の作成や応募対応を外に出す場合の費用などです。Infraのような長期インターンの求人サイトを使う場合は、プランによって料金の仕組みが異なるため、自社の受け入れの見通しに合う形を選びます。料金の詳細は、公式の案内や代理店で確認します。

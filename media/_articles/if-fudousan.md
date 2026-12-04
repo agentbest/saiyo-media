@@ -33,6 +33,10 @@ sources:
 
 受け入れ先を決めるときは、次の軸で比べると整理しやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 軸 | 現場（店舗・物件） | 本部（企画・マーケティング） |
 |---|---|---|
 | 学生が得るもの | 業界の手触り、接客の経験 | 事業の全体像、数字を見る力 |

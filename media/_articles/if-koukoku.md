@@ -21,6 +21,10 @@ sources:
 
 広告・Web業界は、クライアントからの依頼を受けて仕事をするクライアントワークが中心の業界です。案件ごとに締め切りがあり、繁忙期と閑散期の差がある会社も多くあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/marketing.jpg" alt="担当者がグラフを前にマーケティング施策を検討する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 長期インターンと組み合わせたとき、この業界の仕事には次のような性質があります。
 
 - **仕事が細かく分けやすい**：広告の数字のまとめ、バナーの制作、記事の下書きなど

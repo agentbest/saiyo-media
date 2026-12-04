@@ -92,6 +92,10 @@ sources:
 
 打ち手を講じても負担が減らない場合は、受け入れの規模そのものを見直すことも考えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - インターン生の人数が、指導できる社員の数に対して多すぎないか
 - 週の勤務日数が、指導役の手が空く日と合っているか
 - 受け入れる部署が、繁忙期に重なっていないか

@@ -23,6 +23,10 @@ sources:
 
 受け入れをやめたいと感じるとき、社内では次のような声が出ていることが多いです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 担当社員から「本業が回らない」という声が続いている
 - インターン生の離脱が続き、受け入れても定着しない
 - 経営者から効果を問われ、説明できないまま予算の見直しを求められている

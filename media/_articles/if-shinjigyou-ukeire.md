@@ -36,6 +36,10 @@ sources:
 
 1週目の目的は、学生が事業の仮説を自分の言葉で説明できるようになることです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 事業の責任者が、仮説の一枚を使って事業の考えを説明する
 - 学生に、仮説を自分の言葉で言い直してもらう
 - 公開情報を使って、似た事業や対象の顧客について調べてもらう

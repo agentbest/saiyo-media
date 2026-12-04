@@ -33,6 +33,10 @@ sources:
 
 最初の週は、書く前に、読み手とルールを知る週です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - メディアや文章が何のためにあり、誰が読むのかを編集担当の社員から聞く
 - 表記のルール（言葉の使い方、数字や記号の書き方、言い回しの決まり）を一緒に読む
 - 公開済みの記事を何本か読み、読み手に向けてどう書かれているかを話す

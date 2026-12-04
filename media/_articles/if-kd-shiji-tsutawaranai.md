@@ -32,6 +32,10 @@ sources:
 
 ## 原因を切り分ける順番
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 1. 指示を出す人が何人いるか
 
 最初に確かめるのは、学生に指示を出している人の数です。担当社員のほかに、同じ部署の社員が思い思いに仕事を頼んでいると、学生はどれを先にやればよいか分からなくなります。指示同士がぶつかっていても、学生の立場では社員に確かめにくいものです。

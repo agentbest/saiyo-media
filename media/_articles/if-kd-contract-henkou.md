@@ -23,6 +23,10 @@ sources:
 
 まず、変えたい内容と、変える理由を整理します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-agreement.jpg" alt="机の上に置かれた契約書とペン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **何を変えるか**：勤務日数や時間、仕事の範囲、給与、働く場所、契約の期間
 - **誰の希望か**：インターン生本人の希望か、会社の都合か
 - **いつから変えるか**：変更の開始の時期と、それまでの準備

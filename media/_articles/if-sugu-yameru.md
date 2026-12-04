@@ -71,6 +71,10 @@ sources:
 
 **募集と実際のずれを減らす**
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/mentoring-review.jpg" alt="社員と学生がグラフを見ながら進め方を振り返る様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. 募集に、最初の1か月の仕事と、その先に任せたい仕事を分けて書く
 2. 面接で、実際の仕事の例を見せながら説明する
 3. 勤務の日数と時間の下限と上限を、面接ではっきり伝える

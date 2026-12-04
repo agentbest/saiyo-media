@@ -23,6 +23,10 @@ SNSや動画配信サービスでの発信が増え、動画編集を長期イ�
 
 動画編集の長期インターンに応募してくる学生は、編集の経験の積み方がさまざまです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/video-editing.jpg" alt="担当者が映像編集のタイムラインをモニターで確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **個人で動画を投稿している**：自分のチャンネルやSNSで発信してきた
 - **サークルや部活で制作している**：映像系のサークル、イベントの記録
 - **授業で学んでいる**：映像や芸術系の学部

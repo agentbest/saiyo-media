@@ -35,6 +35,10 @@ sources:
 
 最初の週は、学生が会社の事業と顧客を理解することに使います。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **事業の説明を受ける**：誰に何を売っていて、どこで伸ばそうとしているか
 - **過去の資料を読む**：提案書、打ち合わせの議事録、検討して見送った案
 - **社員の打ち合わせに同席する**：社内の会議を中心に、話している内容を議事録にまとめる

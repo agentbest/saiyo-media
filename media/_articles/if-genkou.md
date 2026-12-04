@@ -37,6 +37,10 @@ Infraは、学生向けの長期インターン求人サイトです。掲載を
 
 ## 順番ごとに書くこと
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 1. 何をする仕事か
 
 タイトルと本文の冒頭2〜3行で、職種と主な業務が分かるようにします。「急成長ベンチャーで裁量ある仕事」では、学生は何をするのか分かりません。「法人向けSaaSのインサイドセールス。電話とメールで商談を作る」のように、職種と動作を書きます。タイトルの付け方は[Infraの求人タイトルの付け方](/media/if-title/)で詳しく書きました。

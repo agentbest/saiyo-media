@@ -23,6 +23,10 @@ sources:
 
 採用を決めたあとの辞退は、起きる時点で原因が変わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **合格を伝えた直後に辞退される**：返事を保留されたあと、断りの連絡が来る
 - **初日の日程を決めたあと、初日までに辞退される**：初日の数日前に連絡が来る
 - **初日を迎えたあと、すぐに辞める**：数回来たあとで、続けられないと言われる

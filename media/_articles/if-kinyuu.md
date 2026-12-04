@@ -66,6 +66,10 @@ sources:
 
 金融の会社は、社員の入社の手続きに厳格な決まりを設けていることが多く、長期インターンの学生にも同様の手続きが必要になることがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **秘密保持の誓約**：扱う情報の範囲と、インターン終了後の扱い
 - **情報システムの利用の決まり**：アカウント、端末、外部への持ち出し
 - **インサイダー取引の防止に関わる決まり**：未公開の情報に触れる可能性がある場合

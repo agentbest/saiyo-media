@@ -23,6 +23,10 @@ sources:
 
 長期インターン生と社員の関係がうまくいかないとき、原因は人柄よりも立場の曖昧さにあることが多いです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **学生の側**：誰に何を聞いてよいか分からない。忙しそうな社員に声をかけてよいか迷う
 - **社員の側**：学生がどんな仕事をしているか知らない。どこまで関わってよいか、教えてよいか分からない
 - **担当社員の側**：自分一人で抱え込み、ほかの社員に頼めない

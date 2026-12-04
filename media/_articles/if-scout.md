@@ -25,6 +25,10 @@ sources:
 
 文面を考える前に、送る相手を決めます。ここが曖昧だと、誰にでも当てはまる文面になり、誰にも読まれません。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-messaging.jpg" alt="担当者がスマートフォンで業務連絡を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 決めることは3つです。
 
 1. **時間の条件**：週に何日、どの時間帯に入れる学生か。学年や所属で目安を付ける

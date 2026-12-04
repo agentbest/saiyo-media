@@ -25,6 +25,10 @@ SNS運用の長期インターンは、学生にとって身近で、関心を�
 
 SNS運用の業務は、次の4つに分けられます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/social-media.jpg" alt="担当者がスマートフォンで商品を撮影する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 業務 | 内容 | 責任の重さ |
 |---|---|---|
 | 作成 | 投稿の文章、画像、動画を作る | 公開前なので、修正できる |

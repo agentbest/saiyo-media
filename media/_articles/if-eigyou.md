@@ -25,6 +25,10 @@ sources:
 
 営業職の求人を開いた学生が確かめていることは、主に次の4つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/sales-meeting.jpg" alt="営業担当者が打ち合わせの内容をノートに書き取る様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **誰に売るのか**：法人か個人か、どんな業界の、どんな立場の人か
 - **どうやって会うのか**：電話、メール、訪問、オンラインの商談。飛び込みはあるか
 - **数字の扱い**：目標はあるか、達成できなかったらどうなるか

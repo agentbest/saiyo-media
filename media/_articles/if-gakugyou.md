@@ -88,6 +88,10 @@ sources:
 
 学業との両立への配慮は、募集の段階で伝えておくと、応募する学生の安心につながります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 試験期間の勤務の扱いを、募集の条件に書く
 - 長期休暇に勤務を増やせることを書く
 - 実際に両立しているインターン生の様子を紹介する

@@ -21,6 +21,10 @@ sources:
 
 企画職に応募する学生の多くは、自分のアイデアが世の中に出ることを期待しています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/business-planning.jpg" alt="学生と社員が事業計画の資料を見ながら話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **自分の考えた企画が実際に形になる**
 - **企画の根拠を考える力を身につけたい**
 - **マーケティングや商品開発の仕事を内側から知りたい**

@@ -111,6 +111,10 @@ related: ["if-ikusei-jikan", "if-bunkei-rikei", "if-choukika", "if-gakugyou"]
 
 戦力にならないと感じているとき、その感覚を本人に伝えずにいると、会社の側の不満だけがたまっていきます。一方で、いきなり「期待に届いていない」と伝えると、学生は萎縮します。振り返りの面談で、期待をすり合わせる時間を持ちます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/mentoring-review.jpg" alt="社員と学生がグラフを見ながら進め方を振り返る様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **会社が期待していることを具体的に伝える**：「この作業を、この期間で、この質で」と言葉にする
 2. **本人の受け止め方を聞く**：その期待が伝わっていたか、どこが難しいと感じているか
 3. **足りない部分を一緒に分ける**：知識の不足か、時間の不足か、説明の不足か

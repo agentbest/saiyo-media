@@ -34,6 +34,10 @@ sources:
 
 海外・語学の原稿は、次の順番で組み立てます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **タイトルと冒頭**：「海外の取引先とのメール対応と資料の翻訳。英語を使うインターン」のように、言語と主な場面を書く
 2. **使う言語と場面**：読む・書く・話すのどれが中心か、相手は誰か
 3. **求める水準を場面で**：「海外の取引先からのメールを読み、返信の下書きを作れる」のように書く

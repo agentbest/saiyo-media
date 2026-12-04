@@ -23,6 +23,10 @@ sources:
 
 受け入れの前に、1か月後に学生がどうなっていればよいかを一文で決めます。たとえば「事業の担当者から受けた小さな問いを、自分でデータを選んで調べ、結論から報告できる」といった形です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 データ分析の職種で目指す状態を決めるときは、次の三つを確かめます。
 
 - **データの意味**：どの表にどんな情報があり、それぞれの項目が事業の何を表しているかが分かるか

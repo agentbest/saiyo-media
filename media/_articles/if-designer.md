@@ -35,6 +35,10 @@ sources:
 
 学生のポートフォリオは、作品の並べ方そのものが考え方を表しています。次の順で読むと、比べやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/design-work.jpg" alt="デザイナーが画面と色見本を確認しながら制作する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **最初の作品は何か**：一番見せたいものを先頭に置いているか
 2. **課題が書かれているか**：誰が困っていて、何を解決しようとしたのか
 3. **途中の案があるか**：最終案だけでなく、捨てた案や迷った跡を見せているか

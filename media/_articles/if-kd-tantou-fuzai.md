@@ -23,6 +23,10 @@ sources:
 
 担当社員がいなくなった直後、インターン生の側では次のような変化が起きがちです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 出勤しても、その日に何をすればいいかが決まっていない
 - 作業の確認を誰に頼めばいいか分からず、提出物が止まる
 - シフトや勤怠の連絡先が曖昧になり、連絡が遅れる

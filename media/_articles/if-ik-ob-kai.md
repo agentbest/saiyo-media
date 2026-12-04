@@ -23,6 +23,10 @@ sources:
 
 卒業生の集まりを作る理由は、会社によって違います。よくある目的は次のようなものです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/completion.jpg" alt="学生が最終出勤日にノートをかばんにしまう様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **卒業生どうしのつながり**：同じ会社で働いた学生どうしが、卒業後も情報を交換できる
 - **現役の長期インターン生との交流**：卒業生が、自分の経験を現役の学生に話す
 - **会社の近況の共有**：卒業生に、関わった仕事のその後や会社の変化を伝える

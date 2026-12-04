@@ -21,6 +21,10 @@ sources:
 
 社長室や経営企画の長期インターンに応募してくる学生は、次のような期待を持っていることが多いものです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/business-planning.jpg" alt="学生と社員が事業計画の資料を見ながら話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **経営者がどう考え、どう決めるかを近くで見たい**
 - **会社全体を見渡す仕事がしたい**
 - **起業を考えていて、その前に経営の実際を知りたい**

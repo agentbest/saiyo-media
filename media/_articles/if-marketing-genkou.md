@@ -37,6 +37,10 @@ sources:
 
 タイトルには、担当する領域と、学生がどこから始めるかを入れます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **避けたい例**：「マーケティングに挑戦したい学生募集」
 - **書き直した例**：「BtoBサービスの自社メディア担当｜記事の数字のまとめから始めるマーケティング」
 

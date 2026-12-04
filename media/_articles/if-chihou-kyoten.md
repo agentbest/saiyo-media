@@ -30,6 +30,10 @@ related: ["if-100nin", "if-30nin", "if-5nin", "if-daikigyou"]
 
 地方拠点で長期インターンを受け入れる理由は、会社によって異なります。最初に、何のために拠点で受け入れるのかを整理しておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **拠点のある地域で、将来の採用につなげたい**：地元の学生と早くつながりたい
 2. **拠点の仕事の手を増やしたい**：営業の準備や事務の仕事を進めたい
 3. **拠点の存在を地域の学生に知ってもらいたい**：本社の名前は知られていても、地元に拠点があることは知られていない

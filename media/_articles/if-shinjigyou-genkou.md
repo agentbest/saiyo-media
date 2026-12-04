@@ -34,6 +34,10 @@ sources:
 
 新規事業の原稿は、次の順番で組み立てます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **タイトルと冒頭**：「新規事業のインターン。見込み客への聞き取りと、試作の反応の集計」のように、主な作業を書く
 2. **事業の中身と段階**：何を、誰に向けて試しているか。いまどの段階か
 3. **任せる仕事**：聞き取り、調べ物、試作の反応の集計、営業先の一覧づくりなど、検証の単位で

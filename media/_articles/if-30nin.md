@@ -50,6 +50,10 @@ sources:
 
 30名以下の会社では、複数の部署から「インターン生がいれば手伝ってほしい」という声が出ることがあります。最初の受け入れでは、部署を一つに決めることを勧めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 部署を選ぶときの観点は次の3つです。
 
 1. **任せる仕事がはっきりしているか**：作業の範囲と、終わりの形が説明できる

@@ -23,6 +23,10 @@ sources:
 
 内定を出したら、早いうちに本人と面談の場を設け、次のことを確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **インターンを続けるか**：内定を機に区切りをつけたいか、卒業まで続けたいか
 - **続ける場合の量**：卒業研究や卒業に必要な単位を踏まえて、どのくらい働けるか
 - **内定者としての予定**：内定者の集まりや研修に、どう参加するか

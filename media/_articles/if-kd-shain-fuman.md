@@ -23,6 +23,10 @@ sources:
 
 社員の不満を聞いたら、まずそれが何に向いているかを分けます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/one-on-one.jpg" alt="社員が向かい合った学生の話を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **インターン生の振る舞いへの不満**：遅刻が多い、言葉づかいが気になる、報告が来ない
 - **仕事の質への不満**：直しが多い、任せても結局自分でやり直している
 - **負担への不満**：教える時間が取れない、自分の仕事が進まない

@@ -83,6 +83,10 @@ related: ["if-bunkei-rikei", "if-choukika", "if-gakugyou", "if-gakunen"]
 
 就活の時期に離れるインターン生は、会社にとって大切な関係を持った学生です。離れるときに、次のような関係を残しておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/completion.jpg" alt="学生が最終出勤日にノートをかばんにしまう様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **就職活動の相談に乗る**：社員が、業界のことや面接のことを話す機会を作る
 - **自社の選考を案内する**：本人が関心を持っていれば、選考の情報を伝える
 - **卒業後も連絡が取れるようにする**：就職したあとも、近況を伝え合える関係を保つ

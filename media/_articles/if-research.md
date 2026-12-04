@@ -21,6 +21,10 @@ sources:
 
 リサーチの長期インターンで成果が出にくい会社には、共通する頼み方があります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/data-analysis.jpg" alt="学生がグラフを表示した画面と資料を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 「〇〇業界について調べておいて」
 - 「競合をリストアップしておいて」
 - 「最近のトレンドをまとめておいて」

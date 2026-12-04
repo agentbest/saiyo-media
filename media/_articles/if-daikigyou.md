@@ -18,6 +18,10 @@ related: ["if-100nin", "if-30nin", "if-5nin", "if-chihou-kyoten"]
 
 新規事業部門は、少人数で多くの仕事を抱えています。事業の検証、顧客への聞き取り、社内への報告、予算の確保。部門のメンバーは、本業の事業部から異動してきた社員や、外部から採用された社員が混ざっていることが多いでしょう。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/business-planning.jpg" alt="学生と社員が事業計画の資料を見ながら話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 長期インターンを受け入れるとき、部門の中で時間を使うのは次の人です。
 
 - **部門の責任者**：受け入れの承認、社内への説明、予算の確保

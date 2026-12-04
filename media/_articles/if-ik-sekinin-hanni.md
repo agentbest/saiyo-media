@@ -73,6 +73,10 @@ sources:
 
 責任範囲は、仕事で使う道具の権限ともそろえておきます。「公開の判断は社員が持つ」と決めていても、本人のアカウントに公開の権限があれば、操作の間違いで公開されてしまうことがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/information-access.jpg" alt="情報へのアクセス制限を示す鍵のマークが表示されたパソコン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 一人で決めてよい箱の作業に必要な権限だけを渡す
 - 社員が持つ判断に関わる操作は、権限そのものを渡さない
 - 範囲を広げたら、権限も合わせて見直す

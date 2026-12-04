@@ -23,6 +23,10 @@ sources:
 
 受け入れの前に、1か月後に学生がどうなっていればよいかを一文で決めます。たとえば「よくある問い合わせへの返答を、回答集をもとに下書きし、社員の確認を経て送れる」といった形です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 カスタマーサクセスで目指す状態を決めるときは、次の三つを確かめます。
 
 - **サービスの理解**：顧客がよく使う機能と、よくつまずく箇所を、自分で触って説明できるか

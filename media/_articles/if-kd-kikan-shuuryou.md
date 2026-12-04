@@ -32,6 +32,10 @@ sources:
 
 ## 理由別の伝え方
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 期間の満了で終えるとき
 
 受け入れの最初に期間を決めていた場合でも、本人が更新を期待していることがあります。満了の少し前に、更新しないことを伝えます。伝えるときは、これまでの仕事への評価と、更新しない理由を合わせて話します。理由が会社の事情であれば、本人の働きぶりのせいではないことをはっきり伝えます。

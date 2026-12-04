@@ -37,6 +37,10 @@ sources:
 
 原稿全体の組み立ては[Infraの求人原稿の書き方](/media/if-genkou/)にまとめていますが、人事・採用アシスタントでは次の順番を勧めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **会社がいま採用で取り組んでいること**：新卒か中途か、どんな職種を、どんな方法で採っているか
 2. **任せる仕事の一覧**：具体的な作業の名前で。中心になる仕事と、ときどき入る仕事を分けて
 3. **社員が持つ判断**：合否や条件の判断は社員が持つことを、はっきり書く

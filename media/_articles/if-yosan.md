@@ -35,6 +35,10 @@ sources:
 
 長期インターン採用にかかる費用は、媒体の費用だけではありません。次の項目を洗い出します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/data-analysis.jpg" alt="学生がグラフを表示した画面と資料を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 項目 | 内容 |
 |---|---|
 | 媒体の費用 | 求人サイトのプランにかかる費用 |

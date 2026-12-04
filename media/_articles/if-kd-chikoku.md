@@ -23,6 +23,10 @@ sources:
 
 まず、起きていることの形を分けます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **連絡のある遅刻・欠勤**：事前や当日に連絡はあるが、回数が多い
 - **連絡のない遅刻・欠勤**：連絡なしに遅れる、来ない
 - **特定の曜日や時間に偏る**：朝だけ遅れる、ある曜日だけ休む

@@ -33,6 +33,10 @@ sources:
 
 指導役は、次の四つで選びます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **週に決まった時間を割けるか**：質問への対応、作業の確認、週の振り返り。決まった枠を確保できる人
 2. **仕事を言葉で説明できるか**：手順や判断の理由を、初めての人に分かる言葉で話せる人
 3. **任せる仕事をやっているか**：インターン生に渡す仕事を、いま自分で担当している人

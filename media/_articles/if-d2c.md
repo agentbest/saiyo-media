@@ -21,6 +21,10 @@ sources:
 
 EC・D2C企業は、少人数で商品の企画から販売、顧客の対応までを担っていることが多い業界です。採用は、即戦力となる中途の経験者が中心になりやすく、新卒採用を行っていない会社も少なくありません。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/ecommerce.jpg" alt="担当者が通販サイト向けに商品を撮影する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 長期インターンとの相性で見ると、この業界には次の特徴があります。
 
 - **仕事の幅が広い**：商品企画、SNS、撮影、顧客対応、数字の分析

@@ -92,6 +92,10 @@ sources:
 
 偏りを直したかどうかは、感覚ではなく記録で確かめます。最低限、次の項目を応募ごとに残しておくと、半年後に見直すときに役立ちます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 応募日と学年
 - どの原稿（どの仕事）への応募か
 - 面談に進んだか、受け入れに至ったか

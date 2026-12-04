@@ -34,6 +34,10 @@ sources:
 
 ## 原因を切り分ける順番
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 1. 完成の基準が言葉になっているか
 
 最初に確かめるのは、仕事を頼むときに「何ができていれば完成か」を伝えているかです。社員の頭の中には基準があっても、言葉にして伝えていなければ、学生は自分の基準で仕上げます。基準が伝わっていないまま直しを入れても、学生には「何が足りなかったのか」が分かりません。

@@ -37,6 +37,10 @@ sources:
 
 原稿全体の組み立ては[Infraの求人原稿の書き方](/media/if-genkou/)にまとめていますが、データ分析の職種では次の順番を勧めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **分析で何を決めたいチームか**：事業の中で、分析の結果がどんな判断に使われるか
 2. **作業の中身**：集計、可視化、検証、モデル作りのうち、中心になるもの
 3. **扱うデータの範囲**：最初に触れるデータと、慣れてから触れるデータ

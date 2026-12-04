@@ -34,6 +34,10 @@ sources:
 
 社長室・経営企画の原稿は、次の順番で組み立てます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **タイトルと冒頭**：「社長室のインターン。経営会議の資料づくりと社内の数字の集計」のように、部署名と主な作業を書く
 2. **任せる仕事**：会議資料の準備、数字の集計、調べ物、社内の取り組みの進行管理の補助など
 3. **社長との接し方**：会議に同席する頻度、社長から直接指示を受ける場面があるか

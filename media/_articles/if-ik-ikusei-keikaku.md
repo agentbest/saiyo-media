@@ -23,6 +23,10 @@ sources:
 
 育成計画という言葉から、週ごとの研修内容や評価項目の一覧を想像する方もいます。しかし長期インターンでは、学生の授業や試験で出勤できる日が変わるため、週単位の計画はすぐに崩れます。崩れにくいのは、もっと粗い単位の計画です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 決めておくのは次の二つです。
 
 1. **節目**：3か月・半年・1年の三つ。在籍期間が短い見込みなら、3か月と半年だけでも構いません

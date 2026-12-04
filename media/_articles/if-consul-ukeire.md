@@ -34,6 +34,10 @@ sources:
 
 1週目の目的は、学生に「この会社で求められる資料の水準」を知ってもらうことです。作業量より、基準を見せることを優先します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 社内で過去に作った、公開してよい資料を数点読んでもらう
 - 資料の構成の型（結論が先、一枚に一つのメッセージなど）を、社員が実物を見せながら説明する
 - 公開情報を使ったリサーチを一件任せ、要点を一枚にまとめてもらう

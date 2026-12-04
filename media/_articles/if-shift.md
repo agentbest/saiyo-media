@@ -38,6 +38,10 @@ sources:
 
 シフトの形は、大きく次の3つに分かれます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **固定シフト**：曜日と時間を決めて入る。業務の計画を立てやすい。学生の予定が変わると調整が必要
 2. **週ごとの申告シフト**：毎週、翌週に入る日を申告する。学生の予定に合わせやすい。社員の側は計画が立てにくい
 3. **最低日数＋自由シフト**：週の最低日数だけ決め、曜日は自由。両者の中間

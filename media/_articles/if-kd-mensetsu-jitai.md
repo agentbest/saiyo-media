@@ -23,6 +23,10 @@ sources:
 
 面接辞退と言っても、起きる時点によって原因が違います。最近の辞退を振り返り、どの時点で起きたかを分けます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **日程を決める前に連絡が途絶える**：候補日を送ったが返事がない
 - **日程を決めたあと、前日までに辞退される**：「他で決まった」「予定が合わなくなった」という連絡が来る
 - **当日に来ない**：連絡がないまま、面接の時間が過ぎる

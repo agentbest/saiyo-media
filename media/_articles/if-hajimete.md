@@ -80,6 +80,10 @@ sources:
 
 受け入れが決まったら、最初の1か月の計画を立てておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **初日**
 
 - 会社の事業と、チームの紹介

@@ -35,6 +35,10 @@ sources:
 
 引き継ぎの準備は、卒業の時期が分かっていないと始められません。学生の予定は、次の機会に確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/completion.jpg" alt="学生が最終出勤日にノートをかばんにしまう様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **面接のとき**：いつ頃まで続けられそうか。就職活動や留学の予定
 - **1on1のとき**：数か月先の予定で変わりそうなこと
 - **学年が上がるとき**：研究室の配属、就職活動の始まりなど、予定が変わりやすい節目

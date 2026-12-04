@@ -25,6 +25,10 @@ sources:
 
 マーケティング職の求人を開いた学生が確かめていることは、主に次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/marketing.jpg" alt="担当者がグラフを前にマーケティング施策を検討する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **扱う手段**：広告、SEO、SNS、メール配信、イベント、どれに関わるのか
 - **扱う商材**：自社のサービスか、取引先のものか。学生向けか、法人向けか
 - **作業か、考える仕事か**：手を動かすだけなのか、自分で考えて提案できるのか

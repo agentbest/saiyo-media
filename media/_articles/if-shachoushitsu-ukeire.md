@@ -36,6 +36,10 @@ sources:
 
 社長室・経営企画の仕事は、会社の全体が分かっていないと進めにくい仕事です。1週目は、全体を知ることに時間を使います。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 事業の構成、部署と主な担当者を、窓口の社員が説明する
 - 社内で共有済みの会議資料を読んでもらい、どんな数字が毎月出てくるかを知る
 - 定例の仕事を、社員と一緒に一回やってみる

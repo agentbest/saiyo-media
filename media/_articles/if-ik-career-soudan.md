@@ -23,6 +23,10 @@ sources:
 
 キャリアの相談は、たまたま話しやすい社員のところに集まりがちです。それ自体は悪いことではありませんが、相談を受けた社員が一人で抱え込むと、本人の負担にも、学生への答えの偏りにもつながります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/one-on-one.jpg" alt="社員が向かい合った学生の話を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 受け入れの体制を作るときに、次の役割を分けておきます。
 
 - **日々の仕事を見る社員**：仕事の進め方や、仕事の中で感じた迷いの相談を受ける

@@ -58,6 +58,10 @@ sources:
 
 採用支援の業界の仕事は、候補者や求職者の個人情報に触れる場面が多くあります。氏名、連絡先、学歴、職歴、希望の条件。学生に任せる前に、扱いを決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/information-access.jpg" alt="情報へのアクセス制限を示す鍵のマークが表示されたパソコン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **触れてよい情報**：仕事に必要な範囲。連絡のための氏名と連絡先など
 - **触れない情報**：面接の評価、企業からの合否の理由、年収などの条件
 - **扱いのルール**：私物の端末に保存しない、社外で話題にしない

@@ -23,6 +23,10 @@ sources:
 
 早期選考を組む前に、何のために早期選考を設けるのかを決めます。目的によって、選考の形が変わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 目的 | 選考の形の方向 |
 |---|---|
 | 他社より先に接点を確保したい | 選考の段階を少なくし、早く結論を出す。その代わり内定後のフォローを厚くする |

@@ -32,6 +32,10 @@ sources:
 
 ## 原因を切り分ける順番
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 1. いつ報告するかが決まっているか
 
 最初に確かめるのは、報告のタイミングを伝えているかです。社員にとっては当たり前の「終わったら知らせる」「半分進んだら一度見せる」も、学生には伝えなければ分かりません。タイミングが決まっていないと、学生は「全部終わってから見せればよい」と考えがちです。

@@ -35,6 +35,10 @@ sources:
 
 最初の週は、会社とお客様と商材を知る週です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 会社の事業と、主なお客様の業界・立場を担当社員から聞く
 - 商材の説明資料を読み、分からない言葉を書き出す
 - 社員の商談に同席し、お客様が話したことをそのまま記録する

@@ -93,6 +93,10 @@ Infraの代理店として募集の相談を受けると、給与の欄だけを
 
 給与の不満は、受け入れ部署ごとに扱いがばらばらになると広がりやすくなります。ある部署では仕事が増えたら上げ、別の部署では据え置く。インターン生どうしで話をすれば、その差はすぐに伝わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-agreement.jpg" alt="机の上に置かれた契約書とペン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 社内でそろえておきたいのは次の点です。
 
 - **見直しの時期**：受け入れから一定の期間が過ぎたとき、学年が上がるときなど、見直す時期の考え方

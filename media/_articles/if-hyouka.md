@@ -66,6 +66,10 @@ sources:
 
 評価面談とは別に、日々の業務の中でもフィードバックを返します。2つは目的が違います。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/one-on-one.jpg" alt="社員が向かい合った学生の話を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | | 日々のフィードバック | 評価面談 |
 |---|---|---|
 | 目的 | 次の業務をよくする | これまでを振り返り、待遇や任せる範囲を決める |

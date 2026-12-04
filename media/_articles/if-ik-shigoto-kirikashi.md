@@ -23,6 +23,10 @@ sources:
 
 任せる仕事を考えるとき、「インターン生に何ができるか」から考え始めると、案が出てきません。先にやるのは、受け入れる部署の社員が、いま何に時間を使っているかを書き出すことです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 書き出しは、次の手順で進めます。
 
 1. **一週間の業務を並べる**：部署の社員それぞれに、先週やった仕事を思い出して書いてもらう

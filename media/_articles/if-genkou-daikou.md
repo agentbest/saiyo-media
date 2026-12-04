@@ -86,6 +86,10 @@ sources:
 
 原稿は、出した後に見直すことで良くなっていきます。見直しは、外部と社内で分担します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/mentoring-review.jpg" alt="社員と学生がグラフを見ながら進め方を振り返る様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 外部が担えること
 
 - 応募の数と、応募してきた学生の傾向の確認

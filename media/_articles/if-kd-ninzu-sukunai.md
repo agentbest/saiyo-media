@@ -53,6 +53,10 @@ sources:
 
 切り分けの結果に合わせて、次の順で手を打ちます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **1. 仕事の相手と相談の相手を分けて決める**
 
 仕事の確認をする担当社員とは別に、年の近い社員を相談の相手として決めます。仕事の相手には仕事の質問を、相談の相手には「この会議に出ていいか」「この連絡は誰にすればいいか」といった小さな疑問を聞ける、という形にします。二人の名前と役割を、本人にはっきり伝えます。

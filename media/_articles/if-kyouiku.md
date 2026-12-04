@@ -80,6 +80,10 @@ sources:
 
 教育業界の仕事では、未成年の生徒の個人情報に触れる場面があります。氏名、学校、成績、家庭の情報。扱いは特に慎重にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/information-access.jpg" alt="情報へのアクセス制限を示す鍵のマークが表示されたパソコン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **触れてよい情報**：個人が特定できない形に加工したデータ
 - **段階的に触れる情報**：教室の運営に必要な範囲の氏名など
 - **触れない情報**：成績の詳細、家庭の事情、面談の記録

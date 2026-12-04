@@ -72,6 +72,10 @@ sources:
 
 本選考の段階で決めることは、次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **案内のタイミング**：インターン生に本選考を案内する時期。学生の学年や就職活動の進み具合に合わせる
 2. **選考の形**：一般の応募者と同じ選考にするか、一部を省くか、インターンでの評価を使うか
 3. **公平さの扱い**：インターン生と一般の応募者の間で、選考の扱いの違いをどう説明するか

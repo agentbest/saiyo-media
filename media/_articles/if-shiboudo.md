@@ -68,6 +68,10 @@ sources:
 
 志望度は面談の中で動きます。見極めと同時に、上げることも面談の役割です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/one-on-one.jpg" alt="社員が向かい合った学生の話を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 仕事の手触りを伝える
 
 「マーケティングの補助」ではなく、「先週はこういう資料を作ってもらい、それが商談でこう使われた」と、実際の仕事の例を話します。先輩インターン生の仕事を紹介すると、学生は自分が入ったときの姿を想像しやすくなります。

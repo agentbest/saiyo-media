@@ -36,6 +36,10 @@ sources:
 
 1週目は、会社と商品、取引先の関係を知ることに時間を使います。語学を使う仕事は、内容が分かっていないと訳せないからです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 事業の内容と、海外の取引先との関係を、主に見る社員が説明する
 - 過去のメールや資料のうち、見てよいものを読んでもらう
 - 社内向けの資料の翻訳を一件任せる

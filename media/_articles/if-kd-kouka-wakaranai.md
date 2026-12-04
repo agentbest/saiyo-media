@@ -115,6 +115,10 @@ sources:
 
 効果を記録したら、次の受け入れの設計に生かします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **うまくいった仕事を型にする**：成果が出た仕事は、手順書にして次のインターン生にも任せる
 - **うまくいかなかった仕事を外す**：指導の時間がかかるのに成果が出なかった仕事は、任せ方を変えるか外す
 - **目的を見直す**：一年続けて、最初の目的とは別の効果が大きかったなら、目的を置き直す

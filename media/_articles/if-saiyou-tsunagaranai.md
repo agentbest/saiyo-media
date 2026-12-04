@@ -64,6 +64,10 @@ sources:
 
 本選考の案内は、早すぎても遅すぎても効きません。また、誰が伝えるかによって受け取られ方が変わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 項目 | 決めること |
 |---|---|
 | 伝える人 | 直属の社員か、人事か、役員か。直属の社員が伝えると自然だが、評価と結びついて見える場合もある |

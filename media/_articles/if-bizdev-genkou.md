@@ -32,6 +32,10 @@ sources:
 
 ## 欄ごとに書くこと
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### タイトル
 
 職種名に、主な動作と対象を足します。「新規事業に携われる事業開発インターン」では、何をするかが伝わりません。「法人向けサービスの販路開拓。提携先候補の調査から初回の打ち合わせまで」のように、動作で書きます。タイトルの組み立て方は[Infraの求人タイトルの付け方](/media/if-title/)が参考になります。

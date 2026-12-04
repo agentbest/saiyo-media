@@ -56,6 +56,10 @@ sources:
 
 部署ごとに受け入れると、どの部署が長期インターン生を受け入れてよいかの基準も必要になります。人事が次のような基準を用意しておくと、受け入れの質がそろいます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **任せる仕事が書けるか**：週ごとの仕事と、数か月後に任せたい仕事が説明できる
 2. **指導役を置けるか**：週に決まった時間を割ける社員がいる
 3. **受け入れの目的が言えるか**：部署として何を期待しているか

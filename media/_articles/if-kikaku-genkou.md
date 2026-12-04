@@ -32,6 +32,10 @@ sources:
 
 ## 欄ごとに書くこと
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### タイトル
 
 「企画職」の後に、企画の題材と動作を書きます。「アイデアを形にする企画インターン」より、「自社アプリの新機能の企画。利用者の声を集めて提案書にまとめる」のほうが、学生は一行で仕事を想像できます。タイトルの組み立て方は[Infraの求人タイトルの付け方](/media/if-title/)が参考になります。

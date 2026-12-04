@@ -33,6 +33,10 @@ sources:
 
 マニュアル作りが止まる一番の理由は、最初から全部を書こうとすることです。次の順番で、必要なものから作ります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **最初に任せる仕事を一つ選ぶ**：受け入れ直後に渡す仕事の中で、最も頻度の高いもの
 2. **その仕事の手順書を一枚書く**：社員が実際にやりながら、手順を書き出す
 3. **インターン生に使ってもらう**：手順書を見ながら作業してもらい、迷った点を聞く

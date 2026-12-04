@@ -37,6 +37,10 @@ sources:
 
 管理が追いつかない原因は、人数の多さだけではありません。次の順で確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **報告の線が一本になっていないか**：全員が同じ担当社員に直接報告している
 2. **仕事の説明が型になっていないか**：手順書や説明の資料がなく、毎回口頭で教えている
 3. **任せる仕事が細切れになっていないか**：一人ひとりに小さな作業を個別に渡している

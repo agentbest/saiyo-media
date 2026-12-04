@@ -51,6 +51,8 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);bac
 .body h3{font-size:1.1rem;margin:2em 0 .8em;color:var(--head);scroll-margin-top:88px}
 .body h4{font-size:1rem;margin:1.6em 0 .6em;color:var(--head)}
 .body p{margin:1.1em 0}
+.body .article-figure{margin:1.8em auto;max-width:760px}
+.body .article-figure img{display:block;width:100%;height:auto;border-radius:10px}
 .body ul,.body ol{margin:1.1em 0;padding-left:1.5em}
 .body li{margin:.4em 0}
 .body strong{color:var(--head)}

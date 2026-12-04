@@ -23,6 +23,10 @@ sources:
 
 連絡を受けたら、まず次の点を確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-messaging.jpg" alt="担当者がスマートフォンで業務連絡を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **誰からか**：本当に本人の保護者か。名乗った名前と関係
 - **何を心配しているか**：会社の中身、勤務の時間や帰りの時間、給与、学業への影響、本人の様子
 - **本人は知っているか**：保護者が連絡したことを、本人が知っているか

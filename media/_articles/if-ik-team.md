@@ -23,6 +23,10 @@ sources:
 
 長期インターン生を一人ずつ受け入れる形と、チームで受け入れる形では、担当社員の仕事が変わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/team-meeting.jpg" alt="インターンと社員のチームがテーブルを囲んで意見を交わす様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 項目 | 一人ずつ受け入れる | チームで受け入れる |
 |---|---|---|
 | 社員の関わり方 | 一人ひとりと直接やり取りする | チーム全体の方向を決め、個別の相談も受ける |

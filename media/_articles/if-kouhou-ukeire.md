@@ -35,6 +35,10 @@ sources:
 
 最初の週は、会社がこれまでに出してきた発信を読み、会社の「話し方」を知ることに使います。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **過去の記事や投稿を読む**：よく読まれたもの、社内で評価の高かったもの
 - **表記のルールを覚える**：一枚にまとめたルールを読み、分からない点を質問する
 - **事業の説明を受ける**：誰に向けて、何を伝えたい会社なのか

@@ -53,6 +53,10 @@ sources:
 
 併用で手間が増えるのは、原稿と応募の管理です。次のことを決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 原稿
 
 - 媒体ごとに原稿を書き分けるか、共通の原稿を土台にして調整するか

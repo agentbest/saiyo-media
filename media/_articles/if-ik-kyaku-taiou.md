@@ -23,6 +23,10 @@ sources:
 
 顧客対応を任せると、学生には次のような経験が得られます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/customer-support.jpg" alt="担当者がヘッドセットとノートパソコンを使って顧客対応する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **仕事の相手が見える**：自分の仕事が誰の役に立っているかを実感できる
 - **伝える力が鍛えられる**：相手に合わせて言葉を選ぶ経験を積める
 - **会社の仕事の全体が分かる**：顧客の声から、会社の商品やサービスの見え方を知れる

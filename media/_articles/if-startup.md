@@ -33,6 +33,10 @@ sources:
 
 スタートアップが長期インターンの受け入れ人数を決めるときは、やりたい仕事の量ではなく、社員が教えられる時間から逆算します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **教える担当の社員は誰か**：一人に決める
 - **その社員が週に何時間を学生に使えるか**：質問への回答、仕事の確認、振り返り
 - **学生一人あたりに必要な時間**：最初の一か月は多く、慣れると少なくなる

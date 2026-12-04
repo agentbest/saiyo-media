@@ -30,6 +30,10 @@ related: ["if-100nin", "if-30nin", "if-5nin", "if-chihou-kyoten"]
 
 創業期の会社で長期インターンを受け入れるとき、最初に決めたいのは「社員が持つ仕事」と「インターン生に任せる仕事」の線です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **社員（創業者・メンバー）が持つ仕事**
 
 - 顧客との約束に責任を持つ仕事（契約、納品、障害対応）

@@ -25,6 +25,10 @@ sources:
 
 まず、投稿の中身を事実として確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/social-media.jpg" alt="担当者がスマートフォンで商品を撮影する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **何が映っている・書かれているか**：職場の様子、社員の顔、画面、資料、取引先の名前、仕事の愚痴
 - **誰が見られる状態か**：公開か、限られた友人だけか
 - **いつからあるか**：投稿された時期、似た投稿が他にあるか

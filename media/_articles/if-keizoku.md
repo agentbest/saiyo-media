@@ -38,6 +38,10 @@ sources:
 
 4つの理由のうち、いくつかは入る前、つまり募集と面接の段階で防げます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **時間**：求人に勤務日数の下限と例外を書く。面接で、半年後・1年後の予定（就職活動、留学、研究室配属）を聞く
 - **業務**：求人に任せる業務を具体的に書き、面接で正直に説明する。気が進まない業務がないかを聞く
 - **目的**：面接で、半年後にどうなっていたいかを聞き、任せる業務と重なるかを確かめる

@@ -33,6 +33,10 @@ sources:
 
 最初の週は、電話をかけずに、聞くことに集中します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 商材の説明資料を読み、相手の会社がどんな困りごとを持っているかを担当社員から聞く
 - 社員の電話を横で聞き、相手の反応と社員の返し方を書き留める
 - これまでの連絡の記録を読み、うまく進んだ連絡と止まった連絡の違いを考える

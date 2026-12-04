@@ -63,6 +63,10 @@ sources:
 
 新卒採用の流れの中で、2つのインターンは次のように位置づけられます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 短期インターンは「広く会う」入口
 
 新卒採用の早い段階で、多くの学生に会社を知ってもらう入口として使います。参加した学生の中から、本選考に進む学生が出てきます。

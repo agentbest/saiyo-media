@@ -23,6 +23,10 @@ Infraで長期インターンの学生にスカウトを送っているのに、
 
 まず、返信がない状態がどれに当たるかを確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-messaging.jpg" alt="担当者がスマートフォンで業務連絡を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **最初から返信がない**：送り始めてから一度も返事が来ていない
 - **以前は来ていたが減った**：時期や送る相手を変えたあとに減った
 - **返信は来るが、その先に進まない**：返事はあるが、面談の日程が決まらない

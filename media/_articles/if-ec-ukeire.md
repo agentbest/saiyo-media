@@ -36,6 +36,10 @@ EC運営の長期インターン生を迎えた会社が、最初の1か月で�
 
 1週目は、決まった手順を覚えることに集中します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 扱う商品とブランドの考え方を、社員が説明する
 - 商品登録やページ更新の手順を、社員が一度やって見せる
 - 学生が手順書を見ながら作業し、社員が公開前に確認する

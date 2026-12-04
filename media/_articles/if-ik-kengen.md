@@ -36,6 +36,10 @@ sources:
 
 権限の決め方で迷ったら、任せる仕事から逆算します。手順は次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/information-access.jpg" alt="情報へのアクセス制限を示す鍵のマークが表示されたパソコン" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **任せる仕事を並べる**：最初に渡す仕事を三つほど書き出す
 2. **仕事ごとに必要な操作を書く**：見るだけでよいか、編集が要るか、外に送る操作が要るか
 3. **最も狭い権限を選ぶ**：見るだけで済むなら閲覧のみ、編集が要るならその場所だけ編集を許す

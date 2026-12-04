@@ -81,6 +81,10 @@ sources:
 
 失敗の型が分かったら、受け入れの記録に残し、次の受け入れの準備で読み返します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **起きた失敗**：三つの分け方のどれに当たるか
 - **気づいた時期**：いつ、どんな様子で気づいたか
 - **次に変えること**：受け入れの前に何を決めておけば防げたか

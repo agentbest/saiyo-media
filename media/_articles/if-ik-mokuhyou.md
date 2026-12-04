@@ -23,6 +23,10 @@ sources:
 
 インターン生の目標が形だけになる理由は、おおむね次の三つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **本人だけで決めている**：会社が何を任せたいかを知らないまま、本人が目標を書いている
 - **会社だけで決めている**：作業の量や締め切りだけが目標になり、本人が何を得るかが見えない
 - **確かめられない言葉で書いている**：「主体性を持つ」「積極的に発言する」など、できたかどうかの判断が人によって違う

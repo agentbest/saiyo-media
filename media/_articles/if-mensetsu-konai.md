@@ -87,6 +87,10 @@ sources:
 
 連絡の流れを見直しても来ない学生がいる場合は、面接の位置づけそのものを考え直すことも一つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **最初の面接を「面談」にする**：選考ではなく、お互いを知る場として案内する
 - **面接の時間を短くする**：最初は短い時間で、仕事の説明と質問への回答を中心にする
 - **オンラインを選べるようにする**：移動の負担がない分、参加のハードルが下がる

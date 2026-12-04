@@ -32,6 +32,10 @@ sources:
 
 ## 欄ごとに書くこと
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### タイトル
 
 「リサーチインターン」の後に、調べる題材と使われ方を書きます。「市場調査のインターン」より、「新規事業の候補市場を調べ、経営会議の資料にまとめる」のほうが、学生は一行で仕事を想像できます。タイトルの組み立て方は[Infraの求人タイトルの付け方](/media/if-title/)が参考になります。

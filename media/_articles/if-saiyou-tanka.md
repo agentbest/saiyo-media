@@ -40,6 +40,10 @@ sources:
 
 長期インターンの採用単価を考えるときは、含める費用を次のように広げます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/data-analysis.jpg" alt="学生がグラフを表示した画面と資料を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 費用の種類 | 例 |
 |---|---|
 | 媒体の費用 | 求人サイトの掲載や成果に応じた費用 |

@@ -51,6 +51,10 @@ related: ["if-chihou", "if-consulting", "if-d2c", "if-fudousan"]
 
 医療・ヘルスケアの企業では、情報管理の取り決めが他の業界より重くなります。長期インターン生を受け入れる前に、次の準備をしておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **守秘義務の取り決め**：雇用契約や誓約書の中で、扱う情報の範囲と守秘の約束を明記する
 2. **アクセス権限の設定**：システムやフォルダの権限を、任せる仕事に必要な範囲に絞る
 3. **初日の説明**：何に触れてよく、何に触れてはいけないかを、具体例で伝える

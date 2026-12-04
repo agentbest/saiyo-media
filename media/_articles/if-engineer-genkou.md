@@ -37,6 +37,10 @@ sources:
 
 Infraの原稿は、学生が確かめる順番に沿って組み立てると読みやすくなります。原稿全体の組み立ては[Infraの求人原稿の書き方](/media/if-genkou/)にまとめていますが、エンジニア職では次の順番を勧めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **何を作っているチームか**：事業とプロダクトを一文で。誰のどんな困りごとを解くサービスか
 2. **一緒に働く人とレビュー**：誰が、どの頻度で、どんな形でコードを見るか
 3. **最初の一か月の流れ**：環境構築、既存コードを読む、小さな修正、という段階で

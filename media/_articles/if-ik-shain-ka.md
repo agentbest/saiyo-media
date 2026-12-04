@@ -23,6 +23,10 @@ sources:
 
 長期インターン生を社員にする道は、一つではありません。本人の状況によって、次のような形があります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-discussion.jpg" alt="学生と社員がノートパソコンを前に業務を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **新卒として入社する**：卒業の時期に合わせて、新卒の採用として迎える
 - **卒業後に入社する**：卒業後しばらくしてから、中途に近い形で迎える
 - **在学中の雇用の形を見直す**：卒業前に働き方を変える。学業との両立を慎重に考える必要がある

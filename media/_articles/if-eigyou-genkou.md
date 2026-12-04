@@ -35,6 +35,10 @@ sources:
 
 一覧で学生の目に入るのはタイトルです。営業職のタイトルは、職種名に加えて「誰に向けた営業か」と「学生がどこから始めるか」を入れると、ほかの営業職の募集と区別がつきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **避けたい例**：「成長したい学生募集｜営業インターン」
 - **書き直した例**：「中小企業の経営者向けの提案営業｜商談の同席から始めるインターン」
 

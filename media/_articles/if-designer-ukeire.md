@@ -23,6 +23,10 @@ sources:
 
 受け入れの計画を立てる前に、1か月後に学生がどうなっていればよいかを一文で決めます。たとえば「自社のデザインの決まりに沿って、依頼を受けたバナーや画面の修正を、確認一回で仕上げられる」といった形です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 デザイナー職で目指す状態を決めるときは、次の三つを確かめます。
 
 - **決まりの理解**：色、文字、余白、部品の使い方など、自社のデザインの決まりを守れるか

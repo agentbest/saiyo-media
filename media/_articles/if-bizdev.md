@@ -23,6 +23,10 @@ sources:
 
 事業開発という職種名は、会社によって中身が大きく違います。新しい取引先の開拓、提携の交渉、新しい商品の検証、既存事業の販路拡大。学生は原稿を読んで、それぞれ違う仕事を想像します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/business-planning.jpg" alt="学生と社員が事業計画の資料を見ながら話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 新しい事業を一から立ち上げる仕事
 - 大手企業との提携を進める仕事
 - 営業に近い、新しい顧客を探す仕事

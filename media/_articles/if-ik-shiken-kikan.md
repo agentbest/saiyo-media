@@ -23,6 +23,10 @@ sources:
 
 試験期間の扱いは、時期を把握するところから始まります。大学や学部によって試験の時期や長さは異なり、レポートの提出が中心の学生もいます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/study-planning.jpg" alt="学生が教科書とノートを広げて勉強する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 受け入れの最初の面談で、次のことを聞いておきます。
 
 - **試験やレポートの締め切りが集中する時期**：学期ごとに、おおよその時期

@@ -25,6 +25,10 @@ Infraで長期インターンの募集を続けていると、「応募が少な
 
 長期インターンの採用を、次の4つの段階に分けます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/applicant-documents.jpg" alt="採用担当者が応募書類と手元のメモを見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 段階 | 見る数 | 見る日数 |
 |---|---|---|
 | 応募 | 応募の数、原稿を見た数（分かる範囲で） | ― |

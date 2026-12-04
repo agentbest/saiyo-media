@@ -62,6 +62,10 @@ sources:
 
 1〜2か月で辞める学生の多くは、仕事を覚える前に放っておかれたと感じています。受け入れ初日は丁寧に説明したが、その後は社員が忙しくなり、質問しにくい状態が続いた。何をすればよいか分からないまま時間が過ぎ、居心地が悪くなって辞める、という流れです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 最初の1か月の予定を先に組む
 
 受け入れる前に、最初の1か月で何を教え、何を任せるかを週ごとに書き出しておきます。

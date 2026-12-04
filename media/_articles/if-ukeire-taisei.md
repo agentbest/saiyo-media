@@ -23,6 +23,10 @@ sources:
 
 担当社員を決めずに受け入れると、次のようなことが起きがちです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **初日に何をすればよいか分からない**：誰に声をかければよいか、学生も社員も分からない
 - **質問の行き先がない**：誰に聞けばよいか分からず、学生が一人で悩む
 - **任される業務がばらばら**：手の空いた社員が思いつきで頼むため、何を身につけているのか見えなくなる

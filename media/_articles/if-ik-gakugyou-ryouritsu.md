@@ -23,6 +23,10 @@ sources:
 
 シフトを組む前に、学生から次の情報を受け取ります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/work-schedule.jpg" alt="カレンダーと手帳を開いて勤務予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **授業の時間割**：曜日ごとの授業の時間と、通学にかかる時間
 - **動かせない予定**：ゼミ、実験、実習、課外活動のうち、休めないもの
 - **学期の区切り**：学期が切り替わる時期と、試験が入りやすい時期

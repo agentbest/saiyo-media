@@ -35,6 +35,10 @@ sources:
 
 タイトルには、書くものと読み手、学生がどこから始めるかを入れます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/assignment-brief.jpg" alt="社員が学生に作業の依頼メモを手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **避けたい例**：「文章を書くのが好きな方歓迎｜ライターインターン」
 - **書き直した例**：「中小企業の経営者向けメディアの記事担当｜既存記事の書き直しから始めるライター」
 

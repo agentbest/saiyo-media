@@ -23,6 +23,10 @@ sources:
 
 長期インターン生を会議に出すと、次のような良いことがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/team-meeting.jpg" alt="インターンと社員のチームがテーブルを囲んで意見を交わす様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **仕事の背景が分かる**：自分の仕事がどんな判断の中で決まったのかが見える
 - **社員の考え方に触れられる**：議論の進め方や、判断の基準を間近で見られる
 - **任される仕事が広がる**：会議の内容を知っていると、関連する仕事を任せやすくなる

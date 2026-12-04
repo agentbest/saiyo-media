@@ -36,6 +36,10 @@ sources:
 
 最初の週は、会社の動画の形式を知ることに使います。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/learning-roadmap.jpg" alt="社員と学生が画面上で育成の流れを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **見本の動画を見る**：字幕の位置と大きさ、色、切り替えの間、音の入り方を書き出す
 - **見本をまねて作る**：同じ素材を使って、見本と同じ形に編集してみる
 - **道具の確認**：編集ソフトの設定、書き出しの形式、ファイルの名前の付け方
