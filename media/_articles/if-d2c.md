@@ -61,6 +61,10 @@ EC・D2C企業の長期インターンの相談で、当社が先に確認する
 
 世界観の資料ができたら、次のような仕事を学生に任せやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **SNSの投稿の下書きと、反応の分析**
 - **商品の撮影の補助と、写真の加工**
 - **商品説明の文章の下書き**

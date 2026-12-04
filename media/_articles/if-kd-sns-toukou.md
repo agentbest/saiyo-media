@@ -75,6 +75,10 @@ SNS投稿の相談で多い思い込みは、「SNSの決まりを細かく作�
 
 同じことが起きないために、受け入れの初日に次の点を伝えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-welcome-kit.jpg" alt="社員が新しいインターンのための資料と備品を用意する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **映さないもの**：パソコンの画面、社内の資料、ホワイトボード、取引先の名前や顔
 - **書かないこと**：社内の会議の中身、公開前のサービス、個人が特定できる社員の話
 - **勧めること**：自分が担当した仕事の感想、学んだこと、会社が公開している情報の紹介

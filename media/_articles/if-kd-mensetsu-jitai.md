@@ -71,6 +71,10 @@ sources:
 
 辞退の連絡が来たときに、短く理由を聞いておくと、次の改善の材料になります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-unanswered-message.jpg" alt="採用担当者が未返信の連絡とメモを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **責めずに聞く**：「今後の参考にしたいので、差し支えなければ」と添えて、一つだけ聞きます
 - **選択肢を示す**：「日程が合わなかった」「他で決まった」「仕事の内容が想像と違った」など、答えやすい形にします
 - **辞退した学生にも感じよく返す**：時期を変えてまた応募してくれる学生や、友人に話してくれる学生もいます

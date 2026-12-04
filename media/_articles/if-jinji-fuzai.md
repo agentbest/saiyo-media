@@ -61,6 +61,10 @@ sources:
 
 兼務で回すには、募集と選考の手間そのものを小さくしておくことも大切です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-offer-letter.jpg" alt="採用担当者が机で内定通知を準備する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **募集の文面を一度しっかり作る**：仕事内容、条件、選考の流れを明記し、問い合わせを減らす
 2. **返信の定型文を用意する**：応募のお礼、日程の候補の提示、合否の連絡の文面を作っておく
 3. **面接の日時を先に決めておく**：週に何枠か面接の時間を固定し、その中から選んでもらう

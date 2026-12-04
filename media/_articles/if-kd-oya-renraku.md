@@ -78,6 +78,10 @@ sources:
 
 保護者からの連絡に慌てないために、次の点を決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-privacy-check.jpg" alt="担当者が画面で取扱注意の情報を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **窓口を一人に決める**：人事など、受け入れ部署以外の人が受ける
 - **答えてよい範囲を決める**：会社の公開情報は答える、本人の情報は本人の同意を得てから
 - **電話を受けた社員の一言を決める**：「本人に確認してから折り返します」

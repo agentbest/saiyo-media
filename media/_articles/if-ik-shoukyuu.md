@@ -71,6 +71,10 @@ sources:
 
 昇給は、受け入れの時点と、判断の時点の二回に分けて伝えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-ad-photo.jpg" alt="採用チームが求人用の職場写真を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **受け入れの時点**：基準の段階と、判断の時期を伝える。いまどの段階から始まるかも伝える
 - **判断の時点**：段階が上がったかどうか、その理由を伝える。上がらなかった場合は、次の段階に何が足りないかを具体的に伝える
 

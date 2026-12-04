@@ -90,6 +90,10 @@ sources:
 
 受け入れから数か月たつと、フィードバックの頻度は落ちていきがちです。指導する社員が忙しくなり、本人も仕事に慣れて質問が減るためです。立て直すときは、次の点を確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-example-feedback.jpg" alt="社員が修正例を見せて学生にフィードバックする様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 週の振り返りの枠が、予定表に残っているか
 - 出勤ごとの一言が、良かった点を含んでいるか
 - 本人が最近、何に迷っているかを社員が知っているか

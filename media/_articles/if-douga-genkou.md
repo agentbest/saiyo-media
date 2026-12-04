@@ -23,6 +23,10 @@ sources:
 
 動画編集を探す学生は、自分がこれまで作ってきた動画と、会社で作る動画を重ねて読みます。原稿を読みながら、次の点を確かめています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-video-timecode.jpg" alt="担当者が画面で動画の編集位置を調整する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **どんな動画を作るのか**：短い縦型の動画なのか、長めの解説動画なのか、広告なのか
 - **何の道具を使うのか**：自分が使い慣れた編集ソフトか、新しく覚える必要があるか
 - **どこまで任せてもらえるのか**：カットや字幕だけか、構成から考えるのか

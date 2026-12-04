@@ -53,6 +53,10 @@ sources:
 
 切り分けの結果に応じて、打ち手を選びます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-agreement-schedule.jpg" alt="担当者が契約書と計画表を並べて確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 原因 | 打ち手 |
 |---|---|
 | 見通しが分からない | 昇給の条件と時期の考え方を文章にして伝える |

@@ -56,6 +56,10 @@ sources:
 
 インターン生を優遇すると、一般の応募者との間に差が生まれます。社内では「インターン生はよく知っているから」という理由で納得されても、外から見ると不公平に映ることがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-application-folders.jpg" alt="採用担当者が応募書類を比較する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 とくに気をつけたいのは、次の点です。
 
 - インターンに参加できる学生は、時間や地理の面で条件が限られる。参加できなかった学生が、本選考で不利にならないか

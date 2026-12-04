@@ -75,6 +75,10 @@ sources:
 
 次に受け入れる学生から遅刻や欠勤を減らすには、初日の伝え方を見直すのが効きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-name-badge.jpg" alt="社員が新しく参加した学生に名札を手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **連絡のルールを書いて渡す**：遅れるとき、休むときの連絡先、方法、期限を一枚にまとめます
 - **ルールの理由を伝える**：連絡がないと、その日の仕事の割り振りが変えられず、誰が困るかを伝えます
 - **試験や授業の予定を先に聞く**：休む可能性のある時期を先に共有しておくと、急な欠勤が減ります

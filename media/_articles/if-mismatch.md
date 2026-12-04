@@ -23,6 +23,10 @@ sources:
 
 インターン経由で入社した社員が感じるずれは、おおむね次の3つに分けられます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-test-checklist.jpg" alt="学生が試行結果をもとにチェックリストを修正する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 種類 | インターン時の見え方 | 入社後の見え方 |
 |---|---|---|
 | 仕事のずれ | 面白い仕事を任せてもらえた | 新人として基礎の仕事から始めることになった |

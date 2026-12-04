@@ -47,6 +47,10 @@ related: ["if-practice-webinars-review", "if-practice-webinars-pilot", "if-pract
 
 以下はウェビナーの制作の依頼メモの書き方で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-wireframe-sketch.jpg" alt="学生が紙に画面レイアウトの下書きを描く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 投影資料の差し替え漏れ |

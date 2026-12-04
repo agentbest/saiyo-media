@@ -35,6 +35,10 @@ sources:
 
 製造業の長期インターンで任せやすい仕事を、3つの領域に分けて挙げます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-task-board.jpg" alt="学生と社員がボードを見ながら作業の順番を整える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **企画・マーケティング**
 
 - 自社製品の用途や導入事例の整理、ウェブサイトや展示会の資料づくり

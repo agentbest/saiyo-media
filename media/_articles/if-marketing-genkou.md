@@ -23,6 +23,10 @@ sources:
 
 学生が「マーケティング」と聞いて思い浮かべる仕事は、人によって違います。広告の運用を思い浮かべる学生もいれば、記事やSNSでの発信、商品の企画、市場の調べものを思い浮かべる学生もいます。原稿で「マーケティング業務全般」と書くと、学生はそれぞれ自分の思い浮かべた仕事を期待して応募してきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-marketing-dashboard.jpg" alt="学生と社員が施策の数値を画面で確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 原稿を書く前に、インターン生に任せる領域を一つか二つに絞ります。
 
 - **広告**：ネット広告の運用の補助、配信結果のまとめ

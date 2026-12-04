@@ -40,6 +40,10 @@ sources:
 
 営業職の原稿では、任せる範囲を段階で示します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **最初の段階**：商談への同席、議事録の作成、提案資料の準備、顧客情報の整理
 2. **次の段階**：決まった型での提案、既存顧客への連絡、小さな商談の一部を担当
 3. **その先**：自分で商談を進める。数字の目標を持つ（持たせる場合）

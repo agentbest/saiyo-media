@@ -37,6 +37,10 @@ sources:
 
 一覧から気になる求人を開いた後、学生は複数の求人を並べて比べます。比べる観点は、おおむね次の順です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-office-welcome.jpg" alt="担当者がオフィスの入口で学生を迎える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 順番 | 観点 | 学生が確かめたいこと |
 |---|---|---|
 | 1 | 仕事内容 | 自分が何をするのか、興味が持てるか |

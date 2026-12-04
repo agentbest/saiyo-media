@@ -25,6 +25,10 @@ sources:
 
 「データ入力」「資料作成」「リスト作成」と業務の名前を並べた仕事内容は、社内の人には十分に見えます。社内の人は、その業務の前後関係や目的を知っているからです。学生はそれを知りません。名前だけを読むと、単純作業を延々と続ける姿を想像しがちです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-task-board.jpg" alt="学生と社員がボードを見ながら作業の順番を整える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 学生が仕事内容で確かめているのは、次の3つです。
 
 - **最初に何をするのか**（入ってすぐの自分の姿）

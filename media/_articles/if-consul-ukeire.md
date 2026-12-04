@@ -71,6 +71,10 @@ sources:
 
 4週目には、小さくてよいので、一つの仕事を最初から最後まで任せてみます。たとえば、社内勉強会の資料を一本、構成から仕上げまで作ってもらう、といった形です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 任せるときは、次の三つを先に伝えます。
 
 1. **何のための資料か**：誰が読み、読んだあとに何を決めるのか

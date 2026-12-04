@@ -62,6 +62,10 @@ sources:
 
 顧客対応は、次のような段階で任せていきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **見る**：社員の対応を横で見る。メールなら社員が書いた文面を読み、打ち合わせなら同席する
 2. **下書きする**：学生が文面を書き、社員が確認してから送る。打ち合わせでは一部の説明を担当する
 3. **型の範囲で任せる**：決まった案内やよくある質問は、確認なしで送る。型にないものは社員に回す

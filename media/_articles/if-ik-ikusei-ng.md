@@ -23,6 +23,10 @@ sources:
 
 育成の失敗で最も多いのは、任せる仕事の選び方です。次の二つは、正反対に見えて、どちらもよく起きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **最初から仕事を渡しすぎる**：意欲のある学生に、社員と同じ量や難しさの仕事を任せる。本人は途中で止まり、聞くこともできずに抱え込む
 - **雑用だけを任せ続ける**：教える時間がないからと、資料の整理や入力だけを任せる。本人は成長を感じられず、続ける理由を失う
 

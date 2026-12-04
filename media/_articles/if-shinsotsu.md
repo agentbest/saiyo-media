@@ -88,6 +88,10 @@ sources:
 
 内定を出したあとは、入社までの期間をどう過ごしてもらうかを決めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-career-choices.jpg" alt="社員が学生の進路の相談を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **インターンを続けてもらうか**：続けてもらう場合は、任せる仕事を少しずつ社員の水準に近づける
 - **他の内定者との関係**：インターン経由の内定者と、一般の応募から内定した人の間で、扱いに差が出すぎないようにする
 - **入社後の配属**：インターンで働いた部署に配属されるかどうかを、早めに伝える

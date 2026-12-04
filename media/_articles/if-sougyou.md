@@ -57,6 +57,10 @@ related: ["if-100nin", "if-30nin", "if-5nin", "if-chihou-kyoten"]
 
 創業期の会社は、働き方の型がまだ決まっていないことが多く、インターン生にも「来られるときに来て」と曖昧に頼みがちです。曖昧な働き方は、学生の側が会社の状況を読んで無理をする原因になります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-intern-and-study.jpg" alt="学生が教科書の横でインターンの予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 受け入れの前に、次の点を決めておきます。
 
 1. **週の勤務日数と時間**：最低限の日数と、上限の時間を決める

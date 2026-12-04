@@ -72,6 +72,10 @@ sources:
 
 社長室や経営企画では、学生が社内の数字や計画に触れる場面があります。原稿には、触れる情報の範囲と、守ってもらう約束があることを書いておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 社内の数字に関わる仕事があること
 - 扱う情報には守秘の約束があり、書面で取り交わすこと
 - 最初は公開されている情報や、社内で共有済みの資料から始めること

@@ -106,6 +106,10 @@ sources:
 
 営業職の原稿を見直すときは、次の点を確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 「コミュニケーション力が身につく」など、どの営業職にも当てはまる言葉で埋まっている
 - 会い方が書かれておらず、飛び込みの有無が分からない
 - 数字の目標について、あるともないとも書かれていない

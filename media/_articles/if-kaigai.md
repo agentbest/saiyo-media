@@ -38,6 +38,10 @@ sources:
 
 語学の要件を決めるときは、仕事の中身から考えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-translation-check.jpg" alt="担当者が原文と翻訳した資料を照らし合わせる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 仕事 | 求められる語学の力 |
 |---|---|
 | 海外の取引先へのメール | ビジネスの文章を書く力、丁寧な表現 |

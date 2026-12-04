@@ -76,6 +76,10 @@ sources:
 
 新卒採用につなげない前提で受け入れるなら、受け入れの目的を次の二つに置き直します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-welcome-kit.jpg" alt="社員が新しいインターンのための資料と備品を用意する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **戦力として**：インターン生が担う仕事を、事業の中で意味のあるものにする。成果を部署の目標の一部として扱う
 - **育成の場として**：社員が後輩を指導する経験を積む機会にする。若手社員を担当にし、教える力を育てる
 

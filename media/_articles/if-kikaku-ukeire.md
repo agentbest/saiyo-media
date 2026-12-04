@@ -90,6 +90,10 @@ sources:
 
 ## 社内の分担
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-first-week-board.jpg" alt="社員と学生が初週の予定をボードで確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 役割 | 担当の例 | やること |
 |---|---|---|
 | 日々の指導 | 題材を担当する社員 | 仕事の渡し方、まとめの添削、週の振り返り |

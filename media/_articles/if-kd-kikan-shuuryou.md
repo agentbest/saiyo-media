@@ -72,6 +72,10 @@ sources:
 
 伝えたあと、最後の勤務日までに次のことを進めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-archive-files.jpg" alt="担当者が終了日を確認して書類を整理する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **引き継ぎの計画**：本人が担っている仕事を一覧にし、引き継ぎ先と手順を決める
 - **残りの仕事の量の調整**：最後の時期に新しい仕事を増やさない
 - **権限とアカウントの整理**：最後の勤務日に、社内のアカウントや共有の設定を外す

@@ -68,6 +68,10 @@ sources:
 
 困りごとが起きたあとの打ち手と、次に起きないための備えを分けて考えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-privacy-check.jpg" alt="担当者が画面で取扱注意の情報を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **起きたあとにすること**
 
 1. 社内の個人情報の担当者に共有する

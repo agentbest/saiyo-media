@@ -58,6 +58,10 @@ sources:
 
 リサーチの仕事では、情報源の確かさが成果の質を左右します。学生と最初に共有しておく決まりがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-reference-search.jpg" alt="学生が参考資料を広げて情報を調べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **一次情報を優先する**：公式の発表、公的な統計、企業の公開資料
 - **出典を毎回記録する**：どこから得た情報か、いつ時点の情報か
 - **出典の不確かな情報は分けて書く**：個人のブログやまとめサイトの情報は、参考として区別する

@@ -91,6 +91,10 @@ sources:
 
 労働時間には、法令で定められた項目があります。次の場面では、社労士や公式の案内で確認してください。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-record-discrepancy.jpg" alt="担当者が資料の不一致を見つけて記録を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 決めた時間を超えて働いていたことが分かったとき
 - 記録の外の作業や、勤務の外の連絡への返信が見つかったとき
 - 休憩の取り方や、深夜の勤務の扱いが分からないとき

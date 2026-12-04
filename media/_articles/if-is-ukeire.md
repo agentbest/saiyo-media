@@ -68,6 +68,10 @@ sources:
 
 3週目から、実際のお客様への連絡を任せます。最初はメールからです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-candidate-invite.jpg" alt="採用担当者が候補者への案内メールを準備する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 資料を請求した会社など、関心を持っている相手へのメールを型に沿って書く
 - 送る前に担当社員が確認し、直したところを学生に伝える
 - 返信が来たら、内容を記録し、次の動きを担当社員と決める

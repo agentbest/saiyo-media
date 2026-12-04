@@ -47,6 +47,10 @@ related: ["if-practice-help-center-review", "if-practice-help-center-pilot", "if
 
 以下はヘルプ記事の編集の依頼メモの書き方で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-video-timecode.jpg" alt="担当者が画面で動画の編集位置を調整する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 画面変更後も旧手順が残る |

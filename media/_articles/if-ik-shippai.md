@@ -39,6 +39,10 @@ sources:
 
 影響が止まったら、原因を探します。見る順番は、会社の側から本人の側へ、です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-record-discrepancy.jpg" alt="担当者が資料の不一致を見つけて記録を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **指示**：何を、いつまでに、どの品質で、が伝わっていたか。口頭だけで済ませていなかったか
 2. **手順**：作業の手順が書かれていたか。書かれていた手順に抜けはなかったか
 3. **確認の体制**：誰かが確認してから外に出る流れになっていたか。確認が省かれていなかったか

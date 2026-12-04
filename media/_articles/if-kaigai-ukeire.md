@@ -85,6 +85,10 @@ sources:
 
 1か月が終わったら、主に見る社員と学生で振り返ります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-progress-journal.jpg" alt="学生が業務の進み具合をノートに記録する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 社内向けの翻訳と、外に出る文章で、直される点はどう変わったか
 - 用語の一覧に加えた言葉と、まだ訳し方に迷う言葉
 - 時差のある相手とのやりとりで、勤務の時間に無理はないか

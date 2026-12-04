@@ -40,6 +40,10 @@ sources:
 
 最初に決めるのは、チームとして持つ仕事です。次のような仕事が、チームに向いています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-office-tour.jpg" alt="チームが新しく来た学生に職場を案内する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **量が多く、手順が決まっている仕事**：記事の更新、データの入力と整理、リストの作成など
 - **継続して回す仕事**：SNSの運用、問い合わせの一次対応、定期の調査など
 - **役割を分けやすい仕事**：企画・作成・確認のように工程が分かれる仕事

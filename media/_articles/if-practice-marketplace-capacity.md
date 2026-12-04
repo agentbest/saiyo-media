@@ -47,6 +47,10 @@ related: ["if-practice-marketplace-work-sample", "if-practice-marketplace-review
 
 以下はモール型ECの運営の受け入れ前の業務棚卸しで使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-product-label.jpg" alt="担当者が実物の商品ラベルと掲載情報を照合する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 商品登録時の項目漏れ |

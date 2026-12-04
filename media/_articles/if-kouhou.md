@@ -97,6 +97,10 @@ SNSの日々の投稿は件数が多く、毎回すべてを確認すると社�
 
 Infraの原稿では、学生が「自分の書いたものがどう外に出るか」を想像できるように書きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-ad-photo.jpg" alt="採用チームが求人用の職場写真を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **担当する発信**：SNS、記事、イベントなど、具体的に
 - **確認の流れ**：社員が確認してから公開すること
 - **一緒に働く社員**：広報の担当者が何人いるか

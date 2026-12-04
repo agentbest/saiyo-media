@@ -59,6 +59,10 @@ sources:
 
 **本人へ**
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-ad-photo.jpg" alt="採用チームが求人用の職場写真を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 断りを受け止めたことと、卒業までの勤務をどうするかを伝えます。続けてくれるなら歓迎すること、辞めるならその時期と引き継ぎの段取りを相談したいことを、はっきり伝えます。断ったことで気まずくなる必要はないと伝えるだけで、残りの期間の働き方が変わります。
 
 **社内へ**

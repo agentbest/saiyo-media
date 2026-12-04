@@ -90,6 +90,10 @@ SNS運用の受け入れで、最初の1か月のうちに学生の意欲が下�
 
 最初の1か月、担当社員に持ってもらうことは次の三つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-first-week-board.jpg" alt="社員と学生が初週の予定をボードで確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **下書きにその日のうちに一言返す**：直しが多いときも、受け取ったことをまず返す
 - **直しの理由を、ルールや目的と結びつけて伝える**：好みではなく、判断の基準として伝える
 - **困ったときの連絡先を決める**：公開のあとに気になる反応があったときに、誰に連絡するか

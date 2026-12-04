@@ -47,6 +47,10 @@ related: ["if-practice-tourism-escalation", "if-practice-tourism-portfolio", "if
 
 以下は観光施設の情報更新の成果物レビューの観点で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-reference-search.jpg" alt="学生が参考資料を広げて情報を調べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 休館日とイベント日程の混在 |

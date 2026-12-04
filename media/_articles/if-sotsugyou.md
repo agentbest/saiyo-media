@@ -83,6 +83,10 @@ sources:
 
 卒業する学生は、会社にとって大切なつながりです。卒業後の関係を保つと、次のような形で返ってくることがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-team-sendoff.jpg" alt="チームが最後の勤務を迎えた学生を送り出す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **後輩の紹介**：大学の後輩やサークルの仲間に、インターン先として紹介してくれる
 - **新卒での応募**：就職活動で、自社を選択肢に入れてくれる
 - **卒業後の相談相手**：後任が困ったときに、短く相談に乗ってくれる

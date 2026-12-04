@@ -38,6 +38,10 @@ sources:
 
 新規事業の仕事を学生に任せるときは、事業全体ではなく、一つの検証を単位にして切り出すと、方向が変わっても学生の仕事が無駄になりにくくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 検証の単位とは、次のような小さな問いです。
 
 - この顧客層は、この課題に困っているか

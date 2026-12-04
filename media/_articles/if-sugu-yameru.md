@@ -111,6 +111,10 @@ sources:
 
 すぐ辞める学生の多くは、辞めると伝える前に、いくつかの兆しを見せています。勤務の日数が少しずつ減る、質問が減る、報告が短くなる、表情が硬くなる。こうした兆しを早めにつかむために、定期的な面談を設けておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-practice-support-call.jpg" alt="社員が見守る中で学生が顧客対応の練習をする様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 面談では、仕事の進み具合だけでなく、次のようなことを聞きます。
 
 1. **今の仕事は、思っていた仕事と比べてどうか**

@@ -49,6 +49,10 @@ sources:
 
 2週目からは、手を動かす仕事を任せます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-first-week-board.jpg" alt="社員と学生が初週の予定をボードで確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 時期 | 任せる仕事の例 | 社員が見る点 |
 |---|---|---|
 | 第2週 | 社員の下書きの表記をそろえる、過去の記事の手直し案を出す | ルールに沿っているか、直した理由を言えるか |

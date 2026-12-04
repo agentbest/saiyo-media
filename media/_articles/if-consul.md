@@ -81,6 +81,10 @@ sources:
 
 コンサル補助の選考では、資料作成の力を見たいと考える会社が多いものです。ただし、学生の資料作成の経験は、授業やゼミの発表資料が中心です。見るべき点は、見た目の美しさより次の点です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-slide-deck.jpg" alt="二人の社員が発表用の資料を一緒に見直す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **一枚に一つのメッセージになっているか**
 2. **結論が先に書かれているか**
 3. **図表が主張を支えているか**

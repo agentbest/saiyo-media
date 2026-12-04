@@ -98,6 +98,10 @@ Infraの運用で、応募の数だけを見ている会社は少なくありま
 
 月に一度の振り返りでは、次の順に見ます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-marketing-dashboard.jpg" alt="学生と社員が施策の数値を画面で確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **継続**：今月、辞めた学生はいるか。理由の分類は何か
 2. **採用**：今月、初日を迎えた学生は何人か。承諾から初日までの日数は
 3. **面接**：今月、面接をした数。応募から面接までの日数は

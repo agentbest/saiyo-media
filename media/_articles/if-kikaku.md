@@ -38,6 +38,10 @@ sources:
 
 学生の企画が資料で止まらないために、社内に次の三つを用意しておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-experiment-sketch.jpg" alt="学生が新規事業の小さな検証計画をまとめる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **一つ目：企画を出す場**
 
 月に一度、学生が企画を発表する時間を決めます。毎週の定例会議の一部でも構いません。発表する場が決まっていると、学生は期限に向けて企画を詰めていけます。

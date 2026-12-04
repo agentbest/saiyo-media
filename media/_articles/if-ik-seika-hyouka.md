@@ -79,6 +79,10 @@ sources:
 
 評価は、決めた時期に、一対一で伝えます。伝える順番は次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-monthly-goals.jpg" alt="社員と学生が机を囲んで月間目標を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. 本人に、決めた三つの項目に沿って自己評価を話してもらう
 2. 担当社員から、結果と進め方を分けて伝える
 3. 次の期間の「できた状態」を一緒に書く

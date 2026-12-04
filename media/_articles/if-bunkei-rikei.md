@@ -38,6 +38,10 @@ sources:
 
 多くの仕事は、文系・理系で分けなくても募集できます。その場合は、文理の言葉を使わず、仕事の中身と前提知識で書きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 書き方 | 例 |
 |---|---|
 | 文理で書く | 「理系学生歓迎」「文系の方も活躍中」 |

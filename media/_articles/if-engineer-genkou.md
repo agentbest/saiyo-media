@@ -62,6 +62,10 @@ Infraの原稿は、学生が確かめる順番に沿って組み立てると読
 
 この二つは、抽象的な言葉で済ませると効果がなくなります。「丁寧にサポートします」「成長できる環境です」では、学生は他社の原稿と区別できません。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-code-pair-review.jpg" alt="エンジニアと学生がパソコンでコードを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 レビューについては、次の三つを書きます。
 
 - **誰が見るか**：入社何年目くらいのエンジニアか、チームの責任者か

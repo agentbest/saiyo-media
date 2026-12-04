@@ -72,6 +72,10 @@ sources:
 
 原因ごとの打ち手を整理します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-availability-talk.jpg" alt="学生と担当者が手帳を見て勤務可能な日を相談する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 原因 | 受け入れ側の打ち手 |
 |---|---|
 | 仕事が単調 | 同じ作業の中に判断する部分を加える、結果を誰が使っているかを見せる |

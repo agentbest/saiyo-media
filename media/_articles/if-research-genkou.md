@@ -23,6 +23,10 @@ sources:
 
 リサーチ職を探す学生は、大学での調べ物と、会社での調べ物の違いを知りたがっています。原稿を読みながら、次の点を確かめています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-reference-search.jpg" alt="学生が参考資料を広げて情報を調べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **何を調べるのか**：業界や競合なのか、顧客の声なのか、新しい事業の候補なのか
 - **どうやって調べるのか**：公開情報を集めるのか、話を聞くのか、数字を集計するのか
 - **調べたものがどう使われるのか**：誰が読み、何を決めるのに使うのか

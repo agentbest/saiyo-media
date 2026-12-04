@@ -83,6 +83,10 @@ sources:
 
 フィードバックを返すときは、次の順番で話すと伝わりやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-example-feedback.jpg" alt="社員が修正例を見せて学生にフィードバックする様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **事実**：何が起きたか。具体的な業務や場面を挙げる
 2. **よかった点**：その中でできていたこと
 3. **次に変えてほしい点**：一つか二つに絞る

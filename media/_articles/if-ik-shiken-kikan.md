@@ -60,6 +60,10 @@ sources:
 
 試験期間中に、本人の希望で勤務を続ける学生もいます。その場合でも、任せる仕事の種類は普段と分けて考えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-shift-timetable.jpg" alt="担当者が勤務表と大学の時間割を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **続けてよい仕事**：締め切りのない作業、短い時間で区切れる作業、本人が慣れている作業
 - **止める仕事**：締め切りがある作業、顧客や社外とのやり取りが要る作業、新しく覚える作業
 - **任せない仕事**：休んだときに誰も代われない作業

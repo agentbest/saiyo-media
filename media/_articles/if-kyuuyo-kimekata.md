@@ -107,6 +107,10 @@ sources:
 
 給与を決めたら、募集の文面にどう書くかも考えます。同じ金額でも、書き方で学生の受け止め方は変わります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-agreement-schedule.jpg" alt="担当者が契約書と計画表を並べて確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **計算の方法を明記する**：時給なのか、日給なのか、月ごとの金額なのか
 2. **金額の幅がある場合は理由を書く**：経験や任せる仕事によって変わる場合は、その基準を書く
 3. **交通費の扱いを書く**：支給するかどうか、上限があるかどうか

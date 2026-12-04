@@ -90,6 +90,10 @@ sources:
 
 最初の1か月、編集担当の社員に持ってもらうことは次の三つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-draft-crosscheck.jpg" alt="学生が原稿の下書きと取材メモを照合する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **直しを返す目安を守る**：直しが多いときも、いつまでに返すかを先に伝える
 - **直しを分けて返す**：ルール、読み手、好みに分けて、理由を添える
 - **書き直しの後の変化を伝える**：よくなった点を具体的に伝える

@@ -41,6 +41,10 @@ sources:
 
 学生のもとには、複数の会社から連絡が届くことがあります。その中で開いて読むかどうかは、件名と書き出しで決まります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-unanswered-message.jpg" alt="採用担当者が未返信の連絡とメモを確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **件名**：職種と、学生の何に触れたかを入れる。「インサイドセールスのインターン｜接客アルバイトの経験を拝見しました」
 - **書き出し**：会社紹介から始めず、プロフィールのどこを読んだかから始める
 - **2〜3行目**：任せる業務を一行で伝える

@@ -81,6 +81,10 @@ sources:
 
 指示の出し方は、職場の社員と学生の間のことなので、外に出せる部分は限られます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-pending-decision.jpg" alt="学生が保留の項目について上司に確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **社内で持つこと**：指示の窓口の決定、日々の指示、伝わったかの確かめ、任せる仕事の判断
 - **外に出せること**：指示の型や初日の資料を作る作業、受け入れの設計の見直しの相談、社員向けの受け入れの説明の段取り
 

@@ -47,6 +47,10 @@ related: ["if-practice-warehouse-data-escalation", "if-practice-warehouse-data-p
 
 以下は在庫データの照合の成果物レビューの観点で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-slide-deck.jpg" alt="二人の社員が発表用の資料を一緒に見直す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 差異の理由が引き継がれない |

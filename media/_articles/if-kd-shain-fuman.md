@@ -83,6 +83,10 @@ sources:
 
 社員の不満への対応は、社内の関係に関わることなので、中心は社内で持ちます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-office-tour.jpg" alt="チームが新しく来た学生に職場を案内する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **社内で持つこと**：受け入れの目的の共有、担当社員の時間の確保、期待する水準の決定、社員との振り返り
 - **外に出せること**：受け入れの設計の見直しの相談、期待する水準や初日の資料を作る作業、次の募集で任せる仕事と求める姿勢を具体的に書くこと
 

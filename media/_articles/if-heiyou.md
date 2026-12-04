@@ -81,6 +81,10 @@ sources:
 
 併用するときは、工数と予算を媒体ごとにどう配分するかを決めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-review-time.jpg" alt="社員が確認に必要な時間をカレンダーで確保する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 工数
 
 - 原稿の作成と更新の時間は、媒体の数だけ増える

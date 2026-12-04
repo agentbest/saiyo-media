@@ -23,6 +23,10 @@ sources:
 
 責任範囲が曖昧なまま受け入れると、次のようなことが起きがちです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-approval-map.jpg" alt="社員が承認手順を図で整理する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **確認が多すぎる**：本人が失敗を恐れて、小さなことまで社員に聞く。社員の作業が細切れになる
 - **確認が少なすぎる**：本人が「任された」と受け止め、社員が持つべき判断まで一人で進める
 - **責任の押しつけ**：問題が起きたとき、誰が判断したのかが曖昧になり、本人が責められる

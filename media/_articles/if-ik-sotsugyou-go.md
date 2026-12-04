@@ -87,6 +87,10 @@ sources:
 
 卒業生は、受け入れの期間全体を外から振り返れる立場にいます。在学中には言いにくかったことも、卒業後なら話してもらえることがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-archive-files.jpg" alt="担当者が終了日を確認して書類を整理する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **最初の週で困ったこと**：独り立ちまでの段取りで、足りなかった説明や準備
 - **続けてよかったこと**：振り返りや面談のうち、役に立ったもの
 - **後輩に伝えたいこと**：次に入る学生が、最初に知っておくとよいこと

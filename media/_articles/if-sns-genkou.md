@@ -89,6 +89,10 @@ SNS運用の原稿で、書き漏れが多いのが次の二つです。
 
 SNS運用では、応募の時点で何を見せてもらうかを原稿に書いておくと、応募と選考が進めやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-application-folders.jpg" alt="採用担当者が応募書類を比較する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 自社のアカウントを見て、気になった投稿と、その理由
 - 好きな企業のアカウントと、どこが好きか
 - 画像や文章をつくった経験があれば、その例

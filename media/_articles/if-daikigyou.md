@@ -67,6 +67,10 @@ related: ["if-100nin", "if-30nin", "if-5nin", "if-chihou-kyoten"]
 
 新規事業部門では、仕事の正解が決まっていないことが多く、学生にとっては難しさと面白さが同居しています。仕事を渡すときは、次の点を意識します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-experiment-sketch.jpg" alt="学生が新規事業の小さな検証計画をまとめる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **問いの形で渡す**：「この顧客層は、本当にこの課題を抱えているか」のように、確かめたいことを示す
 2. **進め方は一緒に決める**：最初は聞き取りの相手や調べ方を一緒に考え、慣れたら任せる
 3. **結果を部門の判断に使う**：インターン生が集めた情報が、部門の会議でどう使われたかを伝える

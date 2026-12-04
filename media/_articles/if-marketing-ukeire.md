@@ -88,6 +88,10 @@ sources:
 
 最初の1か月、担当社員に持ってもらうことは次の三つです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-marketing-dashboard.jpg" alt="学生と社員が施策の数値を画面で確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **週に一度、数字を一緒に見る時間**：レポートを前に、数字の動きと理由を話す
 - **レポートを使ったことを伝える**：社内でどう使ったかを、短く学生に返す
 - **試す範囲を決める**：学生が変えてよい範囲と、相談が要る範囲を先に線引きする

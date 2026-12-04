@@ -61,6 +61,10 @@ sources:
 
 リモートの長期インターンで最も多い困りごとは、「学生が何をしているか分からない」と「学生が困っていても言い出せない」の2つです。どちらも、連絡の頻度を決めておくことで防げます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-remote-learning.jpg" alt="学生がオンラインで学習記録を社員と見直す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 毎日の連絡
 
 - **始業の連絡**：その日にやることを短く書く（チャットで数行）

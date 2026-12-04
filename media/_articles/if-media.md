@@ -34,6 +34,10 @@ Webメディア、出版、動画のメディア。メディアの会社の長�
 
 メディアの仕事を、編集と運営の二つの面で分けると、学生に任せやすい仕事が見えてきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-draft-crosscheck.jpg" alt="学生が原稿の下書きと取材メモを照合する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **編集の面**
 
 - 記事のテーマの案出し

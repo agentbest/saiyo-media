@@ -92,6 +92,10 @@ sources:
 
 ## 社内の分担
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-reference-search.jpg" alt="学生が参考資料を広げて情報を調べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 役割 | 担当の例 | やること |
 |---|---|---|
 | 日々の指導 | 調べ物を渡す社員 | 問いの渡し方、途中の方向の確認、報告の添削 |

@@ -71,6 +71,10 @@ sources:
 
 育成計画は、一枚の表にまとめておくと、指導する社員が替わっても引き継げます。項目は次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-monthly-goals.jpg" alt="社員と学生が机を囲んで月間目標を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 節目 | 任せている仕事 | 一人でできること | 確認する人 | 確認の方法 |
 |---|---|---|---|---|
 | 3か月 | 決まった作業の名前 | 確認なしで回せる範囲 | 指導する社員 | 週の振り返りで確認 |

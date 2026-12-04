@@ -23,6 +23,10 @@ Infraに長期インターンの求人を掲載したものの、担当者が忙
 
 運用が止まっている状態は、次のような形で表れます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-restart-project.jpg" alt="担当者同士が止まった仕事の再開手順を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 募集原稿が、掲載したときのまま更新されていない
 - 応募が来ても、返信までに何日もかかっている、あるいは返信していない
 - 管理画面を開く担当者が決まっていない

@@ -86,6 +86,10 @@ sources:
 
 リモートでは、勤務の時間が見えにくくなります。学生が長く働きすぎていないか、逆に勤務の記録と実際の作業がずれていないかを確かめる仕組みが要ります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-remote-learning.jpg" alt="学生がオンラインで学習記録を社員と見直す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **勤務の記録の付け方を決める**：始まりと終わりの時刻を、どの方法で記録するかを決める
 - **時間外の連絡を控える**：急ぎでない連絡は勤務の時間内にする
 - **働く環境を確かめる**：使う機器、通信、情報を扱う場所について、守ってほしいことを伝える

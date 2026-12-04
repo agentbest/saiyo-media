@@ -62,6 +62,10 @@ sources:
 
 最初の仕事は、学生が自分にできそうかを判断する材料です。名詞を並べるのではなく、誰の指示で、何を、どんな形で仕上げるかを書きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 弱い書き方：「リサーチ、資料作成、データ整理」
 - 伝わる書き方：「コンサルタントが決めたテーマについて、公開情報から業界の動きを調べ、要点を一枚にまとめる。最初は社員が構成を示し、学生は中身を埋める」
 

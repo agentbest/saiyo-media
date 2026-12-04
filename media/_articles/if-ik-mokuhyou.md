@@ -83,6 +83,10 @@ sources:
 
 目標は、立てたときの状況に合わせたものです。状況が変われば、目標も変えます。直すタイミングは次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-monthly-goals.jpg" alt="社員と学生が机を囲んで月間目標を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **目標が早く達成できた**：次の段階の仕事を足し、力の目標も一段上げる
 2. **目標に届かない**：仕事の手順や質問できる相手が足りているかを先に確かめる。本人の努力だけの問題にしない
 3. **学期が切り替わった**：出勤できる時間が変わったら、量に関わる目標を見直す

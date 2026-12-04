@@ -47,6 +47,10 @@ related: ["if-practice-survey-quality-work-sample", "if-practice-survey-quality-
 
 以下はアンケート調査の集計の受け入れ前の業務棚卸しで使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-survey-sorting.jpg" alt="学生がアンケートの回答を項目別に分類する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 設問の対象外を未回答と集計する |

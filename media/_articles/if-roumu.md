@@ -36,6 +36,10 @@ sources:
 
 ## 確認する順番
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-agreement-schedule.jpg" alt="担当者が契約書と計画表を並べて確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 1. 雇用にあたるかを確かめる
 
 最初に確かめるのは、受け入れる長期インターンが雇用にあたるかどうかです。一般的には、会社の指示のもとで仕事をし、その対価として報酬を受け取る形であれば、雇用にあたると考えられます。

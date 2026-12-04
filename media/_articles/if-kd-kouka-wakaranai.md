@@ -23,6 +23,10 @@ sources:
 
 効果が分からないという状態は、次のような形で表れます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-marketing-dashboard.jpg" alt="学生と社員が施策の数値を画面で確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 受け入れを続けるかの判断を、担当者の感覚で決めている
 - 経営者に説明を求められても、具体的な事柄が出てこない
 - 部署ごとに「役に立っている」「手間が増えた」と評価が割れている

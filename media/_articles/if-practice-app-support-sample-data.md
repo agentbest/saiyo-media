@@ -47,6 +47,10 @@ related: ["if-practice-app-support-brief", "if-practice-app-support-backup", "if
 
 以下はアプリの問い合わせ分析の練習用データの作り方で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-survey-sorting.jpg" alt="学生がアンケートの回答を項目別に分類する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 同じ質問の再入電 |

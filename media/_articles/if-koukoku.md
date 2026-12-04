@@ -38,6 +38,10 @@ sources:
 
 広告・Web業界の仕事を、締め切りとの距離で分けると、学生に任せやすい仕事が見えてきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-task-board.jpg" alt="学生と社員がボードを見ながら作業の順番を整える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **締め切りに追われにくい仕事（学生の軸にしやすい）**
 
 - 広告やSNSの数字の週次のまとめ

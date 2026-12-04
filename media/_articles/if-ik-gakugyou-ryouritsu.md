@@ -85,6 +85,10 @@ sources:
 
 シフトが組めても、仕事の割り振りが合っていなければ、両立は続きません。勤務の時間が短い学生に、毎日の対応が要る仕事を任せると、休んだ日に仕事が止まります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-shift-timetable.jpg" alt="担当者が勤務表と大学の時間割を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **固定の枠に置く仕事**：週ごとに進める作業、定例への参加、振り返り
 - **変動の枠に置く仕事**：締め切りに余裕のある調べ物、資料の下書き、データの整理
 - **任せない仕事**：毎日決まった時間に返事が要る対応、本人が休むと誰も代われない作業

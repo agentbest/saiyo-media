@@ -97,6 +97,10 @@ sources:
 
 内定から入社までの期間は、本人にとって進路を確かめ直す時期でもあります。インターンの仕事の振り返りとは別に、入社に向けた面談を節目ごとに設けます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-career-choices.jpg" alt="社員が学生の進路の相談を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **内定の直後**：インターンを続けるか、続けるならどのくらいの量かを決める
 - **卒業の前の時期**：学業の状況を確かめ、インターンを終える日を見直す
 - **入社の前**：配属や入社後の仕事について、本人の疑問に答える

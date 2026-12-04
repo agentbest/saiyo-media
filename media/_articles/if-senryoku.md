@@ -27,6 +27,10 @@ related: ["if-ikusei-jikan", "if-bunkei-rikei", "if-choukika", "if-gakugyou"]
 
 ## 原因を切り分ける順番
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-record-discrepancy.jpg" alt="担当者が資料の不一致を見つけて記録を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 1. 期待の大きさ
 
 最初に確かめるのは、期待の大きさが現実的だったかです。長期インターン生は、週に限られた日数と時間で働く学生です。社員と同じ量の仕事を、同じ速さでこなすことを期待すると、どうしても差が出ます。

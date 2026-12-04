@@ -99,6 +99,10 @@ sources:
 
 インサイドセールスの原稿を見直すときは、次の点を確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 冒頭で、連絡する相手が分かるか
 - 電話以外の手段や、準備と記録の仕事が書かれているか
 - 話す内容に型があること、練習の時間があることが書かれているか

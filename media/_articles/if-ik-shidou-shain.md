@@ -84,6 +84,10 @@ sources:
 
 指導役を続けてもらうには、会社としての配慮が要ります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-review-time.jpg" alt="社員が確認に必要な時間をカレンダーで確保する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **時間を仕事として認める**：指導の時間を本来の仕事量から差し引く
 2. **振り返りの場を持つ**：月に一度ほど、部署の責任者と指導役で、受け入れの様子を話す
 3. **交代の仕組みを決める**：指導役が忙しい時期に、代わりを務める社員を決めておく

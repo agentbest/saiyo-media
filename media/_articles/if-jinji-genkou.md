@@ -61,6 +61,10 @@ sources:
 
 任せる仕事は、「採用業務のサポート」とまとめず、作業の名前で並べます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **日程の調整**：面接や面談の日程を候補者と調整する連絡
 - **説明会の準備と運営**：資料の準備、会場や配信の手配、当日の進行の補助
 - **文面の下書き**：求人原稿やスカウトの文面、採用ページの記事の下書き

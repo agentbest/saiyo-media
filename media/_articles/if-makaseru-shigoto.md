@@ -82,6 +82,10 @@ sources:
 
 切り出した仕事を渡すときは、次の点を伝えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-task-board.jpg" alt="学生と社員がボードを見ながら作業の順番を整える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **作業の目的**：なぜこの作業が必要で、結果が誰に何に使われるか
 2. **終わりの形**：どんな状態になったら完成か
 3. **見本**：過去の例や、完成形の見本

@@ -56,6 +56,10 @@ sources:
 
 同じ説明を繰り返している場合は、説明を手順書にします。手順書は立派なものである必要はありません。画面の写真に短い説明を添えたもの、作業の様子を録画したものでも十分です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-manual-reading.jpg" alt="学生が机で業務マニュアルを読む様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 手順書をつくるときのコツは、次のとおりです。
 
 - 最初の学生に教えるときに、学生自身に手順書を書いてもらう

@@ -68,6 +68,10 @@ sources:
 
 社員が5名以下でも、受け入れの役割を代表一人に集中させないほうが続きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-welcome-kit.jpg" alt="社員が新しいインターンのための資料と備品を用意する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **代表**：面接、仕事の方向づけ、月に一度の振り返り
 - **社員の一人**：日々の質問への対応、作業の確認
 - **インターン生本人**：週の作業の記録と報告

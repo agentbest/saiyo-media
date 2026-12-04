@@ -23,6 +23,10 @@ sources:
 
 学業との両立が崩れると、次のような症状が現れます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-intern-and-study.jpg" alt="学生が教科書の横でインターンの予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **勤務の日数が急に減る**：直前になって休みの連絡が増える
 - **連絡が遅くなる**：チャットの返信が遅れ、作業の進み具合が見えなくなる
 - **仕事の質が落ちる**：疲れや焦りで、仕上がりにミスが増える

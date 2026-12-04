@@ -89,6 +89,10 @@ sources:
 
 数か月たってから辞める学生は、仕事に慣れて手応えがなくなったか、学業や就職活動との両立が難しくなったかのどちらかであることが多くあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-shift-timetable.jpg" alt="担当者が勤務表と大学の時間割を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 任せる範囲を段階的に広げる
 
 同じ作業が続いていると感じさせないよう、数か月ごとに任せる範囲を広げます。新しい業務を足す、判断を任せる、後輩のインターン生に教える役割を任せる、といった形です。

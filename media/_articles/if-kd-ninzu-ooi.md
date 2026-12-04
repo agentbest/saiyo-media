@@ -89,6 +89,10 @@ sources:
 
 人数が増えると、募集と選考の作業も増えます。管理が追いつかない時期には、社内の時間を日々の受け入れに集め、それ以外を外に出すことも検討します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-interview-calendar.jpg" alt="学生がスマートフォンで面接の日程を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **外に出しやすいこと**：募集原稿の作成と更新、応募への一次対応、面接日程の調整
 - **社内に残すこと**：仕事の割り振りと確認、面談、採用と評価の判断、まとめ役の指名
 

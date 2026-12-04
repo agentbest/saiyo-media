@@ -77,6 +77,10 @@ related: ["if-100nin", "if-30nin", "if-5nin", "if-daikigyou"]
 
 拠点のインターン生は、本社のインターン生や社員と接する機会が少なく、会社の全体像が見えにくくなります。つながりを作るために、次のような工夫があります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-name-badge.jpg" alt="社員が新しく参加した学生に名札を手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **本社の初日の説明にオンラインで参加する**：会社の事業や働き方のルールを、本社のインターン生と同じ形で聞く
 2. **本社のインターン生との交流**：オンラインで月に一度、仕事の様子を共有する
 3. **本社への訪問の機会**：受け入れ期間中に一度、本社を訪れて社員と話す

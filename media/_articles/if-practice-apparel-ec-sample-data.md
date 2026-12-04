@@ -47,6 +47,10 @@ related: ["if-practice-apparel-ec-brief", "if-practice-apparel-ec-backup", "if-p
 
 以下はアパレルECの運営の練習用データの作り方で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-product-label.jpg" alt="担当者が実物の商品ラベルと掲載情報を照合する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | サイズ表と現物の不一致 |

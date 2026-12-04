@@ -23,6 +23,10 @@ sources:
 
 長期インターンと一口に言っても、学生が経験している中身はさまざまです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-portfolio-review.jpg" alt="学生が印刷した作品を見せながら説明する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 経験の型 | 内容の例 |
 |---|---|
 | 作業中心 | 決まった手順の作業を繰り返す。データ入力、調べもの、資料の整形など |

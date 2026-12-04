@@ -23,6 +23,10 @@ sources:
 
 費用の説明に詰まるとき、次のような状態になっていることが多いです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-manual-reading.jpg" alt="学生が机で業務マニュアルを読む様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 媒体の費用だけを示し、受け入れにかかる他の費用が見えていない
 - 「何が得られるか」を聞かれて、感覚的な答えしかできない
 - アルバイトや新卒採用の費用との違いを説明できない

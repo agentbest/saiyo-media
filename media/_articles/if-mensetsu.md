@@ -97,6 +97,10 @@ sources:
 
 面接が終わったら、その日のうちに判断するのが基本です。判断の基準は、3項目のうちどれか一つでも明らかにずれていないかです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-interview-calendar.jpg" alt="学生がスマートフォンで面接の日程を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **時間**：必要な勤務日数を確保できる見込みがあるか
 - **教わる力**：説明を受けて、自分の言葉で言い直せたか。質問できたか
 - **目的**：やりたいことと任せる業務に重なりがあるか

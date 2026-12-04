@@ -37,6 +37,10 @@ sources:
 
 速くしようとする前に、今どこで日数がかかっているかを測ります。直近の応募について、次の日付を書き出します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-availability-talk.jpg" alt="学生と担当者が手帳を見て勤務可能な日を相談する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 区間 | 測る日数 |
 |---|---|
 | 応募 → 一通目の連絡 | 初回連絡までの日数 |

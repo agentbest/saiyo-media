@@ -25,6 +25,10 @@ sources:
 
 面談で「志望度が低い」と判断される学生には、いくつかの型があります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-compare-listings.jpg" alt="学生がタブレットで二つの求人を比較する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **比較している学生**：複数の会社に応募していて、面談で条件や仕事内容を聞き比べている
 - **言葉にできていない学生**：興味はあるが、何に惹かれたのかを説明する練習をしていない
 - **経験を積みたいだけの学生**：業界や会社への関心より、「何か実務をやってみたい」が先に立っている

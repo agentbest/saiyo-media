@@ -23,6 +23,10 @@ sources:
 
 ライター・編集の原稿を開いた学生は、次の点を確かめています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-draft-crosscheck.jpg" alt="学生が原稿の下書きと取材メモを照合する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **書くもの**：自社メディアの記事か、取材記事か、商品の説明か、メールマガジンか
 - **読み手**：誰に向けて書くのか。会社の経営者か、一般のお客様か、学生か
 - **担う範囲**：書くだけか、構成も考えるか、取材や編集もするか

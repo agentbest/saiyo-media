@@ -74,6 +74,10 @@ sources:
 
 既存のタイトルを見直すときは、次の順で進めると迷いません。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-app-demo.jpg" alt="社員が学生に業務用アプリの操作を見せる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **本文の冒頭3行を読む**：任せる業務が書かれているか確認する。書かれていなければ、先に本文を直す
 2. **職種と動作を抜き出す**：冒頭から「何を」「どうする」を一つずつ取り出す
 3. **対象か始めやすさを1つ足す**：その仕事を選ぶ学生が気にすることを1つだけ選ぶ

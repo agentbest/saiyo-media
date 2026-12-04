@@ -61,6 +61,10 @@ sources:
 3. **出勤した日の仕事を先に決めておく**：来た日に何をするかが決まっていると、待つ時間が減り、来る理由ができます
 4. **少ない日数でも任せられる仕事を切り出す**：日数が限られる学生には、短い時間で区切りがつく仕事を任せます
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-shift-timetable.jpg" alt="担当者が勤務表と大学の時間割を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 勤務日数の決め方は[長期インターンの勤務日数とシフトの決め方](/media/if-shift/)で、試験期間の扱いは[長期インターンと学業の両立｜試験期間をどう扱うか](/media/if-gakugyou/)で詳しく書いています。
 
 ### 法令で定められた項目に注意する

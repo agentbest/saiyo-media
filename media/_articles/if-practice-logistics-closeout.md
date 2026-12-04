@@ -47,6 +47,10 @@ related: ["if-practice-logistics-capacity", "if-practice-logistics-brief", "if-p
 
 以下は物流センターの業務改善の最終出勤日の業務整理で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-inventory-codes.jpg" alt="物流の担当者が在庫データと商品番号を照合する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 引き継ぎ後に作業地点が分からない |

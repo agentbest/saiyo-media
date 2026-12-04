@@ -47,6 +47,10 @@ Webアクセシビリティの点検で長期インターンを採るとき、�
 
 以下はWebアクセシビリティの点検の練習用データの作り方で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-sales-notes.jpg" alt="営業アシスタントが商談の記録とカタログを整理する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | フォームの入力エラーから戻れない |

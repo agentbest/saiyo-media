@@ -33,6 +33,10 @@ IT・SaaS企業の採用は、中途の経験者採用が中心になりやす�
 
 IT・SaaS企業で長期インターンの学生に任せられる仕事を、職種ごとに洗い出すと次のようになります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-task-board.jpg" alt="学生と社員がボードを見ながら作業の順番を整える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 職種 | 学生に任せやすい仕事 |
 |---|---|
 | 開発 | 社内ツールの改修、テスト、既存コードの小さな修正 |

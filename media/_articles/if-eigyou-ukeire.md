@@ -50,6 +50,10 @@ sources:
 
 2週目は、同席の記録を議事録の形にまとめる練習をします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-sales-notes.jpg" alt="営業アシスタントが商談の記録とカタログを整理する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 議事録の型（お客様の状況、困りごと、こちらの提案、次にやること）を渡す
 - 同席した商談ごとに議事録を作り、担当社員が赤を入れる
 - 顧客管理の表やシステムに、商談の内容を入力する

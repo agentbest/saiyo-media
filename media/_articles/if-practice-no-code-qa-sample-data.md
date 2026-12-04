@@ -47,6 +47,10 @@ related: ["if-practice-no-code-qa-brief", "if-practice-no-code-qa-backup", "if-p
 
 以下はノーコード業務改善の検証の練習用データの作り方で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-example-feedback.jpg" alt="社員が修正例を見せて学生にフィードバックする様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 申請フローの例外で処理が止まる |

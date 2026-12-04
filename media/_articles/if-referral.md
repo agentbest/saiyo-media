@@ -90,6 +90,10 @@ sources:
 
 インターン生からの紹介は、長期インターンの募集だけでなく、新卒採用の入口にもなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-career-choices.jpg" alt="社員が学生の進路の相談を聞く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - インターン生の友人や後輩が、新卒の本選考に応募してくる
 - インターン生が、会社の説明会やイベントに友人を誘ってくる
 - 卒業したインターン生が、大学の後輩に会社を勧める

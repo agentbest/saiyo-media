@@ -23,6 +23,10 @@ sources:
 
 事業開発を探す学生は、仕事の中身がまだはっきりしないまま原稿を開くことが多くあります。営業に近いのか、企画に近いのか、経営者の補佐なのか。読みながら、次の点を確かめています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-experiment-sketch.jpg" alt="学生が新規事業の小さな検証計画をまとめる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **毎日何をするのか**：調べ物なのか、電話やメールなのか、資料づくりなのか
 - **誰の隣で働くのか**：代表なのか、事業の責任者なのか、営業チームなのか
 - **どこまで自分で決められるのか**：案を出すだけか、実際に動かせるのか

@@ -75,6 +75,10 @@ sources:
 
 受け入れが決まったら、インターン中に作ったものの扱いを最初に決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-portfolio-review.jpg" alt="学生が印刷した作品を見せながら説明する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **権利は誰に帰属するか**：雇用契約や誓約書の中で確認する
 - **ポートフォリオへの掲載を認めるか**：認めるなら、公開後に限る、社名を出さない、などの条件を決める
 - **未公開の制作物**：公開前のサービスや取引先の案件は、掲載できない範囲として伝える

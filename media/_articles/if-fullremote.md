@@ -95,6 +95,10 @@ sources:
 
 フルリモートの受け入れでは、インターン生が自宅や大学など、会社の外で仕事をします。情報の扱いについて、受け入れの前に次の点を決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-video-interview.jpg" alt="画面越しの面接で学生が説明する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **使う端末**：会社が貸し出すのか、本人の端末を使うのか。本人の端末を使う場合の約束
 - **アカウントと権限**：チャットや共有のフォルダで、どこまで見られるようにするか
 - **作業する場所**：大学の共用の場所やカフェで作業してよいか、画面をのぞかれない配慮

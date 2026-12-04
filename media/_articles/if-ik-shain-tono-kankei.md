@@ -37,6 +37,10 @@ sources:
 
 長期インターン生に関わる社員は、役割で分けて考えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-office-tour.jpg" alt="チームが新しく来た学生に職場を案内する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 役割 | 関わる場面 |
 |---|---|
 | 担当社員 | 仕事の割り振り、日々の確認、振り返り |

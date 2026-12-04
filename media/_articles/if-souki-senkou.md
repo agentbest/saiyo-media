@@ -55,6 +55,10 @@ sources:
 
 早期選考は、学生が会社を選ぶ場でもあります。インターン生は会社をよく知っているように見えますが、知っているのは受け入れ部署の仕事だけということが多くあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-interview-notes.jpg" alt="面接担当者が会話の内容を記録する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 選考の中に、次のような機会を組み込みます。
 
 - **配属の可能性がある部署の社員と話す**：面接とは別に、質問を受ける場として設ける

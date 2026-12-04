@@ -38,6 +38,10 @@ SNSや動画配信サービスでの発信が増え、動画編集を長期イ�
 
 動画の制作は、おおよそ次の流れで進みます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-product-photo-check.jpg" alt="担当者が梱包された商品と撮影画像を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **企画**：何を、誰に向けて、どのくらいの長さで伝えるか
 2. **構成**：場面の順番、話す内容、文字の入れ方
 3. **撮影**：素材を撮る

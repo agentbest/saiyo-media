@@ -53,6 +53,10 @@ sources:
 
 線の引き方の例は次のとおりです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 学生リーダーに任せること | 社員が持ち続けること |
 |---|---|
 | 作業の手順の説明、日々の質問への一次対応 | 仕事の優先順位と最終の判断 |

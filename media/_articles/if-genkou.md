@@ -78,6 +78,10 @@ Infraは、学生向けの長期インターン求人サイトです。掲載を
 - **条件を面接で話すつもりで省く**：省いた条件は、応募の前に学生が離れる理由になります
 - **一度書いたら更新しない**：任せる業務やインターン生の様子は変わります。季節ごとに見直すと、原稿と実態のずれが小さく保てます
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 仕事内容の段の書き方は、[長期インターンの仕事内容の書き方](/media/if-shigoto-naiyou/)でもう一段細かく扱っています。
 
 ## 社内の分担

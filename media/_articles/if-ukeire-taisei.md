@@ -70,6 +70,10 @@ sources:
 
 担当社員の時間は、次のように予定に組み込みます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-review-time.jpg" alt="社員が確認に必要な時間をカレンダーで確保する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **最初の2週間は多めに**：初日から数日は、教える時間を長めに確保する
 - **その後は定例を決める**：週1回の振り返り、毎日の短い確認の時間
 - **質問への対応時間を決める**：いつでも対応するのではなく、時間帯を決めると担当社員の負担が減る

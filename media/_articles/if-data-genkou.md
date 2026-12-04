@@ -61,6 +61,10 @@ sources:
 
 作業の中身は、「データ分析」とまとめず、学生が自分の経験と比べられる言葉で書きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-listing.jpg" alt="採用担当者がパソコンで求人原稿を書く様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **集計が中心なら**：「毎週の売上や利用状況の数字を集計し、表とグラフにまとめます」
 - **検証が中心なら**：「施策の前後で利用者の行動がどう変わったかを調べ、結果を担当者に報告します」
 - **モデル作りが中心なら**：「利用をやめそうな利用者を見つける仕組みの改善を、社員と一緒に進めます」

@@ -96,6 +96,10 @@ Infraの原稿では、カスタマーサクセスという言葉の説明から
 
 カスタマーサクセスの適性は、話し方の上手さだけでは測れません。面談では次の点を確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-practice-support-call.jpg" alt="社員が見守る中で学生が顧客対応の練習をする様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **相手の困りごとを聞き返せるか**：質問の意図を確かめてから答える癖があるか
 2. **分からないと言えるか**：知らないことを推測で答えずに、確認すると言えるか
 3. **文章で説明できるか**：メールやチャットでの返答が中心になるため

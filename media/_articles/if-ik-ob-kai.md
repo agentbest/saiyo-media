@@ -102,6 +102,10 @@ sources:
 
 集まりを一度開いたら、次の回の前に短く見直します。見るのは、参加した人数ではなく、目的に合った集まりになっていたかです。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-next-cycle-board.jpg" alt="社員が次回の担当と仕事をボードで割り振る様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 参加した卒業生が、目的に合った時間を過ごせたか
 - 案内の時期と文面は、参加を決めやすいものだったか
 - 運営の担当の社員に、負担が偏っていなかったか

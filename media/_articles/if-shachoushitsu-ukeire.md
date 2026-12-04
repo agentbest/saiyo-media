@@ -57,6 +57,10 @@ sources:
 
 2週目からは、定例の仕事を学生一人で回してもらいます。仕上がったら窓口の社員が確認し、直した点を伝えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-first-week-board.jpg" alt="社員と学生が初週の予定をボードで確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 この時期から、社長や社員からの急な依頼も少しずつ渡します。渡し方には次のような工夫があります。
 
 - 依頼は窓口の社員を通し、締め切りと目的を一緒に伝える

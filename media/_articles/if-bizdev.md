@@ -85,6 +85,10 @@ sources:
 
 事業開発の仕事は、成果が出るまでに時間がかかります。長期インターンの期間内に事業の形になることは多くありません。そのため、学生の成果を何で見るかを決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-experiment-sketch.jpg" alt="学生が新規事業の小さな検証計画をまとめる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **検証した仮説の数と、分かったこと**
 - **連絡した相手の数と、話を聞けた数**
 - **作った資料や提案書**

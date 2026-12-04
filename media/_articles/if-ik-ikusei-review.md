@@ -36,6 +36,10 @@ sources:
 
 育成の振り返りは、次の三つの時期に行うと、受け入れの流れに沿って見直せます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-progress-journal.jpg" alt="学生が業務の進み具合をノートに記録する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **受け入れから最初の節目**：独り立ちまでの段取りが予定どおり進んだか
 2. **学期の終わり**：任せる仕事の広げ方、シフトや学業との両立がうまくいったか
 3. **卒業のとき**：受け入れの期間全体を通して、何が残り、何を次に変えるか

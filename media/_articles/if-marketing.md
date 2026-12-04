@@ -90,6 +90,10 @@ sources:
 
 マーケティング職の面接では、[長期インターンの面接の進め方](/media/if-mensetsu/)で書いた3点に加えて、次のことを確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-marketing-dashboard.jpg" alt="学生と社員が施策の数値を画面で確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **数字への向き合い方**：数字を見るのが好きか、苦手意識があるか
 - **仮説を立てる力**：面接の場で簡単な数字の変化を見せ、「なぜだと思うか」を聞く
 - **発信の経験**：自分で何かを発信した経験と、反応を見て変えたこと

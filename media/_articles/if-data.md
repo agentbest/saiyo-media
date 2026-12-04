@@ -73,6 +73,10 @@ sources:
 
 データを扱う職種は、受け入れの手続きにも注意が必要です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-welcome-kit.jpg" alt="社員が新しいインターンのための資料と備品を用意する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **秘密保持**：雇用契約や誓約書で、扱う情報の範囲と、インターン終了後の扱いを確認する
 - **アクセス権限**：どのデータベースや共有フォルダに、いつから入れるか
 - **持ち出しのルール**：私物の端末への保存、個人のクラウドへのアップロードを認めるか

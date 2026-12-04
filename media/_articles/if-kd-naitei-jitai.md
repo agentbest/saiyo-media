@@ -61,6 +61,10 @@ sources:
 3. **初日までに一度、仕事の話を送る**：最初の週に何をするか、誰が教えるかを短く伝えます。担当社員から一言あると、会社の顔が見えます
 4. **返事の期限を無理に短くしない**：決断を急がせると、かえって断られやすくなります。迷っている理由を聞き、授業の予定や他社との兼ね合いを一緒に考えます
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-office-welcome.jpg" alt="担当者がオフィスの入口で学生を迎える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 初日からの最初の一週間の組み方は[長期インターン初日の受け入れ｜最初の1週間の組み方](/media/if-shonichi/)で書いています。
 
 ### エージェントベストの見解

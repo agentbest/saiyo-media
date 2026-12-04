@@ -59,6 +59,10 @@ sources:
 
 任せる仕事の広げ方には、主に三つの方向があります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 方向 | 内容の例 |
 |---|---|
 | 同じ仕事の幅を広げる | 扱う件数や種類を増やす、担当する顧客や媒体を増やす |

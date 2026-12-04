@@ -63,6 +63,10 @@ Infraで長期インターンの学生にスカウトを送っているのに、
 3. **入ったら最初に何をするかを書く**：来月からの自分の毎日が想像できる程度に、最初の仕事を書きます
 4. **返信の形を軽くする**：「まずは仕事の話を聞いてみませんか」と、面接ではない場を提案します。返信に書いてほしいことも一つだけ示します
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-candidate-invite.jpg" alt="採用担当者が候補者への案内メールを準備する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 文面の型そのものは[Infraのスカウトの送り方](/media/if-scout/)で詳しく書いています。
 
 ### エージェントベストの見解

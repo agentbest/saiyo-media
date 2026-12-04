@@ -43,6 +43,10 @@ sources:
 
 会議を種類で分けると、判断しやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-offer-decision.jpg" alt="学生がカフェで受け取った案内を見直す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 会議の種類 | 判断の目安 |
 |---|---|
 | 学生の仕事に直接関わる打ち合わせ | 出す。学生が担当する部分の報告や確認を担う |

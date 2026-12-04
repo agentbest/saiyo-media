@@ -64,6 +64,10 @@ sources:
 
 昇給は、長期インターンを続けてもらう理由の一つになります。伝えるときは、次の3点をそろえます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-presentation-practice.jpg" alt="学生が会議室で発表を練習する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **何で見直すか**：勤務期間、任せる業務の段階、評価面談の結果など
 2. **いつ見直すか**：3か月ごと、半年ごと、評価面談のたびに、など
 3. **これまでの例**：「入って半年で、商談の日程調整を一人で任されるようになり、時給が上がった例があります」のように、実際の流れを一例として書く

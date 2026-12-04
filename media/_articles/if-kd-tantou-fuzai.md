@@ -58,6 +58,10 @@ sources:
 
 切り分けができたら、次の順で手を打ちます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-reception-handoff.jpg" alt="受付で社員同士が日誌を見ながら仕事を引き継ぐ様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **1. 窓口を一人決めて、インターン生に伝える**
 
 後任が決まるまでの仮の窓口で構いません。部署の責任者でも、人事でも、年の近い社員でも、連絡を落とさず受けられる人を一人決めます。決めたら、その日のうちにインターン生へ伝えます。「担当が変わります。しばらくは〇〇さんに連絡してください」という短い連絡だけでも、不安はかなり減ります。

@@ -82,6 +82,10 @@ sources:
 
 学年の偏りを「直す」のではなく、「重ねる」考え方もあります。上の学年が抜ける前に下の学年を迎え、引き継ぎの期間をつくる設計です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-welcome-kit.jpg" alt="社員が新しいインターンのための資料と備品を用意する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 上の学年が担当していた仕事を、下の学年に教える役割を任せる
 - 引き継ぎの期間を数週間から1か月ほど重ねる
 - 抜けた上の学年とは、卒業後も連絡が取れる関係を残す

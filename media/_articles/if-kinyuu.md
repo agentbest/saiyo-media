@@ -31,6 +31,10 @@ sources:
 
 金融の会社で学生に任せる業務を考えるときは、顧客の資産と個人情報との距離で分けます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-approval-map.jpg" alt="社員が承認手順を図で整理する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **学生に任せやすい業務**
 
 - 公開情報を使った市場や業界の調べ物

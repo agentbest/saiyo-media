@@ -47,6 +47,10 @@ related: ["if-practice-procurement-closeout", "if-practice-procurement-sample-da
 
 以下は購買部門の資料整備の成果の社外利用の線引きで使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-application-folders.jpg" alt="採用担当者が応募書類を比較する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 比較表の見積条件がそろわない |

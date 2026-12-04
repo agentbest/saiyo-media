@@ -47,6 +47,10 @@ related: ["if-practice-apparel-ec-capacity", "if-practice-apparel-ec-brief", "if
 
 以下はアパレルECの運営の最終出勤日の業務整理で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-product-photo-check.jpg" alt="担当者が梱包された商品と撮影画像を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | サイズ表と現物の不一致 |

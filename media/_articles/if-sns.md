@@ -44,6 +44,10 @@ SNS運用の業務は、次の4つに分けられます。
 
 学生に作成を任せる前に、運用のルールを文書で渡します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-restart-project.jpg" alt="担当者同士が止まった仕事の再開手順を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **アカウントの目的**：誰に、何を伝えるためのアカウントか
 - **トーン**：言葉づかい、絵文字の使い方、話しかけ方
 - **書いてよいこと、書かないこと**：社内の情報、取引先の情報、個人が特定できる情報、政治や宗教などの話題

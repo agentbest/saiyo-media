@@ -88,6 +88,10 @@ sources:
 
 予算の承認を取るときは、費用の額だけでなく、その費用で何を得るかを合わせて示します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-permission-request.jpg" alt="社員が画面でアクセス権限の申請を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 受け入れる人数と時期
 - 学生に担ってもらう業務と、それによって空く社員の時間
 - 新卒採用につなげる場合は、その見込み

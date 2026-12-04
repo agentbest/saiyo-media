@@ -57,6 +57,10 @@ sources:
 
 **1. 卒業の時期を一覧にする**
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-archive-files.jpg" alt="担当者が終了日を確認して書類を整理する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 在籍しているインターン生全員について、次の項目を一枚にまとめます。
 
 - 学年と、卒業の予定の時期

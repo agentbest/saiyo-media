@@ -45,6 +45,10 @@ sources:
 
 見せる範囲は、次の手順で決めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-reference-search.jpg" alt="学生が参考資料を広げて情報を調べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **社内の情報を段階に分ける**：誰に見せてもよい情報、社員なら見てよい情報、関係者だけが見る情報、限られた人だけが見る情報、のように分ける
 2. **任せる仕事を書き出す**：インターン生に任せる仕事を、具体的な作業の単位で並べる
 3. **仕事ごとに要る情報を決める**：それぞれの作業に、どの段階の情報が要るかを決める

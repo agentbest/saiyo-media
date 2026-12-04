@@ -73,6 +73,10 @@ sources:
 
 採用の仕事には、候補者の氏名、学歴、職歴、連絡先、評価などの個人情報が付いてまわります。学生に触れてもらう範囲を、受け入れ前に決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-permission-request.jpg" alt="社員が画面でアクセス権限の申請を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **見てよい情報**：氏名と連絡先、日程調整に必要な範囲
 2. **見せない情報**：面接の評価、合否の理由、社員同士のやりとり
 3. **扱いのルール**：私物の端末に保存しない、社外で話題にしない、インターン終了後も守る

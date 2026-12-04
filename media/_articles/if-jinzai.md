@@ -37,6 +37,10 @@ sources:
 
 採用支援の業界で、学生の立場を生かせる仕事には次のようなものがあります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-compare-listings.jpg" alt="学生がタブレットで二つの求人を比較する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **学生向けの求人原稿やスカウト文面の下書き**：同世代が読んで分かる言葉で書く
 - **学生向けのイベントの企画と運営**：学生が参加したいと思う内容を考える
 - **学生向けのサービスの使いやすさの確認**：自分が使う立場で、分かりにくい点を挙げる

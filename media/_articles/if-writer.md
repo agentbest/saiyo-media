@@ -41,6 +41,10 @@ sources:
 
 ライター・編集の原稿では、次の点を具体的に書きます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-draft-crosscheck.jpg" alt="学生が原稿の下書きと取材メモを照合する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **書くものの種類と例**：どんな記事を書くか。公開されている記事があれば、どの記事のような仕事かを示す
 - **書く量の目安**：週に何本程度か。1本の長さはどのくらいか
 - **編集の流れ**：構成案→初稿→修正稿→公開のどこで、誰が見るか

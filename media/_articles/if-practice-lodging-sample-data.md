@@ -47,6 +47,10 @@ related: ["if-practice-lodging-brief", "if-practice-lodging-backup", "if-practic
 
 以下は宿泊施設の案内制作の練習用データの作り方で使う作業メモの一例です。項目を埋めること自体を目標にせず、責任者と次の担当が同じ資料を開いて確かめられる内容にします。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-product-photo-check.jpg" alt="担当者が梱包された商品と撮影画像を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 記入欄 | この例で書く内容 |
 |---|---|
 | 取り上げる場面 | 予約前の案内と当日案内のずれ |

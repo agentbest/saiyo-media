@@ -50,6 +50,10 @@ related: ["if-bunkei-rikei", "if-choukika", "if-gakugyou", "if-gakunen"]
 
 ## 打ち手｜就活と両立できる形を用意する
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-intern-and-study.jpg" alt="学生が教科書の横でインターンの予定を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 就活の時期の扱いを事前に話す
 
 受け入れの最初、または就職活動が近づいた時期に、次の点を話し合っておきます。

@@ -108,6 +108,10 @@ Infraの企業向けページでは、サブスクリプションは契約期間
 
 デポジットプランの費用を社内で説明するときは、費用の額だけでなく、その費用で何が得られたかを合わせて伝えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-presentation-practice.jpg" alt="学生が会議室で発表を練習する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 採用した学生の人数と、続いている期間
 - 学生が担った業務と、その成果
 - 新卒の本選考に進んだ学生の数

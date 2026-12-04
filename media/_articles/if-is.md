@@ -58,6 +58,10 @@ sources:
 
 架電とメールのどちらから任せるかは、学生の様子と業務の性質で決めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-candidate-invite.jpg" alt="採用担当者が候補者への案内メールを準備する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 始め方 | 向いている場面 | 気をつける点 |
 |---|---|---|
 | メールから | 電話への不安が強い学生。書く力がある学生 | 返信が来るまで成果が見えにくい。文面の型を用意する |

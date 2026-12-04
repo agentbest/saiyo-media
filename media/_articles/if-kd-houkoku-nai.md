@@ -23,6 +23,10 @@ sources:
 
 報告が来ないと感じるとき、どの報告が来ていないのかを分けます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-status-board.jpg" alt="担当者同士がボードの前で進行状況を共有する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **終わった報告が来ない**：仕事は終わっているが、終わったと知らせてこない
 - **途中の報告が来ない**：進み具合が分からず、期限の直前に状況が分かる
 - **困ったときの相談が来ない**：つまずいていても、言い出さずに止まっている

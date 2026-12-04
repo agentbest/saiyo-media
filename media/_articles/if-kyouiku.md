@@ -56,6 +56,10 @@ sources:
 
 教育業界の長期インターンでは、生徒や受講者と接する場面をどこまで学生に任せるかを決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **学生に任せやすい仕事（生徒と直接接しない）**
 
 - 教材や問題の作成の補助

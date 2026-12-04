@@ -86,6 +86,10 @@ sources:
 
 インターン生の失速は、受け入れる社員の疲れと連動していることがあります。指示を出す社員が自分の業務で手一杯になると、質問への返事が遅れ、作業の確認が後回しになり、学生は「放っておかれている」と感じます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-name-badge.jpg" alt="社員が新しく参加した学生に名札を手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 次のような状態が続いていないか、受け入れ側の様子も確かめます。
 
 - インターン生を見ている社員が1人だけで、その社員の繁忙期と重なっている

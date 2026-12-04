@@ -80,6 +80,10 @@ sources:
 
 インターン生にとって気になるのは、インターン経験が本選考でどう評価されるかです。ここが曖昧だと、「インターンで頑張っても選考では関係ない」と受け取られます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-score-grid.jpg" alt="採用担当者が候補者の評価表を見比べる様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 書類選考や一次面接を省くのか
 - 現場の社員の評価を選考に使うのか
 - インターンでの成果を面接で話してもらうのか

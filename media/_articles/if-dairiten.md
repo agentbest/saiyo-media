@@ -101,6 +101,10 @@ Infraのプランは2つで、継続採用を想定したサブスクリプシ�
 
 代理店を選ぶときは、次の点を確かめます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-reception-handoff.jpg" alt="受付で社員同士が日誌を見ながら仕事を引き継ぐ様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 原稿づくりや運用の支援の範囲がどこまでか
 - 他の採用の入口についても相談できるか
 - 提案の根拠を説明してくれるか

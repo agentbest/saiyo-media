@@ -50,6 +50,10 @@ sources:
 
 2週目からは、実際に公開する動画の工程の一部を任せます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-first-week-board.jpg" alt="社員と学生が初週の予定をボードで確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 時期 | 任せる工程の例 | 社員が見る点 |
 |---|---|---|
 | 第2週 | 社員が切り出した素材に、字幕と音を入れて仕上げる | 形式がそろっているか、誤字がないか |

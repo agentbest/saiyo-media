@@ -36,6 +36,10 @@ sources:
 
 社長室・経営企画の仕事は範囲が広く、何を学生に任せるかを決めないと、雑務の寄せ集めになりがちです。次のように分けて考えると整理しやすくなります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-task-board.jpg" alt="学生と社員がボードを見ながら作業の順番を整える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **経営の判断を支える調べ物**
 
 - 新しい事業や市場の調査

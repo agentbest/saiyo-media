@@ -57,6 +57,10 @@ sources:
 
 切り分けの結果から、次のように判断します。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-pending-decision.jpg" alt="学生が保留の項目について上司に確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 状況 | 判断 |
 |---|---|
 | 目的は有効で、原因が体制にあり、立て直せる | 続ける。体制を組み直す |

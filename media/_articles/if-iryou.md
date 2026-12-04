@@ -80,6 +80,10 @@ related: ["if-chihou", "if-consulting", "if-d2c", "if-fudousan"]
 
 医療・ヘルスケアの企業では、受け入れ担当を一人に任せきりにしないほうが安全です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-name-badge.jpg" alt="社員が新しく参加した学生に名札を手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **受け入れ担当（日々の相談先）**：インターン生の配属先の社員
 - **情報管理の確認役**：任せる仕事が取り決めの範囲内か、定期的に確認する人
 - **事業の説明役**：医療の背景や業界の構造を説明できる社員。月に一度でも話す場を作る

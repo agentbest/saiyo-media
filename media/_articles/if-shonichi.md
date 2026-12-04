@@ -40,6 +40,10 @@ sources:
 
 初日の時間割は、たとえば次のように組みます（4〜5時間の勤務の場合）。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-office-tour.jpg" alt="チームが新しく来た学生に職場を案内する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 | 時間の目安 | 内容 | 一緒にいる人 |
 |---|---|---|
 | 最初の30分 | あいさつ、席と道具の確認、チームの紹介 | 担当社員 |

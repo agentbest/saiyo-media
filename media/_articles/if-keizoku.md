@@ -57,6 +57,10 @@ sources:
 
 入った後に防げるのは、主に業務と人の理由です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-next-cycle-board.jpg" alt="社員が次回の担当と仕事をボードで割り振る様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ### 業務の理由を防ぐ
 
 - **任せる範囲を段階的に広げる**：同じ業務がずっと続くと単調に感じる。段階が上がるごとに、判断する部分を増やす

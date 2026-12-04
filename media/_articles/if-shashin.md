@@ -60,6 +60,10 @@ sources:
 - **何年も前の写真**：オフィスや人が変わっていると、来てからずれを感じる
 - **ほかの求人と同じ写真**：職種ごとに求人を分けているなら、その職種の仕事風景を使う
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-ad-photo.jpg" alt="採用チームが求人用の職場写真を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 集合写真や懇親会の写真を使ってはいけないわけではありませんが、仕事中の写真がそろってから、補う位置に置くのがよいでしょう。
 
 ### エージェントベストの見解

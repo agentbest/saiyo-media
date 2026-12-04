@@ -23,6 +23,10 @@ sources:
 
 広報を志望する学生の多くは、SNSの運用や記事の執筆を思い描いています。原稿を読みながら、次の点を確かめています。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-job-ad-photo.jpg" alt="採用チームが求人用の職場写真を確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **何を書くのか、どこに出すのか**：自社のSNSなのか、オウンドメディアなのか、プレスリリースなのか
 - **自分の名前が出るのか**：書いた記事に署名が入るのか、会社名義なのか
 - **どこまで任せてもらえるのか**：企画から書くのか、社員の下書きを整えるのか

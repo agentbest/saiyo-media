@@ -92,6 +92,10 @@ sources:
 
 労働条件の変更には、法令で定められた項目があります。とくに次の場面では、社労士や公式の案内で確認してください。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-agreement-schedule.jpg" alt="担当者が契約書と計画表を並べて確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 給与や勤務時間を、本人にとって下がる方向で変えるとき
 - 契約の期間を延ばす、縮めるとき
 - 書面に書くべき項目が足りているか分からないとき

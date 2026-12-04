@@ -60,6 +60,10 @@ sources:
 
 複数名を受け入れるとき、全員の勤務開始を同じ時期にするか、ずらすかも決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-name-badge.jpg" alt="社員が新しく参加した学生に名札を手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **同じ時期にそろえる場合**
 
 - 初日の説明や最初の研修を一度にまとめられる

@@ -57,6 +57,10 @@ sources:
 
 仮説が共有できたら、小さな検証を任せます。一度に複数を任せず、一つずつ進めます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-scope-meeting.jpg" alt="チームの担当者が任せる仕事の範囲を話し合う様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 見込み客に話を聞くための質問の案を作り、責任者と一緒に一人目の聞き取りをする
 - 試作のページや資料に対する反応を集計し、一覧にまとめる
 - 売り込み先の候補を調べ、社員と一緒に最初の連絡をする

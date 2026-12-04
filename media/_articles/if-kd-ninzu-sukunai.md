@@ -81,6 +81,10 @@ sources:
 
 孤立の解消の手段として、インターン生をもう一人受け入れることを考える会社もあります。同じ立場の相手がいると、気軽に相談でき、学生同士で仕事を教え合うこともできます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-office-welcome.jpg" alt="担当者がオフィスの入口で学生を迎える様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 ただし、次の点が整っていないまま二人目を迎えると、孤立が二人に増えるだけになることがあります。
 
 - **一人目の受け入れの形ができているか**：仕事の相手、相談の相手、確認の時間が回っている

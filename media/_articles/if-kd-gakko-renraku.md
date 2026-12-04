@@ -57,6 +57,10 @@ sources:
 
 大学から連絡があったことは、用件にかかわらず、本人に伝えるのが基本です。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-presentation-practice.jpg" alt="学生が会議室で発表を練習する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **連絡があったことを伝える**：誰から、どんな用件で連絡があったか
 2. **答えた内容を伝える**：会社として何を答えたか、何はまだ答えていないか
 3. **本人の意向を聞く**：大学に何を伝えてよいか、本人から大学に連絡するか

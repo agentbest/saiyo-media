@@ -89,6 +89,10 @@ sources:
 
 不動産会社が長期インターンを運用するときは、次の点を決めておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-name-badge.jpg" alt="社員が新しく参加した学生に名札を手渡す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **勤務の曜日**：現場なら土日を含むか、本部なら平日のみか
 - **移動の扱い**：物件への移動の交通費、移動の時間を勤務時間に含めるか
 - **服装**：現場に出る場合の服装の決まり

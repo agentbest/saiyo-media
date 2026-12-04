@@ -92,6 +92,10 @@ sources:
 
 1on1の内容は、短く記録しておきます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-mentoring-talk.jpg" alt="社員と学生が落ち着いて一対一で話す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - **日付と話したこと**：時間の状況、気持ちの状況、困りごと、挑戦したいこと
 - **次の一歩**：次回までにやること（学生・担当社員それぞれ）
 - **気になる点**：両立が難しくなりそう、気持ちが落ちている、などの兆し

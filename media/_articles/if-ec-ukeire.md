@@ -57,6 +57,10 @@ EC運営の長期インターン生を迎えた会社が、最初の1か月で�
 
 手順に慣れてきたら、作業の種類を少しずつ広げます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-first-week-board.jpg" alt="社員と学生が初週の予定をボードで確認する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 - 受注の確認や在庫との照らし合わせ
 - 問い合わせの一次対応の下書き（送る前に社員が確認する）
 - 商品ページの写真や説明の差し替え

@@ -39,6 +39,10 @@ sources:
 
 キャリアの相談は、仕事の振り返りの場で急に出てくることがあります。そのまま話し込むと、仕事の話と将来の話が混ざり、どちらも中途半端になります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-mentoring-talk.jpg" alt="社員と学生が落ち着いて一対一で話す様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 相談が出てきたときは、次のように扱います。
 
 1. **その場では受け止めるだけにする**：「大事な話なので、別に時間を取りましょう」と伝える

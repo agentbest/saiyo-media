@@ -73,6 +73,10 @@ Infraのような学生向けの長期インターン求人サイトに募集を
 
 切り分けた段階に応じて、次の打ち手を取ります。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-next-cycle-board.jpg" alt="社員が次回の担当と仕事をボードで割り振る様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 **見られていない場合**
 
 1. タイトルに任せる仕事の中身を入れる

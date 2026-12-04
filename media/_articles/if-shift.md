@@ -72,6 +72,10 @@ sources:
 
 シフトの運用で揉めないために、次のルールを決めて、入る前に学生に伝えます。
 
+<figure class="article-figure">
+  <img src="/images/media/infra-body/scene-availability-talk.jpg" alt="学生と担当者が手帳を見て勤務可能な日を相談する様子" width="760" height="428" loading="lazy" decoding="async">
+</figure>
+
 1. **申告の締め切り**：翌週のシフトを何曜日までに出すか
 2. **申告の方法**：共有のカレンダー、チャット、管理表など、どこに書くか
 3. **変更の連絡**：前日までの変更、当日の欠勤の連絡先と方法
