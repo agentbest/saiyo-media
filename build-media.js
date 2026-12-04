@@ -14,6 +14,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const { diagramFor, diagrams } = require('./tools/article-diagrams');
 
 const DIR = __dirname;
 const SRC = path.join(DIR, 'media', '_articles');
@@ -471,6 +472,10 @@ function articleHtml(a, all) {
   let { html, heads } = mdToHtml(a._body);
   // 本文中の相談リンク（cta-inline）はLPへ飛ばさず、記事末のフォームへ
   html = html.replace(/href="\/#entry"/g, 'href="#consult" data-cta="inline"');
+  const diagram = diagramFor(a);
+  const figure = `<figure class="article-diagram"><img src="/media/assets/diagrams/${diagram.file}" alt="${escAttr(diagram.alt)}" width="1200" height="310" loading="lazy" decoding="async"><figcaption aria-hidden="true">${esc(diagram.alt)}</figcaption></figure>`;
+  const intro = /^<p>[\s\S]*?<\/p>/.exec(html)?.[0] || '';
+  html = `${intro}\n${figure}\n${html.slice(intro.length)}`;
   const url = `/media/${a.slug}/`;
   const img = imgOf(a.slug);
   const toc = heads.length >= 3
@@ -909,6 +914,10 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);bac
 .article .breadcrumb{font-size:.85rem;color:var(--ink-faint);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:.4em;align-items:baseline}
 .article .breadcrumb a:hover{color:var(--head)}
 .article .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:24px}
+.article-diagram{margin:24px 0 32px}
+.article-diagram img{display:block;width:100%;height:auto;border-radius:12px}
+.article-diagram figcaption{display:none}
+@media(max-width:600px){.article-diagram figcaption{display:block;margin-top:8px;color:#424557;font-size:.875rem;line-height:1.65}}
 .article h1{font-size:1.65rem;line-height:1.5;margin:8px 0;color:var(--ink)}
 .article .meta{font-size:.85rem;color:var(--ink-faint);margin-bottom:28px;display:flex;flex-wrap:wrap;align-items:center;gap:.5em}
 .article .meta-hub{font-weight:700;color:var(--head);background:var(--surface-3);border-radius:4px;padding:2px 9px}
@@ -1342,6 +1351,7 @@ function main() {
     });
   }
   w('assets/media.css', CSS);
+  for (const { file, svg } of diagrams()) w(`assets/diagrams/${file}`, svg);
   w('assets/media.js', JS);
   fs.writeFileSync(path.join(DIR, '.nojekyll'), '', 'utf8');
   all.forEach(a => w(`${a.slug}/index.html`, articleHtml(a, all)));

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<rect width="1200" height="310" rx="26" fill="#f6f7fa"/>
+<g font-family="'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif" font-weight="700">
+<text x="32" y="68" fill="#236375" font-size="34">求人原稿と情報発信の進め方の例</text>
+<g transform="translate(32 112)">
+  <rect width="320" height="166" rx="20" fill="#fff" stroke="#236375" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="160" cy="52" r="25" fill="#236375"/>
+  <text x="160" y="53" dominant-baseline="middle" text-anchor="middle" fill="#fff" font-size="26">1</text>
+  <text x="160" y="117" text-anchor="middle" fill="#1c1c2e" font-size="24">掲載前に条件を照合</text>
+</g>
+<g transform="translate(440 112)">
+  <rect width="320" height="166" rx="20" fill="#fff" stroke="#236375" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="160" cy="52" r="25" fill="#236375"/>
+  <text x="160" y="53" dominant-baseline="middle" text-anchor="middle" fill="#fff" font-size="26">2</text>
+  <text x="160" y="117" text-anchor="middle" fill="#1c1c2e" font-size="24">スマホ表示を確認</text>
+</g>
+<g transform="translate(848 112)">
+  <rect width="320" height="166" rx="20" fill="#fff" stroke="#236375" stroke-opacity=".22" stroke-width="2"/>
+  <circle cx="160" cy="52" r="25" fill="#236375"/>
+  <text x="160" y="53" dominant-baseline="middle" text-anchor="middle" fill="#fff" font-size="26">3</text>
+  <text x="160" y="117" text-anchor="middle" fill="#1c1c2e" font-size="24">更新担当を決める</text>
+</g>
+</g>
+<path d="M370 195h49m-16-16 16 16-16 16m375-16h49m-16-16 16 16-16 16" fill="none" stroke="#236375" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
