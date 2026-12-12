@@ -9,7 +9,7 @@ tags: ["スカウト対象", "インサイドセールス", "ターゲット設�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-is-target"
-related: ["sc-job-is-bunmen", "sc-job-is-senkou", "sc-job-pm-target", "sc-job-sales-target"]
+related: ["sc-job-is-bunmen", "sc-job-is-senkou", "sc-job-call-target", "sc-job-pm-target"]
 ---
 
 インサイドセールスは、比較的新しく広まった職種です。同じ仕事をしていても「内勤営業」「反響営業」「営業企画」と名乗る人がいますし、職種名が同じでも、台本どおりの架電だけを担っていた人もいます。**結論から言うと、インサイドセールスのスカウト対象は、自社の部門が立ち上げ・拡大・立て直しのどの時期にあるかを先に決めると、必要な経験が絞れます。** この記事では、時期ごとの対象、経歴の読み方、ほかの職種へ広げるときの基準、検索語の分け方を順に見ていきます。

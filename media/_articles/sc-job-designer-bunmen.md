@@ -9,7 +9,7 @@ tags: ["スカウト文面", "UI/UXデザイナー", "デザイナー採用", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-designer-bunmen"
-related: ["sc-job-designer-senkou", "sc-job-designer-target", "sc-job-cs-bunmen", "sc-job-data-bunmen"]
+related: ["sc-job-designer-senkou", "sc-job-designer-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
 ---
 
 「洗練されたデザインに惹かれました」。UI/UXデザイナーがこう書かれて困るのは、どの画面の、何を見たのかが分からないからです。情報の並べ方を考え抜いた人も、入力の手間を減らした人も、同じ褒め言葉でまとめられてしまいます。**UI/UXデザイナーへのスカウトは、自社の画面で利用者がつまずいている箇所を一つ示し、その解決に相手の経験がどう重なるかを書くと、依頼したい仕事が見えます。** この記事では、担当範囲の伝え方と文例、作品が公開されていない人への書き方を紹介します。

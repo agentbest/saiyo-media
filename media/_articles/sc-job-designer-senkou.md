@@ -9,7 +9,7 @@ tags: ["選考設計", "UI/UXデザイナー", "ポートフォリオ", "デザ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-designer-senkou"
-related: ["sc-job-designer-target", "sc-job-designer-bunmen", "sc-job-cs-senkou", "sc-job-data-senkou"]
+related: ["sc-job-designer-target", "sc-job-designer-bunmen", "sc-job-accounting-senkou", "sc-job-bizdev-senkou"]
 ---
 
 スカウトに返信をくれたUI/UXデザイナーへ、最初の連絡で「ポートフォリオと履歴書をご提出ください」と返す。採用側には普通の手順でも、声をかけられた側には、誘いがいきなり審査に変わったように見えます。**UI/UXデザイナーの選考は、会社が自分の画面を見せる面談から始め、次に相手の作品の過程を聞き、最後に一緒に働く形を確かめる順番が向いています。** 作品の提出をいつ頼むか、デザイナーのいない会社が誰に評価してもらうかも含めて、返信後の流れを組み立てます。

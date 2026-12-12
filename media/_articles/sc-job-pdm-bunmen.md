@@ -9,7 +9,7 @@ tags: ["スカウト文面", "プロダクトマネージャー", "PdM採用", "
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pdm-bunmen"
-related: ["sc-job-pdm-senkou", "sc-job-pdm-target", "sc-job-cs-bunmen", "sc-job-data-bunmen"]
+related: ["sc-job-pdm-senkou", "sc-job-pdm-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
 ---
 
 ロードマップを自分で引ける会社なのか、営業が約束した機能を順番に並べるだけの会社なのか。プロダクトマネージャー（PdM）が転職先を見るとき、知りたいのはこの違いです。ところがスカウトの多くは、プロダクトの理念と市場の広さを語って終わります。**PdMへの文面では、任せる決定の範囲と、社内でまだ決めきれていないプロダクトの論点を、先に書いてください。** 立派な言葉よりも、席の輪郭が見える文面のほうが、返信するかどうかを考えてもらえます。

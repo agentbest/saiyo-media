@@ -9,7 +9,7 @@ tags: ["スカウト対象", "プロダクトマネージャー", "PdM採用", "
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pdm-target"
-related: ["sc-job-pdm-bunmen", "sc-job-pdm-senkou", "sc-job-it-consul-target", "sc-job-security-target"]
+related: ["sc-job-pdm-bunmen", "sc-job-pdm-senkou", "sc-job-construction-target", "sc-job-consultant-target"]
 ---
 
 「PdM経験者」で検索すると、開発の進行管理をしてきた人、新規事業の企画担当、受託開発の窓口役までが同じ肩書で出てきます。反対に、プロダクトの方針を決めてきたのに、肩書は「事業開発」や「ディレクター」の人もいます。**プロダクトマネージャーのスカウト対象は、事業の段階、顧客の型、決めてきた範囲の三つを先に決め、肩書は最後に使う手がかりだと考えると選びやすくなります。** この記事では、探し始める前の切り分けから、対象を広げるときの線引きまでを扱います。

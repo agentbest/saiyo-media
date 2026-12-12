@@ -9,7 +9,7 @@ tags: ["スカウト対象", "プロジェクトマネージャー", "ターゲ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pm-target"
-related: ["sc-job-pm-bunmen", "sc-job-pm-senkou", "sc-job-is-target", "sc-job-sales-target"]
+related: ["sc-job-pm-bunmen", "sc-job-pm-senkou", "sc-job-call-target", "sc-job-is-target"]
 ---
 
 検索欄に「プロジェクトマネージャー」と入れると、数名の改修を率いた人も、協力会社を束ねて基幹システムを入れ替えた人も、会議体の運営を支える人も、同じ一覧に並びます。この幅の広さが、対象選びを難しくしています。**結論から言うと、PMのスカウト対象は肩書きで決めず、予算・要員・顧客交渉のうちどこまで責任を持ってきたかで層に分け、自社の案件が必要とする層から順に送ります。** この記事では、足りない役割の見極め方、経歴の読み方、隣の役割への広げ方を整理します。

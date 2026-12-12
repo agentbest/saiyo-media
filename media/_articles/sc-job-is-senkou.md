@@ -9,7 +9,7 @@ tags: ["選考設計", "インサイドセールス", "面接", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-is-senkou"
-related: ["sc-job-is-bunmen", "sc-job-is-target", "sc-job-it-consul-senkou", "sc-job-sales-senkou"]
+related: ["sc-job-is-bunmen", "sc-job-is-target", "sc-job-call-senkou", "sc-job-it-consul-senkou"]
 ---
 
 インサイドセールスの仕事は、顔の見えない相手との短い会話と、その内容を次の人に渡す記録でできています。ところが選考では、会議室で長く向かい合い、志望動機を聞いて終わることがよくあります。これでは、仕事の場面がほとんど映りません。**結論から言うと、インサイドセールスの選考は、声だけの会話と、商談を渡すメモの二つを見る形にすると、入社後の姿を想像しやすくなります。** この記事では、返信後の連絡から実演、面接官の組み合わせ、評価の説明までを整理します。

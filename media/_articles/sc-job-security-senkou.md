@@ -9,7 +9,7 @@ tags: ["セキュリティエンジニア", "選考設計", "面接", "中途採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-security-senkou"
-related: ["sc-job-security-bunmen", "sc-job-security-target", "sc-job-is-senkou", "sc-job-it-consul-senkou"]
+related: ["sc-job-security-bunmen", "sc-job-security-target", "sc-job-call-senkou", "sc-job-is-senkou"]
 ---
 
 「御社のいまの体制を教えてください」。返信をくれたセキュリティエンジニアに面談で聞かれ、答えてよいのか分からず言葉を濁す。この職種の選考では、こうした止まり方がよく起こります。濁したままでは判断の材料がなく、かといって何でも話すのも危うい。**結論から言うと、返信が来る前に「話せる範囲」を段階で決め、権限と予算は経営に近い人が説明するのが、選考へつなぐ土台になります。** この記事では、面談から入社時期の調整までを順に整理します。

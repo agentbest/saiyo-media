@@ -9,7 +9,7 @@ tags: ["スカウト", "カスタマーサクセス", "ターゲット設計", "
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-cs-target"
-related: ["sc-job-cs-bunmen", "sc-job-cs-senkou", "sc-job-engineer-be-target", "sc-job-engineer-fe-target"]
+related: ["sc-job-cs-bunmen", "sc-job-cs-senkou", "sc-job-accounting-target", "sc-job-engineer-be-target"]
 ---
 
 検索欄に「カスタマーサクセス」と入れて出てきた人へ順に送る。この始め方だと、候補者はすぐに尽きるか、他社のスカウトも集まる人ばかりになります。職種名としての歴史が浅く、同じ仕事を別の肩書でしてきた人が多いためです。**結論から言うと、対象は肩書ではなく「契約後のどの工程が弱いか」から決め、その工程を経験してきた隣の職種まで広げます。** この記事では、工程の見極め方、出身別の経歴の見方、外す条件、送る順番を説明します。

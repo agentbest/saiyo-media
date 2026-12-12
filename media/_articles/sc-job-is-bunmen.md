@@ -9,7 +9,7 @@ tags: ["スカウト文面", "インサイドセールス", "SaaS", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-is-bunmen"
-related: ["sc-job-is-senkou", "sc-job-is-target", "sc-job-cs-bunmen", "sc-job-data-bunmen"]
+related: ["sc-job-is-senkou", "sc-job-is-target", "sc-job-cs-bunmen", "sc-job-accounting-bunmen"]
 ---
 
 インサイドセールスの経験者は、件名を工夫し、返信の有無を記録し、次の連絡を組み立てることを毎日続けています。スカウトを開いた瞬間に、これは何通目の使い回しかと考えてしまう職業でもあります。**結論から言うと、この職種への文面は、架ける先がどこから来るか、何をもって商談として渡すか、何で評価されるかの三つを書くと、ただの電話営業の募集ではないと伝わります。** この記事では、三つの情報の書き方、反響型と開拓型の書き分け、経歴の拾い方、例文を整理します。

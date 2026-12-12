@@ -9,7 +9,7 @@ tags: ["QAエンジニア", "スカウト文面", "中途採用", "テスト自�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-qa-bunmen"
-related: ["sc-job-qa-senkou", "sc-job-qa-target", "sc-job-cs-bunmen", "sc-job-data-bunmen"]
+related: ["sc-job-qa-senkou", "sc-job-qa-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
 ---
 
 同じ「QAエンジニア募集」でも、仕様書の段階から呼ばれる会社と、リリース直前に検証だけを渡される会社では、仕事がまるで違います。スカウトを受け取った側は、その違いを文面から読み取ろうとします。**結論から言うと、QAエンジニアへの文面では、品質の仕事が開発のどの工程に席を持っているかを最初に示すのが近道です。** 会社の紹介や待遇は、そのあとで足ります。この記事では、書き出し・本文・文例・言い回しの直し方を順に整理します。

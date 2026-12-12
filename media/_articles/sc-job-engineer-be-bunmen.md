@@ -9,7 +9,7 @@ tags: ["バックエンドエンジニア", "スカウト文面", "中途採用"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-engineer-be-bunmen"
-related: ["sc-job-engineer-be-target", "sc-job-engineer-be-senkou", "sc-job-engineer-fe-bunmen", "sc-job-cs-bunmen"]
+related: ["sc-job-engineer-be-target", "sc-job-engineer-be-senkou", "sc-job-engineer-fe-bunmen", "sc-job-accounting-bunmen"]
 ---
 
 バックエンドエンジニアの仕事は、画面の裏側にあって外から見えません。だから「自社サービスの開発をお任せします」と書かれても、候補者は自分が何を作るのかを想像できないままです。**結論から言うと、文面に書くのは、扱うデータ、いまの構成、任せる設計の範囲の三つです。** 言語名は、この三つを伝えたあとに添える情報だと考えてください。この記事では、採用担当者が開発部門から何を聞き出し、どう文面にするかを、書き換えの例と一緒に整理します。

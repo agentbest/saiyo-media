@@ -9,7 +9,7 @@ tags: ["スカウト対象", "UI/UXデザイナー", "デザイナー採用", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-designer-target"
-related: ["sc-job-designer-senkou", "sc-job-designer-bunmen", "sc-job-data-target", "sc-job-is-target"]
+related: ["sc-job-designer-senkou", "sc-job-designer-bunmen", "sc-job-bizdev-target", "sc-job-call-target"]
 ---
 
 きれいなポートフォリオから順に声をかけていくと、会ってみたら広告のビジュアルが専門で、業務画面の設計は経験がなかった。UI/UXデザイナーの採用では、こうした行き違いが起こりがちです。作品の印象は分かりやすいぶん、仕事との重なりを見る前に心が動いてしまいます。**UI/UXデザイナーのスカウト対象は、自社の画面づくりで抜けている作業を見つけ、その作業をしてきた人を探す順番で決めてください。** 作品を眺め始める前に社内で確かめることから、対象を広げる方法まで解説します。

@@ -9,7 +9,7 @@ tags: ["ITコンサルタント", "スカウト対象", "採用要件", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-it-consul-target"
-related: ["sc-job-it-consul-bunmen", "sc-job-it-consul-senkou", "sc-job-security-target", "sc-job-cs-target"]
+related: ["sc-job-it-consul-bunmen", "sc-job-it-consul-senkou", "sc-job-security-target", "sc-job-call-target"]
 ---
 
 ITコンサルタントを名乗る人の経歴を三人分並べると、一人は経営層向けの構想資料を作り、一人は会計パッケージを設定し、一人は会議の進行と課題の管理をしていた、ということが起こります。肩書きは同じでも、入社後に任せられる仕事は重なりません。**結論から言うと、スカウトの対象は、案件のどの段階を任せるかを先に決め、業務知識と製品経験に優先順をつけて選びます。** この記事では、段階の分け方、役職名の読み方、隣の経歴への広げ方を整理します。

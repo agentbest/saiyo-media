@@ -9,7 +9,7 @@ tags: ["選考設計", "プロダクトマネージャー", "PdM採用", "面接
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pdm-senkou"
-related: ["sc-job-pdm-bunmen", "sc-job-pdm-target", "sc-job-cs-senkou", "sc-job-is-senkou"]
+related: ["sc-job-pdm-bunmen", "sc-job-pdm-target", "sc-job-call-senkou", "sc-job-construction-senkou"]
 ---
 
 プロダクトマネージャーは、面接を受けながら会社の意思決定を観察しています。質問が面接官ごとに食い違えば「ロードマップも部署ごとに違うのだろう」と読み、回答が持ち越され続ければ「決まらない会社だ」と感じます。**PdMの選考では、候補者を評価する段取りと同じくらい、会社が論点をどう見せ、どう決めるかを設計することが大切です。** 返信を受け取ってから条件を伝えるまで、誰がどの回で何をするのかを順番に示します。

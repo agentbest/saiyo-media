@@ -9,7 +9,7 @@ tags: ["スカウト", "カスタマーサクセス", "カジュアル面談", "
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-cs-senkou"
-related: ["sc-job-cs-bunmen", "sc-job-cs-target", "sc-job-data-senkou", "sc-job-engineer-be-senkou"]
+related: ["sc-job-cs-bunmen", "sc-job-cs-target", "sc-job-marketing-senkou", "sc-job-pr-senkou"]
 ---
 
 スカウトに返信をくれたカスタマーサクセスの人は、面談の相手としてだけでなく、顧客対応の専門家としても会社を見ています。日程の連絡が滞る、担当が替わるたびに同じことを聞く。こうした動きは、その会社が契約後の顧客をどう扱うかの見本として受け取られます。**結論から言うと、選考へつなぐ鍵は、面談で担当顧客と更新の責任を先に明かし、選考では人柄の印象ではなく「顧客の状態をどう読み、誰を動かしたか」を見ることです。** この記事では、返信の直後から入社日の相談までを順に整理します。

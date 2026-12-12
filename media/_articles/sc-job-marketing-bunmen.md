@@ -9,7 +9,7 @@ tags: ["スカウト", "マーケター", "スカウト文面", "マーケティ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-marketing-bunmen"
-related: ["sc-job-cs-bunmen", "sc-job-cs-target", "sc-job-data-bunmen", "sc-job-designer-bunmen"]
+related: ["sc-job-marketing-target", "sc-job-marketing-senkou", "sc-job-accounting-bunmen", "sc-job-cs-bunmen"]
 ---
 
 広告の入稿、記事の企画、展示会の準備、商品の値付けの相談。マーケターという肩書の下には、これだけ違う仕事が入っています。そこへ「マーケティング経験を活かしませんか」と届いても、相手は自分のどの経験を求められているのか判断できません。**結論から言うと、マーケターへの文面は、協力会社に渡す依頼書を短くしたものと考えて書くと伝わります。売りたい相手、詰まっている段階、使える予算と体制、任せる判断の四つです。** この記事では、経歴の読み方、四つの書き方、領域別の例文、件名までを順に説明します。

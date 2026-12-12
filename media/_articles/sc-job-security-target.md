@@ -9,7 +9,7 @@ tags: ["セキュリティエンジニア", "スカウト対象", "採用要件"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-security-target"
-related: ["sc-job-security-bunmen", "sc-job-security-senkou", "sc-job-it-consul-target", "sc-job-cs-target"]
+related: ["sc-job-security-bunmen", "sc-job-security-senkou", "sc-job-it-consul-target", "sc-job-call-target"]
 ---
 
 脆弱性診断ができて、クラウドに詳しく、監視の当番も担い、規程も書ける。要望を集めていくと、セキュリティエンジニアの募集はこうした一覧になりがちです。しかし、この四つはそれぞれ別の専門として成り立っている仕事です。**結論から言うと、スカウトの対象は「何を守るか」を決め、社内で持つ仕事と外に頼む仕事を分けてから選びます。** 順番を守ると、要件は自然に短くなります。この記事では、その分け方と、経歴の読み方、広げ方を整理します。

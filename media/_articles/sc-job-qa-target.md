@@ -9,7 +9,7 @@ tags: ["QAエンジニア", "スカウト対象", "検索条件", "中途採用"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-qa-target"
-related: ["sc-job-qa-bunmen", "sc-job-qa-senkou", "sc-job-is-target", "sc-job-it-consul-target"]
+related: ["sc-job-qa-bunmen", "sc-job-qa-senkou", "sc-job-call-target", "sc-job-is-target"]
 ---
 
 スカウト媒体で「品質保証」と検索すると、工場の検査や品質管理の経歴が並び、ソフトウェアの候補者が埋もれてしまう。QAエンジニアを探し始めた会社が、早い段階でぶつかる壁です。かといって「QAエンジニア」だけで探すと、今度は件数が足りません。**結論から言うと、対象を決める出発点は肩書きではなく、自社の開発がどこで詰まっているかです。** 詰まりが分かれば、探す仕事の種類と検索語が決まります。この記事では、その逆算の手順と経歴の読み方を整理します。

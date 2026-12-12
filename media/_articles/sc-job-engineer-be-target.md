@@ -9,7 +9,7 @@ tags: ["バックエンドエンジニア", "ターゲット設計", "スカウ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-engineer-be-target"
-related: ["sc-job-engineer-be-bunmen", "sc-job-engineer-be-senkou", "sc-job-cs-target", "sc-job-engineer-fe-target"]
+related: ["sc-job-engineer-be-bunmen", "sc-job-engineer-be-senkou", "sc-job-accounting-target", "sc-job-cs-target"]
 ---
 
 「Rubyの実務経験が長く、AWSも分かり、設計もできる人」。開発部門からこの条件を受け取り、そのまま検索して、数人しか残らなかったという話は珍しくありません。**結論から言うと、バックエンドエンジニアの対象は、書ける言語ではなく、解いてきた問題の種類で決めます。** 言語は入社後に覚え直せますが、データの整合性に向き合った経験や、止めずに移行した経験は短期間では身に付きにくいからです。ここでは、任せる仕事から条件を逆算し、検索の言葉に直すまでを順に説明します。

@@ -9,7 +9,7 @@ tags: ["スカウト対象", "法人営業", "ターゲット設計", "中途採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-sales-target"
-related: ["sc-job-sales-bunmen", "sc-job-sales-senkou", "sc-job-is-target", "sc-job-pm-target"]
+related: ["sc-job-sales-bunmen", "sc-job-sales-senkou", "sc-job-call-target", "sc-job-is-target"]
 ---
 
 法人営業を探すとき、最初に出てくる条件はたいてい「同業他社の経験者」です。気持ちは分かりますが、同じ業界でも、決まった取引先を回る営業と、何もないところから口座を開く営業では、毎日の動きがまるで違います。**結論から言うと、法人営業のスカウト対象は、業界名ではなく「売り方の近さ」で選ぶほうが、候補の幅が広がり、入社後のずれも減らせます。** この記事では、自社の商談を分解する方法、経歴の数字の読み方、異業種へ広げる基準を順に見ていきます。

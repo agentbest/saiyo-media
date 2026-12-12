@@ -9,7 +9,7 @@ tags: ["ITコンサルタント", "スカウト文面", "中途採用", "DX"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-it-consul-bunmen"
-related: ["sc-job-it-consul-senkou", "sc-job-it-consul-target", "sc-job-cs-bunmen", "sc-job-data-bunmen"]
+related: ["sc-job-it-consul-senkou", "sc-job-it-consul-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
 ---
 
 「上流工程に携われます」「DXを推進する仲間を探しています」。ITコンサルタントの受信箱には、会社名を入れ替えても通じる文面が並びます。仕事柄、資料の抽象的な言葉を具体に直すことに慣れている人たちです。中身のない言葉は、ほかの職種以上に早く見抜かれます。**結論から言うと、響くのは、相手の担当フェーズと役割を読み取り、自社で任せる案件の段階と立場を具体的に返す文面です。** この記事では、送り手の立場による書き分け、案件の伝え方、文例、言い換えを順に整理します。

@@ -9,7 +9,7 @@ tags: ["QAエンジニア", "選考設計", "カジュアル面談", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-qa-senkou"
-related: ["sc-job-qa-bunmen", "sc-job-qa-target", "sc-job-pm-senkou", "sc-job-cs-senkou"]
+related: ["sc-job-qa-bunmen", "sc-job-qa-target", "sc-job-marketing-senkou", "sc-job-pm-senkou"]
 ---
 
 QAエンジニアは、説明の抜けや前提の食い違いを見つけることを仕事にしています。その目は、選考を受ける会社にも向きます。スカウトの文面、面談での説明、面接官の答えがそろっていないと、そこで気持ちが離れます。**結論から言うと、返信のあとは「開発の流れを見せる面談」を先に置き、選考では不具合の数ではなく、観点の作り方と伝え方を見るのが基本です。** この記事では、返信から条件の提示までを、QAという仕事に合わせて組み立てます。

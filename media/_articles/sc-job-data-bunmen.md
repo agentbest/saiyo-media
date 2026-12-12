@@ -9,7 +9,7 @@ tags: ["スカウト文面", "データエンジニア", "データサイエン�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-data-bunmen"
-related: ["sc-job-data-senkou", "sc-job-data-target", "sc-job-cs-bunmen", "sc-job-designer-bunmen"]
+related: ["sc-job-data-senkou", "sc-job-data-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
 ---
 
 「データを活用して事業を伸ばしたい」。この言葉だけのスカウトを受け取っても、データ職の候補者は自分が何をするのか想像できません。集める仕組みを作るのか、すでにあるデータから予測をするのか、会議用の集計表を作るのかが読み取れないからです。**データエンジニアとデータサイエンティストへの文面では、会社の将来像より先に「データのいまの状態」を書きます。** この記事では、二つの職種の書き分け方と文例、直したほうがよい言葉を、どの中途向けスカウト媒体でも使える形でまとめます。

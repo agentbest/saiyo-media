@@ -9,7 +9,7 @@ tags: ["SRE", "インフラエンジニア", "ターゲット設計", "スカウ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-sre-target"
-related: ["sc-job-sre-bunmen", "sc-job-sre-senkou", "sc-job-cs-target", "sc-job-engineer-be-target"]
+related: ["sc-job-sre-bunmen", "sc-job-sre-senkou", "sc-job-accounting-target", "sc-job-corp-it-target"]
 ---
 
 AWS、Kubernetes、Terraform、監視、ネットワーク、セキュリティ、それにプログラミング。SRE・インフラエンジニアの募集要件は、書き足すうちに基盤に関わる言葉の一覧になっていきます。全部に当てはまる人を検索しても、ほとんど見つかりません。**結論から言うと、対象を決めるには、止まると最も困る所と、開発チームとの分担を先に決め、要件を二つか三つまで減らすことです。** この記事では、仕事の棚卸しから候補の層の選び方、検索の言葉までを順に見ていきます。

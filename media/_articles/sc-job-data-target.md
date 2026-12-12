@@ -9,7 +9,7 @@ tags: ["スカウト対象", "データエンジニア", "データサイエン�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-data-target"
-related: ["sc-job-data-bunmen", "sc-job-data-senkou", "sc-job-designer-target", "sc-job-is-target"]
+related: ["sc-job-data-bunmen", "sc-job-data-senkou", "sc-job-bizdev-target", "sc-job-call-target"]
 ---
 
 検索欄に「データサイエンティスト」と入れると、機械学習の研究をしてきた人も、広告の効果を集計してきた人も、同じ一覧に並びます。「データエンジニア」でも、巨大な行動ログの処理から社内システムの帳票づくりまで幅があります。**この職種のスカウト対象は、名前で探す前に「どの工程を任せるか」と「どんな性質のデータか」の二つで決めると、送る相手がぶれません。** 技術の細かい知識がなくても進められるように、採用担当者が現場に聞くことと、経歴の読み分け方を順に示します。

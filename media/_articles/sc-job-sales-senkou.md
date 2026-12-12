@@ -9,7 +9,7 @@ tags: ["選考設計", "法人営業", "面接", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-sales-senkou"
-related: ["sc-job-sales-bunmen", "sc-job-sales-target", "sc-job-is-senkou", "sc-job-it-consul-senkou"]
+related: ["sc-job-sales-bunmen", "sc-job-sales-target", "sc-job-call-senkou", "sc-job-is-senkou"]
 ---
 
 法人営業の面接は、たいてい和やかに進みます。初対面の相手と話すのが仕事の人なので、受け答えは滑らかで、質問の意図もくみ取ってくれます。終わったあとに面接官が「感じの良い人だった」としか書けないなら、それは候補者の営業を受けただけかもしれません。**結論から言うと、法人営業の選考は、一つの商談を最初の接点から受注や失注まで通して聞くと、話し方の印象と実際の力を切り分けやすくなります。** この記事では、返信後の面談から条件の話まで、営業ならではの確かめ方を整理します。

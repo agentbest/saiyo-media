@@ -9,7 +9,7 @@ tags: ["スカウト文面", "プロジェクトマネージャー", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pm-bunmen"
-related: ["sc-job-pm-senkou", "sc-job-pm-target", "sc-job-sales-bunmen", "sc-job-cs-bunmen"]
+related: ["sc-job-pm-senkou", "sc-job-pm-target", "sc-job-sales-bunmen", "sc-job-accounting-bunmen"]
 ---
 
 「大規模案件をリードしていただきます」。プロジェクトマネージャー（PM）に届くスカウトには、この言い回しがよく出てきます。けれども、受け取ったPMが知りたいのは規模の大きさではなく、遅れが出たときに自分が何を動かせるかです。**結論から言うと、PMへの文面は、任せる案件の体制と、本人が決めてよい範囲を具体的に書くことで、読む価値のある連絡になります。** この記事では、経歴の拾い方から、書く前に埋める欄、会社の立場ごとの書き分け、例文までを順に整理します。

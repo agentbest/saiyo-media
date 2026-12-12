@@ -9,7 +9,7 @@ tags: ["選考設計", "プロジェクトマネージャー", "カジュアル�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pm-senkou"
-related: ["sc-job-pm-bunmen", "sc-job-pm-target", "sc-job-qa-senkou", "sc-job-cs-senkou"]
+related: ["sc-job-pm-bunmen", "sc-job-pm-target", "sc-job-marketing-senkou", "sc-job-pr-senkou"]
 ---
 
 返信をくれたPMの多くは、いまも担当案件を抱えています。来月に稼働判定を控えていれば、日中の面接に何度も出ることはできません。稼働の直後でも、しばらくは障害対応で予定が読めないものです。**結論から言うと、PMの選考は、相手の案件の区切りを最初に聞き、そこから逆算して日程と入社時期を組むことで、途中で止まりにくくなります。** この記事では、最初の面談、面接で聞くこと、課題の使い方、条件のすり合わせまでを、PMの仕事に沿って整理します。

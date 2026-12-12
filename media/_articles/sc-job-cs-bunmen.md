@@ -9,7 +9,7 @@ tags: ["スカウト", "カスタマーサクセス", "スカウト文面", "Saa
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-cs-bunmen"
-related: ["sc-job-cs-target", "sc-job-cs-senkou", "sc-job-is-bunmen", "sc-job-marketing-bunmen"]
+related: ["sc-job-cs-target", "sc-job-cs-senkou", "sc-job-accounting-bunmen", "sc-job-hr-bunmen"]
 ---
 
 同じカスタマーサクセスでも、大口の顧客と毎月の定例会を開く人と、多数の顧客へ使い方の案内を配信する人では、一日の過ごし方がまるで違います。ところがスカウトには「お客様の成功を支援する仕事です」とだけ書かれ、どちらの仕事なのか分からないものが目立ちます。**結論から言うと、響くのは、相手の「顧客の受け持ち方」を読んだ書き出しと、自社の受け持ち方・更新の責任・顧客の声の行き先を明かした本文の組み合わせです。** この記事では、職務経歴の読み取り方から例文、送る前の手直しまでを順に説明します。

@@ -9,7 +9,7 @@ tags: ["SRE", "インフラエンジニア", "スカウト文面", "中途採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-sre-bunmen"
-related: ["sc-job-sre-senkou", "sc-job-sre-target", "sc-job-cs-bunmen", "sc-job-data-bunmen"]
+related: ["sc-job-sre-senkou", "sc-job-sre-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
 ---
 
 サービスが止まった夜、誰の電話が鳴るのか。SRE・インフラエンジニアがスカウトを読むとき、頭の片隅にはこの問いがあります。文面に「安定稼働を支える重要なポジション」とだけ書かれていれば、その負担を一人で背負うのではないかと身構えるのも無理はありません。**結論から言うと、響く文面に要るのは、当番の実態、基盤の現在地、変えてよい範囲の三つを正直に書くことです。** ここでは、それぞれの書き方と、架空の会社を使った例文を紹介します。

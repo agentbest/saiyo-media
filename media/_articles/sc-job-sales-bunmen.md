@@ -9,7 +9,7 @@ tags: ["スカウト文面", "法人営業", "中途採用", "ダイレクトリ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-sales-bunmen"
-related: ["sc-job-sales-senkou", "sc-job-sales-target", "sc-job-pm-bunmen", "sc-job-cs-bunmen"]
+related: ["sc-job-sales-senkou", "sc-job-sales-target", "sc-job-pm-bunmen", "sc-job-accounting-bunmen"]
 ---
 
 法人営業は、知らない相手に連絡を取り、返事をもらうことを仕事にしている人たちです。スカウトを受け取ると、差出人がどれだけ下調べをしたかを、自分の提案メールと同じ目で見ます。**結論から言うと、法人営業への文面は、何を・どんな会社に・どう売る仕事かを明かし、相手の売り方との接点を一つだけ示すと読まれます。** 求めるのは営業力という言葉ではなく、商談の中身です。この記事では、営業が見抜く粗さ、経歴の拾い方、売り方ごとの書き分け、例文の直し方を整理します。

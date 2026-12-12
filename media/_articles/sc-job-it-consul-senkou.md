@@ -9,7 +9,7 @@ tags: ["ITコンサルタント", "選考設計", "面接", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-it-consul-senkou"
-related: ["sc-job-it-consul-bunmen", "sc-job-it-consul-target", "sc-job-is-senkou", "sc-job-sales-senkou"]
+related: ["sc-job-it-consul-bunmen", "sc-job-it-consul-target", "sc-job-call-senkou", "sc-job-is-senkou"]
 ---
 
 システムの切り替えを控えた週に面接を入れられない。案件を抜けられるのは、いまの工程が終わってから。ITコンサルタントの転職は、本人の気持ちだけでなく、参画中の案件の予定に左右されます。**結論から言うと、スカウトから選考へつなぐには、最初に案件の区切りを聞いて日程の見通しを共有し、面接では案件の話を役割と成果物に分けて聞くことが要です。** この記事では、返信後の日程、面談、面接、条件、入社時期の順に整理します。
