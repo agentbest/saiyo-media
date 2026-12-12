@@ -9,7 +9,7 @@ tags: ["首都圏", "中途採用", "求人広告", "応募を増やす", "面�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-area-shutoken-oubo"
-related: ["ct-area-shutoken", "ct-area-hokkaido-oubo", "ct-area-kitakanto-oubo", "ct-area-tohoku-oubo"]
+related: ["ct-area-shutoken", "ct-area-hokkaido-oubo", "ct-area-kansai-oubo", "ct-area-kitakanto-oubo"]
 ---
 
 横浜に本社がある計測機器の商社が、営業の経験者を一人採りたいとします。求人を出すと応募は届くのに、読んでみると希望と違う経歴ばかりで、会いたい人には面接の前に辞退される。首都圏の募集では、応募がゼロの悩みより、こうした悩みのほうが重くなりがちです。**首都圏で応募を集める工夫の中心は、数を増やすことよりも、会いたい人に見つけてもらい、ほかの会社より先に会える状態を作ることです。** この商社の募集を追いながら、絞り方、枠の作り方、進め方を見ていきます。

@@ -9,7 +9,7 @@ tags: ["北陸", "甲信越", "中途採用", "応募を増やす", "移住と�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-area-hokuriku-oubo"
-related: ["ct-area-hokuriku", "ct-area-hokkaido-oubo", "ct-area-kitakanto-oubo", "ct-area-shutoken-oubo"]
+related: ["ct-area-hokuriku", "ct-area-chugoku-oubo", "ct-area-hokkaido-oubo", "ct-area-kansai-oubo"]
 ---
 
 長野の伊那で検査装置を組み立てる会社と、富山の高岡で建材を作る会社。どちらも「北陸・甲信越」の会社ですが、応募してくる人の住む場所はまるで違います。伊那からは名古屋へも新宿へも高速バスが出ていて、高岡からは金沢が隣の生活圏です。**北陸・甲信越で応募を集める工夫は、この地域を一枚の地図で考えず、自社の町から人がどの都市へ出ていったかをたどり、その向きに求人を届けることです。** 二つの会社を例に、届け先の決め方から会うまでの段取りを説明します。

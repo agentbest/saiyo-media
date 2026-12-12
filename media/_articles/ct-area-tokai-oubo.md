@@ -9,7 +9,7 @@ tags: ["東海", "中途採用", "求人広告", "応募を増やす", "掲載�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-area-tokai-oubo"
-related: ["ct-area-tokai", "ct-area-hokkaido-oubo", "ct-area-kitakanto-oubo", "ct-area-shutoken-oubo"]
+related: ["ct-area-tokai", "ct-area-hokkaido-oubo", "ct-area-kansai-oubo", "ct-area-kitakanto-oubo"]
 ---
 
 三重の鈴鹿で、工場の搬送装置を作って据え付けている会社が、電気制御の技術者を探しているとします。周りには大きな工場がいくつもあり、腕のある技術者はたいてい、どこかで安定して働いています。求人を出しても、閲覧はあるのに応募まで進みません。**東海で応募を集める鍵は、転職を急いでいない経験者が求人を見る時期に合わせて載せ、応募より手前の軽い接点を用意しておくことです。** 掲載の時期、声のかけ方、会う場所の作り方を、この装置会社の募集に沿って考えます。

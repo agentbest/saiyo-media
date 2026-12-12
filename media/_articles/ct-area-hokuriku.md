@@ -9,7 +9,7 @@ tags: ["北陸", "甲信越", "中途採用", "求人広告", "製造業の採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-area-hokuriku"
-related: ["ct-area-hokuriku-oubo", "ct-area-hokkaido", "ct-area-hokkaido-oubo", "ct-area-kansai"]
+related: ["ct-area-hokuriku-oubo", "ct-area-chugoku", "ct-area-hokkaido", "ct-area-hokkaido-oubo"]
 ---
 
 福井の眼鏡、新潟の金属の食器、富山のアルミ、長野の精密部品。北陸と甲信越には、一つの物づくりに多くの会社が関わってきた町がいくつもあります。地元の人なら社名を聞いて見当がつきますが、隣の県の人には、何をしている会社かが伝わりません。**北陸・甲信越の求人広告で伝えたいのは、長い物づくりの流れの中で自社がどこを受け持ち、雪のある季節も含めて一年をどう働くかの二つです。** 眼鏡の枠を磨く会社が、工程の管理者を募集する例を中心に書き方を見ていきます。

@@ -9,7 +9,7 @@ tags: ["東海", "中途採用", "求人広告", "会社カレンダー", "も�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-area-tokai"
-related: ["ct-area-tokai-oubo", "ct-area-hokkaido", "ct-area-hokkaido-oubo", "ct-area-hokuriku"]
+related: ["ct-area-tokai-oubo", "ct-area-chugoku", "ct-area-hokkaido", "ct-area-hokkaido-oubo"]
 ---
 
 愛知の三河で、加工する部品を固定するための治具を設計している会社があるとします。設計者を募集すると、応募した人から最初に聞かれるのは製品のことではありません。「祝日は出勤ですか」「どこの系列ですか」。大きなメーカーを中心に仕事と暮らしの予定が組まれている地域では、この二つが働き方を大きく左右するからです。**東海の求人広告では、休みの並びと取引の形を先に明かし、そのうえで大手では担当しにくい仕事の広さを見せます。** 愛知・岐阜・三重・静岡で募集する会社が、原稿に何を書けばよいかを順に説明します。
