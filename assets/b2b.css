@@ -289,3 +289,12 @@ img{max-width:100%;height:auto}
   .lp .steps li{padding:16px 16px 16px 62px}
   .lp .steps li::before{left:14px;top:16px;width:34px;height:34px}
 }
+/* LP：本文中の写真、写真の無いページのヒーロー右側（数字の4枠を2×2で） */
+.lp img.ph{display:block;width:100%;max-width:880px;height:auto;aspect-ratio:3/2;object-fit:cover;margin:44px auto 0;border-radius:18px}
+.lp .hero__grid>.hero__facts{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0;gap:14px}
+.lp .hero__grid>.hero__facts div{padding:26px 22px;background:rgba(255,255,255,.1)}
+.lp .hero__grid>.hero__facts b{font-size:clamp(1.4rem,2.6vw,2rem)}
+@media(max-width:900px){.lp .hero__grid>.hero__facts{order:2}}
+.lp h1,.lp h2,.lp h3,.lp .hero__facts b{word-break:auto-phrase}
+/* カードがちょうど4枚のときは 2×2 に（3＋1 にしない） */
+@media(min-width:901px){.lp .grid3:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}

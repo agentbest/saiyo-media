@@ -39,6 +39,9 @@
   .form-error{color:#B23B3B;min-height:1.2em;margin:0}
   .thanks h3{margin:0 0 6px}
   .thanks p{margin:0 0 8px}
+  .lp .hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem)}
+  .lp .art{max-width:none}
+  .lp .art .sec{padding-inline:max(20px,calc((100% - 860px)/2))}
 </style>
 <!-- GA4（LP・記事メディアと同じプロパティ。送信は generate_lead） -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
@@ -52,25 +55,29 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"代理店経由だと、Wantedlyの料金は高くなりますか？","acceptedAnswer":{"@type":"Answer","text":"高くなりません。Wantedlyの利用料金は正規料金のままで、当社への代理店手数料はウォンテッドリー側から支払われます。貴社のご負担は直接お申し込みいただく場合と同じです。"}},{"@type":"Question","name":"相談したら、必ずWantedlyを勧められますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。当社は新卒・中途・インターンの媒体を扱う求人広告代理店です。課題や採りたい層によってはWantedly以外の媒体、または組み合わせのほうが合う場合があり、その際は正直にお伝えします。"}},{"@type":"Question","name":"申込みだけ代理店経由にして、運用は自社で行えますか？","acceptedAnswer":{"@type":"Answer","text":"できます。プラン選びとお申込み、立ち上げのご相談だけのご利用も歓迎です。運用は自社で行い、手が回らなくなったときだけ運用代行をご依頼いただく形も可能です。"}},{"@type":"Question","name":"運用代行の費用はいくらですか？","acceptedAnswer":{"@type":"Answer","text":"お任せいただく範囲（会社ページ・ストーリー・募集記事の作成、スカウトの送信・返信対応など）と募集の数によって変わるため、お話を伺ってからお見積りします。ご相談とお見積りは無料です。"}},{"@type":"Question","name":"すでにWantedlyを契約しています。相談できますか？","acceptedAnswer":{"@type":"Answer","text":"ご相談いただけます。契約の更新・変更のお手続きはウォンテッドリーの規定により当社経由で扱えない場合がありますが、採用課題のご相談や運用代行は現在の契約のままでもお受けできます。"}}]}</script>
 </head>
 
-<body class="svc-wantedly">
+<body class="svc-wantedly lp">
 
 <header class="hd">
   <div class="hd__in">
-    <a class="hd__logo" href="/">採用メディア<small>求人媒体の選び方と運用｜株式会社エージェントベスト</small></a>
-    <nav class="hd__nav" aria-label="サイト内">
-      <a class="hd__opt" href="/media/all/">記事一覧</a>
-      <a class="hd__opt" href="/#service">サービス</a>
+    <a class="hd__logo" href="#top">Wantedly販売代理店<small>株式会社エージェントベスト</small></a>
+    <nav class="hd__nav" aria-label="ページ内">
+      <a class="hd__opt" href="#s1">セルフチェック</a>
+      <a class="hd__opt" href="#s2">打てる手</a>
+      <a class="hd__opt" href="#s6">費用</a>
+      <a class="hd__opt" href="#s7">よくある質問</a>
+      <a class="hd__opt hd__back" href="/">採用メディア</a>
       <a class="hd__cta" href="#entry" data-cta="nav">無料で相談する</a>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
-  <p class="crumb"><a href="/">採用メディア</a> ＞ <a href="/media/wantedly/">Wantedlyの記事</a> ＞ Wantedly販売代理店</p>
 
   <section class="hero">
-    <p class="hero__e">WANTEDLY ・ SALES PARTNER</p>
-    <h1>採用に、こんな課題はありませんか？<br>Wantedlyという選択肢と、代理店に相談するメリット</h1>
+    <div class="hero__grid">
+    <div>
+    <p class="hero__e">Wantedly販売代理店 ／ 採用ご担当者さま向け</p>
+    <h1>採用に、こんな課題はありませんか？<br><em>Wantedly</em>という選択肢と、<br>代理店に相談するメリット</h1>
     <p>「応募が来ない」「採用コストが重い」——その課題、Wantedlyで変えられるかもしれません。Wantedlyの販売代理店として、課題の整理からプラン選び・お申込み・立ち上げ、必要に応じて運用代行までお手伝いします。</p>
     <div class="hero__btns">
       <a class="btn btn--pri" href="#entry" data-cta="header">採用の課題を相談する</a>
@@ -81,11 +88,13 @@
       <li>Wantedlyは正規料金のまま</li>
       <li>運用代行もご相談可</li>
     </ul>
+    </div>
     <div class="hero__facts">
       <div><b>課題の整理</b><span>何に困っているか</span></div>
       <div><b>プラン選び</b><span>正規料金のまま</span></div>
       <div><b>申込・立ち上げ</b><span>手続きもお手伝い</span></div>
       <div><b>運用代行</b><span>必要なときだけ</span></div>
+    </div>
     </div>
   </section>
   <p class="meta">株式会社エージェントベスト 編集部（Wantedly 販売代理店／運用代行に特化したRPO（採用代行）会社）・2026年11月14日</p>
@@ -111,7 +120,7 @@
     </nav>
   </section>
 
-  <section class="sec" id="s1">
+  <section class="sec sec--alt" id="s1">
     <p class="sec__e">01 ・ CHECK</p>
     <h2>採用に、こんな課題はありませんか</h2>
     <p class="sec__lead">当てはまるものにチェックを入れてみてください。</p>
@@ -152,7 +161,7 @@
     </div>
   </section>
 
-  <section class="sec" id="s3">
+  <section class="sec sec--alt" id="s3">
     <p class="sec__e">03 ・ MERIT</p>
     <h2>Wantedlyの販売代理店に相談するメリット</h2>
     <p class="sec__lead">Wantedlyはウォンテッドリーに直接申し込むこともできます。それでも代理店にご相談いただくのには、次のような理由があります。</p>
@@ -186,7 +195,7 @@
     <p>面談・選考の判断は貴社で行っていただきます。<b>スカウトだけ・記事だけといった部分的なご依頼</b>や、最初は自社で運用して手が回らなくなったらご依頼いただく形も可能です。</p>
   </section>
 
-  <section class="sec" id="s5">
+  <section class="sec sec--alt" id="s5">
     <p class="sec__e">05 ・ COMPARISON</p>
     <h2>直接申し込む場合と、代理店経由の違い</h2>
     <div class="tb">
@@ -227,7 +236,7 @@
     </ol>
   </section>
 
-  <section class="sec" id="s7">
+  <section class="sec sec--alt" id="s7">
     <p class="sec__e">07 ・ FAQ</p>
     <h2>よくあるご質問</h2>
     <div class="faq">
@@ -323,6 +332,7 @@
   <p class="note">Wantedlyはウォンテッドリー株式会社のサービス名です。当社はWantedlyの販売代理店であり、ウォンテッドリー株式会社およびWantedlyの運営者ではありません。本記事は株式会社エージェントベストが自社サービスのご案内として作成しています。<br>株式会社エージェントベスト／東京都港区六本木4-8-7 嶋田ビル5階／有料職業紹介事業 許可番号 13-ユ-316964</p>
 
   </div>
+  <p class="crumb" style="padding-bottom:24px"><a href="/">採用メディア</a> ＞ <a href="/media/wantedly/">Wantedlyの記事</a> ＞ Wantedly販売代理店</p>
 </main>
 
 <footer class="ft">
