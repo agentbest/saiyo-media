@@ -9,7 +9,7 @@ tags: ["中途採用", "適性検査", "選考設計", "面接"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-tekisei"
-related: ["ct-senkou-fugoukaku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-kengaku", "ct-senkou-teichaku", "ct-senkou-hyouka-sheet", "ct-senkou-kaisha-setsumei"]
 ---
 
 新卒の選考で使っているから、中途にも同じ検査を受けてもらう。この流れで導入した適性検査は、結果の用紙が面接の資料に挟まれたまま、誰も触れずに終わりがちです。**中途で適性検査を使うかどうかは、「結果を見たら、次の行動が変わるか」で決めます。** 変わる場面を言えるなら使う価値があり、言えないなら応募者に時間を使わせる理由がありません。この記事では、使う・使わないの判断と、使うと決めたときの置き方をまとめます。

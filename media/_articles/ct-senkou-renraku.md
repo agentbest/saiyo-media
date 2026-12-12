@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "応募対応", "メール文面"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-renraku"
-related: ["ct-senkou-fugoukaku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-kuchikomi-taiou", "ct-senkou-ats", "ct-senkou-fugoukaku", "ct-senkou-heiyou-shokai"]
 ---
 
 求人広告から応募した人は、送信ボタンを押したその日に、別の会社の求人も開いています。掲載型の媒体では似た条件の求人が横に並ぶので、数社にまとめて応募するのは自然な行動です。**最初の連絡は、合否が決まってから送るものではなく、「受け取りました。次はこの日に連絡します」と伝えるために先に送ります。** 判断と連絡を切り離せば、書類を見る人が忙しい日でも応募者を待たせずに済みます。この記事では、時間の決め方と、応募の中身に応じた文面をまとめます。

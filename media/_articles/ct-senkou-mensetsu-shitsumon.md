@@ -9,7 +9,7 @@ tags: ["中途採用", "面接の質問", "公正な採用選考", "面接官"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-mensetsu-shitsumon"
-related: ["ct-senkou-online", "ct-senkou-fugoukaku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei"]
+related: ["ct-senkou-genba-mensetsu", "ct-senkou-online", "ct-senkou-ats", "ct-senkou-fugoukaku"]
 ---
 
 「自己紹介をお願いします」「志望動機は」「長所と短所は」。新卒のときと同じ順番で中途の面接を進めると、時間の半分が過ぎても、任せたい仕事の話に届きません。**中途の面接で聞くことは、求人原稿の必須条件、転職の理由、入社後に困りそうな点の三つに絞り、仕事と関わりのないことは聞かないと決めます。** 絞るから深く聞けますし、踏み込んではいけない領域に話がそれることも減ります。質問を作る手順と、迷いやすい話題の扱い方を見ていきます。

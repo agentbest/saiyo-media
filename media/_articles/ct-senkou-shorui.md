@@ -9,7 +9,7 @@ tags: ["中途採用", "書類選考", "選考基準", "職務経歴書"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-shorui"
-related: ["ct-senkou-fugoukaku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-hyouka-sheet", "ct-senkou-saiouboo", "ct-senkou-ats", "ct-senkou-fugoukaku"]
 ---
 
 同じ職務経歴書を見て、人事は「会いたい」と言い、現場は「うちには合わない」と言う。中途の書類選考でよく起きる食い違いは、好みの差というより、基準の言葉が粗いために生まれます。**基準は「営業経験がある人」のような条件名で止めず、「書類のどこに、何が書いてあれば満たすとみなすか」まで決めて初めて使えます。** ここでは、求人原稿の条件を読み取りの基準に変える手順と、見る人が替わってもぶれないようにする方法を紹介します。

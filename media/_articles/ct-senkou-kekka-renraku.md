@@ -9,7 +9,7 @@ tags: ["中途採用", "選考結果", "応募者への連絡", "求人広告"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-kekka-renraku"
-related: ["ct-senkou-mensetsu-chousei", "ct-senkou-renraku", "ct-senkou-fugoukaku", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-ats", "ct-senkou-heiyou-shokai", "ct-senkou-jikken", "ct-senkou-jouken-meiji"]
 ---
 
 面接の評価は出ているのに、結果が応募者に届いていない。社内を見渡すと、「もう一人会ってから比べたい」「部長の確認待ち」といった理由で止まっている人が何人もいるはずです。**中途の選考結果は、合格か不合格かが決まった人だけに送るものではありません。「まだ決まっていない」ことも結果の一つとして、約束した日に伝えます。** 求人広告では応募の時期がばらばらで、比べたい相手がそろうのを待つと、最初の人ほど長く待たされます。結果の種類を先に分け、それぞれの伝え方を用意しておきましょう。

@@ -9,7 +9,7 @@ tags: ["中途採用", "面接日程", "日程調整", "求人広告"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-mensetsu-chousei"
-related: ["ct-senkou-kekka-renraku", "ct-senkou-renraku", "ct-senkou-fugoukaku", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-ats", "ct-senkou-heiyou-shokai", "ct-senkou-jikken", "ct-senkou-jouken-meiji"]
 ---
 
 「ご都合のよい日をいくつかお知らせください」。丁寧に見えるこの頼み方が、面接を遠ざけることがあります。応募者が候補を返したころには、面接官の予定が埋まっているからです。**中途の面接日程は、応募者に聞く前に社内の枠を先に取り、その中から選んでもらう順番にすると早く決まります。** 求人広告では、応募が来る時期をある程度予想できます。掲載の開始日が決まった時点で、面接の枠も決められるのです。

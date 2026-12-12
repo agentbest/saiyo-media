@@ -9,7 +9,7 @@ tags: ["中途採用", "オンライン面接", "選考", "面接官"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-online"
-related: ["ct-senkou-mensetsu-shitsumon", "ct-senkou-fugoukaku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei"]
+related: ["ct-senkou-furikaeri", "ct-senkou-genba-mensetsu", "ct-senkou-mensetsu-shitsumon", "ct-senkou-saisyu"]
 ---
 
 昼休みに駐車場の車の中から、子どもが寝たあとの台所から、出張先のホテルから。中途の応募者がオンライン面接につなぐ場所はさまざまです。休みを取らずに受けられるので、在職中の人にとっては助かる方法です。**オンラインの回は「会う前の簡易版」と考えず、その回で決めることを一つか二つに絞り、残りを来社の回に渡すと力を発揮します。** 画面越しに何でも見ようとすると、時間が延びるわりに判断の材料は増えません。

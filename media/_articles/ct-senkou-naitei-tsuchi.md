@@ -9,7 +9,7 @@ tags: ["中途採用", "内定通知", "労働条件", "退職の段取り"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-naitei-tsuchi"
-related: ["ct-senkou-fugoukaku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-jouken-meiji", "ct-senkou-ats", "ct-senkou-fugoukaku", "ct-senkou-furikaeri"]
 ---
 
 在職中の人にとって、内定は喜びであると同時に、今の職場を離れる決断の始まりです。上司に退職を切り出せば、後戻りは難しくなります。その一歩を踏み出せるだけの情報が、通知に入っているでしょうか。**中途の内定通知は、合格を知らせる文書ではなく、「この内容なら今の会社を辞めても大丈夫だ」と本人が確かめるための材料として作ります。** 必要なのは、採りたい理由、確定した条件、返事の期限、そして退職を申し出る順番についての案内です。

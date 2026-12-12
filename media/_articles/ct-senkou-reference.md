@@ -9,7 +9,7 @@ tags: ["中途採用", "前職への照会", "リファレンスチェック", "
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-reference"
-related: ["ct-senkou-fugoukaku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-kojin-joho", "ct-senkou-ats", "ct-senkou-fugoukaku", "ct-senkou-furikaeri"]
 ---
 
 最終面接のあとで、役員から「念のため、前の会社に電話して聞いてみて」と言われる。採用担当者が困るのは、こういうときです。知り合いが前職にいるから聞いてみる、という話も出てきます。**前職への照会は、本人の同意を得て、目的と相手と聞く内容を決めてから行うものです。この三つがそろわない問い合わせは、軽い気持ちでもしないと決めておきます。** 照会で何を確かめたいのかを分けてみると、前の会社に聞かなくても済むことが意外に多いと分かります。

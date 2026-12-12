@@ -9,7 +9,7 @@ tags: ["中途採用", "不合格の連絡", "お断りメール", "応募対応
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-senkou-fugoukaku"
-related: ["ct-senkou-renraku", "ct-senkou-kekka-renraku", "ct-senkou-mensetsu-chousei", "ct-senkou-mensetsu-shitsumon"]
+related: ["ct-senkou-kuchikomi-taiou", "ct-senkou-renraku", "ct-senkou-ats", "ct-senkou-furikaeri"]
 ---
 
 求人広告に応募してくる人の中には、自社の店で買い物をする人も、取引先に勤める人も、社員の家の近所に住む人もいます。採用の場面では応募者でも、翌日からはまた客や地域の人に戻ります。**不合格を伝えるときに目指すのは、納得してもらうことよりも、結論を誤解なく早く届け、余計な傷を増やさないことです。** 丁寧にしようとして言葉を足すほど、意味がぼやけたり、評価が透けて見えたりします。どこを削り、何を残すかを具体的に見ていきます。
