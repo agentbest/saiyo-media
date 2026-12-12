@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "UI/UXデザイナー", "求人票", "IT業界"]
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-designer-kyujin"
-related: ["gr-designer-scout", "gr-director-kyujin", "gr-embedded-kyujin", "gr-fullstack-kyujin"]
+related: ["gr-designer-scout", "gr-director-kyujin", "gr-dk-job-designer", "gr-embedded-kyujin"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

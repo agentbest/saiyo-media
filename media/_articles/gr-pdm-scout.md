@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "プロダクトマネージャー", "スカウ�
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-pdm-scout"
-related: ["gr-pdm-kyujin", "gr-director-scout", "gr-pm-scout", "gr-backend-scout"]
+related: ["gr-dk-job-pdm", "gr-pdm-kyujin", "gr-director-scout", "gr-pm-scout"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

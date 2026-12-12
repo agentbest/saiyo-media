@@ -9,7 +9,7 @@ tags: ["Green", "求人票", "データエンジニア", "中途採用"]
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-data-engineer-kyujin"
-related: ["gr-data-engineer-scout", "gr-backend-kyujin", "gr-backoffice-kyujin", "gr-corporate-it-kyujin"]
+related: ["gr-data-engineer-scout", "gr-dk-job-data", "gr-backend-kyujin", "gr-backoffice-kyujin"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

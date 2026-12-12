@@ -9,7 +9,7 @@ tags: ["Wantedly", "SaaS", "業界別", "インサイドセールス", "募集�
 pubDate: 2026-09-21
 reviewedAt: 2026-09-21
 slug: "wt-saas-katsuyou"
-related: ["wt-agri-katsuyou", "wt-butsuryu-katsuyou", "wt-consul-katsuyou", "wt-dantai-katsuyou"]
+related: ["wt-dk-ind-saas", "wt-agri-katsuyou", "wt-butsuryu-katsuyou", "wt-consul-katsuyou"]
 sources:
   - name: "Wantedly ヘルプ｜カジュアル面談とは"
     url: "https://help.wantedly.com/hc/ja/articles/9069718851865"

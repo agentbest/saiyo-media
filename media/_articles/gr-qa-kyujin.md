@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "QAエンジニア", "求人票"]
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-qa-kyujin"
-related: ["gr-qa-scout", "gr-backend-kyujin", "gr-backoffice-kyujin", "gr-corporate-it-kyujin"]
+related: ["gr-dk-job-qa", "gr-qa-scout", "gr-backend-kyujin", "gr-backoffice-kyujin"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

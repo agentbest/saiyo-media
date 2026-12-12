@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "セキュリティエンジニア", "求人票"
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-security-kyujin"
-related: ["gr-security-scout", "gr-backend-kyujin", "gr-backoffice-kyujin", "gr-corporate-it-kyujin"]
+related: ["gr-dk-job-security", "gr-security-scout", "gr-backend-kyujin", "gr-backoffice-kyujin"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "プロダクトマネージャー", "求人票"
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-pdm-kyujin"
-related: ["gr-pdm-scout", "gr-designer-kyujin", "gr-director-kyujin", "gr-embedded-kyujin"]
+related: ["gr-pdm-scout", "gr-designer-kyujin", "gr-director-kyujin", "gr-dk-job-pdm"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

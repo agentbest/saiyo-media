@@ -9,7 +9,7 @@ tags: ["Green", "スカウト", "マーケター", "中途採用"]
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-marketer-scout"
-related: ["gr-marketer-kyujin", "gr-backend-scout", "gr-corporate-it-scout", "gr-cs-scout"]
+related: ["gr-dk-job-marketing", "gr-marketer-kyujin", "gr-backend-scout", "gr-corporate-it-scout"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

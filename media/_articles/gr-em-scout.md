@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "エンジニアリングマネージャー", "�
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-em-scout"
-related: ["gr-em-kyujin", "gr-backend-scout", "gr-corporate-it-scout", "gr-cs-scout"]
+related: ["gr-em-kyujin", "gr-dk-job-em", "gr-backend-scout", "gr-corporate-it-scout"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

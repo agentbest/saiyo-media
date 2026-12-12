@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "セキュリティエンジニア", "スカウ�
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-security-scout"
-related: ["gr-corporate-it-scout", "gr-data-scientist-scout", "gr-ml-engineer-scout", "gr-qa-scout"]
+related: ["gr-corporate-it-scout", "gr-data-scientist-scout", "gr-dk-job-security", "gr-ml-engineer-scout"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

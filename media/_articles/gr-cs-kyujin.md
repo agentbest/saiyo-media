@@ -9,7 +9,7 @@ tags: ["Green", "求人票", "カスタマーサクセス", "SaaS", "中途採�
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-cs-kyujin"
-related: ["gr-cs-scout", "gr-is-kyujin", "gr-saas-sales-kyujin", "gr-backend-kyujin"]
+related: ["gr-cs-scout", "gr-dk-job-cs", "gr-is-kyujin", "gr-saas-sales-kyujin"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

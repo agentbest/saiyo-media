@@ -9,7 +9,7 @@ tags: ["Green", "スカウト", "バックエンドエンジニア", "中途採�
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-backend-scout"
-related: ["gr-backend-kyujin", "gr-corporate-it-scout", "gr-cs-scout", "gr-data-engineer-scout"]
+related: ["gr-dk-job-engineer-be", "gr-backend-kyujin", "gr-corporate-it-scout", "gr-cs-scout"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

@@ -9,7 +9,7 @@ tags: ["Green", "スカウト", "データエンジニア", "中途採用"]
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-data-engineer-scout"
-related: ["gr-data-engineer-kyujin", "gr-backend-scout", "gr-corporate-it-scout", "gr-cs-scout"]
+related: ["gr-data-engineer-kyujin", "gr-dk-job-data", "gr-backend-scout", "gr-corporate-it-scout"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"

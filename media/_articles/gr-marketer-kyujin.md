@@ -9,7 +9,7 @@ tags: ["Green", "求人票", "マーケター", "中途採用"]
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-marketer-kyujin"
-related: ["gr-marketer-scout", "gr-backend-kyujin", "gr-backoffice-kyujin", "gr-corporate-it-kyujin"]
+related: ["gr-dk-job-marketing", "gr-marketer-scout", "gr-backend-kyujin", "gr-backoffice-kyujin"]
 sources:
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"
