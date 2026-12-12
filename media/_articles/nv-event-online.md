@@ -9,7 +9,7 @@ tags: ["新卒採用", "オンライン合同説明会", "Web説明会", "就職
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-online"
-related: ["nv-event-anketo", "nv-event-booth", "nv-event-chiho", "nv-event-entry"]
+related: ["nv-event-pre", "nv-event-anketo", "nv-event-booth", "nv-event-chiho"]
 ---
 
 オンライン合同説明会の配信画面には、視聴している人数が表示されることがあります。話しているうちに数字が増え、しばらくすると減り、また少し増える。会場のブースなら席を立つ人の表情が見えますが、画面の数字からは理由が分かりません。**オンライン合同説明会は、最初から最後まで見てくれる人を想定せず、どこから入っても分かる短い話の積み重ねで組み立てます。** 冷凍倉庫と配送を手がける物流会社を例に、話の割り方、映すもの、係の分担、当日の備えを順に見ます。

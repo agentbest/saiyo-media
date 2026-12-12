@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "イベント準備", "採用計画"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-goudou"
-related: ["nv-event-kouka", "nv-event-booth", "nv-event-chiho", "nv-event-follow"]
+related: ["nv-event-erabu", "nv-event-kouka", "nv-event-booth", "nv-event-chiho"]
 ---
 
 出展を申し込み、パンフレットを刷り、当日を迎える。会場では多くの学生と話せたのに、その後の応募にはつながらなかった。こうした結果の原因は、当日の話し方より前の段階にあることが多いものです。**合同説明会の準備は、「会った学生を、次にどこへ案内するか」を決めるところから始めます。** 行き先が決まれば、連れて行く社員も、用意する資料も、話す内容も絞れます。この記事では、申し込みの前から前日までにすることを順番に並べます。

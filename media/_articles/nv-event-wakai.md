@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "若手社員", "ブース"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-wakai"
-related: ["nv-event-booth", "nv-event-talk", "nv-event-chiho", "nv-event-follow"]
+related: ["nv-event-booth", "nv-event-demo", "nv-event-shasin", "nv-event-talk"]
 ---
 
 「年が近いから話しやすいだろう」と入社二年目の社員をブースに連れて行き、当日の朝に資料を渡す。本人は何を話してよいか分からず、残業のことを聞かれて言葉に詰まる。若手に頼る会社でよく起きる行き違いです。**若手社員に立ってもらうなら、話し方の練習より先に、「話してよい範囲」と「困ったときに代わる人」を決めます。** この二つがあれば、飾らない経験談がそのまま会社の説明になります。選び方から終わったあとの対応まで、順に見ていきます。

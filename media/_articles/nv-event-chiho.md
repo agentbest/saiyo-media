@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "地方採用", "Uターン"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-chiho"
-related: ["nv-event-booth", "nv-event-follow", "nv-event-gakunai", "nv-event-goudou"]
+related: ["nv-event-booth", "nv-event-chimeido", "nv-event-demo", "nv-event-erabu"]
 ---
 
 地方の合同説明会では、ブースに座った学生から「この近くに住んでいる社員さんはいますか」と聞かれることがあります。仕事の内容より先に、暮らす場所の話が出てくるのです。**地方の合同説明会を使うコツは、来場する学生がどこから来て、どこで暮らすつもりなのかを想像し、ブースの話をそれに合わせることです。** 地元で水産加工を営む会社と、都市部から出向く設備工事の会社の二つを例に、準備の違いを見ていきます。

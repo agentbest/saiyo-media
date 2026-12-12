@@ -9,7 +9,7 @@ tags: ["新卒採用", "会社説明会", "エントリー", "母集団形成"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-entry"
-related: ["nv-event-shiryou", "nv-event-anketo", "nv-event-booth", "nv-event-chiho"]
+related: ["nv-event-hogo", "nv-event-jikan", "nv-event-shiryou", "nv-event-anketo"]
 ---
 
 「話はとても分かりやすかったです」と言って帰った学生が、その後エントリーしてこない。説明会を開いた会社の多くが経験することです。社内では「説明が足りなかったのでは」と話が進み、次の回はスライドが増えます。**説明会からエントリーにつなぐには、説明を足すより、応募の前にある段差を一つずつ低くします。** 商業ビルの設備管理と清掃を請け負う会社を例に、段差の見つけ方と直し方を整理します。

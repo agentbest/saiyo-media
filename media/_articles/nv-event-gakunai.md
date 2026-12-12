@@ -9,7 +9,7 @@ tags: ["新卒採用", "学内説明会", "合同説明会", "キャリアセン
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-gakunai"
-related: ["nv-event-booth", "nv-event-chiho", "nv-event-follow", "nv-event-goudou"]
+related: ["nv-event-booth", "nv-event-chiho", "nv-event-chimeido", "nv-event-demo"]
 ---
 
 大学のキャリアセンターから、学内で開く企業説明会の案内が届きました。一方で、就職サイトが開く合同説明会の申し込みも迫っています。どちらも学生に会える場ですが、社員を出せるのは片方だけです。**学内説明会と合同説明会は、規模の大小よりも「誰が、誰のために開いているか」で使い分けます。** 工場向けの計測機器を作るメーカーを例に、違いの見方、大学とのつきあい方、出る先の決め方を整理します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "役割分担", "採用体制"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-ninzuu"
-related: ["nv-event-booth", "nv-event-chiho", "nv-event-follow", "nv-event-gakunai"]
+related: ["nv-event-booth", "nv-event-chiho", "nv-event-chimeido", "nv-event-demo"]
 ---
 
 説明の最中に、通路で立ち止まった学生がいる。けれど、話している社員は席を離れられず、その人は行ってしまう。人数が足りないブースで起きるのは、こうした取りこぼしです。反対に、社員が六人並んで立ち、学生が一人も近寄れないブースもあります。**出す人数は「何人出せるか」ではなく、「同じ時間に起きる仕事がいくつあるか」から決めます。** ここでは四つの役割を整理し、人数ごとの組み方、交代の仕方、社内への頼み方までをまとめます。

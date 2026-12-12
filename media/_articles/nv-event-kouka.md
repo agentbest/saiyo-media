@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "効果測定", "採用計画"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-kouka"
-related: ["nv-event-goudou", "nv-event-booth", "nv-event-chiho", "nv-event-follow"]
+related: ["nv-event-erabu", "nv-event-goudou", "nv-event-booth", "nv-event-chiho"]
 ---
 
 合同説明会から戻ると、上司に「どうだった」と聞かれます。「ブースには結構来ました」と返し、報告はそこで終わる。翌年、また申し込みの時期が来ると、去年どうだったか誰も思い出せません。**合同説明会の効果は、当日のブースの人数で決めず、あとで自社に足を運んだ人と、会場でなければ会えなかった人の二つで見ます。** 地域で路線便と引っ越しを扱う運送会社を例に、数え方、比べ方、来年の決め方を整理します。

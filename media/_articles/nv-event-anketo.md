@@ -9,7 +9,7 @@ tags: ["新卒採用", "説明会", "アンケート", "改善"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-anketo"
-related: ["nv-event-shitsumon", "nv-event-zadankai", "nv-event-booth", "nv-event-chiho"]
+related: ["nv-event-furikaeri", "nv-event-shitsumon", "nv-event-zadankai", "nv-event-booth"]
 ---
 
 説明会のアンケートを集計すると、「満足」「やや満足」がずらりと並びます。報告書の見栄えはよいのに、次の回で何を直すかは分かりません。自由記入の欄には「ありがとうございました」。集めた紙は、棚の箱にしまわれます。**説明会アンケートは、「この欄の回答を見たら、何を変えるか」を先に決め、変えるものがない項目は載せない。この順で作ると役に立ちます。** 壁や床の材料を作る建材メーカーを例に、項目の選び方から読み方までを見ていきます。

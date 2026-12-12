@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "ブース", "話し方"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-talk"
-related: ["nv-event-booth", "nv-event-wakai", "nv-event-chiho", "nv-event-follow"]
+related: ["nv-event-booth", "nv-event-demo", "nv-event-shasin", "nv-event-wakai"]
 ---
 
 「弊社の説明を聞いていきませんか」。合同説明会の会場で、学生が一日に何度も耳にする呼びかけです。聞くか断るかを迫られるので、興味がまだ定まらない人は会釈して通り過ぎます。**最初にかける言葉は、説明への誘いではなく、学生が考え込まずに返せる短い問いかけにします。** 会話が始まれば、その人に合わせて話す順番を選べます。この記事では、通路での声かけから、着席後の進め方、終わり方までを会話の流れに沿って整理します。

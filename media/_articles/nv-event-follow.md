@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "フォロー連絡", "学生対応"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-follow"
-related: ["nv-event-booth", "nv-event-chiho", "nv-event-gakunai", "nv-event-goudou"]
+related: ["nv-event-booth", "nv-event-chiho", "nv-event-chimeido", "nv-event-demo"]
 ---
 
 会場から戻ったかばんの中に、学生が書いてくれた受付票の束が入っています。翌日は通常の仕事がたまっていて、束を開くのは週の後半になりました。**合同説明会のあとの連絡で最初に目指すのは、応募の催促より前に「あの会社だ」と思い出してもらうことです。** 学生は同じ日に多くの会社の話を聞いています。食品の包装機械を作るメーカーを例に、仕分け、一通目、二通目、連絡の終わらせ方を順に見ていきます。

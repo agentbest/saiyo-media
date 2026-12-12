@@ -9,7 +9,7 @@ tags: ["新卒採用", "自社説明会", "会社見学", "選考フロー"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-jisha"
-related: ["nv-event-anketo", "nv-event-booth", "nv-event-chiho", "nv-event-entry"]
+related: ["nv-event-anketo", "nv-event-booth", "nv-event-chiho", "nv-event-chimeido"]
 ---
 
 自社の会議室に椅子を並べ、スライドを映して会社の歴史から話す。合同説明会で話した内容を、時間だけ長くして繰り返している会社は少なくありません。学生が電車を乗り継いで来る理由としては、少し物足りない中身です。**自社説明会は、「ここに来なければ分からないこと」を真ん中に置き、説明はその前後に添える形で組み立てます。** 商品の箱やラベルを手がける印刷会社を例に、時間割、見学の道順、定員、欠席への備えを整理します。

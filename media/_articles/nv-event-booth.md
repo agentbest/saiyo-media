@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "ブース", "展示"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-booth"
-related: ["nv-event-talk", "nv-event-wakai", "nv-event-chiho", "nv-event-follow"]
+related: ["nv-event-demo", "nv-event-shasin", "nv-event-talk", "nv-event-wakai"]
 ---
 
 ブースを会社の側から眺めると、ロゴも理念も写真もきれいに収まって見えます。ところが学生は、通路を歩きながら斜めの角度で、数秒だけ目を向けます。**合同説明会のブースは、「遠くから読む物」「立ち止まって読む物」「座って見る物」の三つに分けて作ると、載せる内容が自然に絞れます。** 費用をかけた装飾がなくても、この三つがそろえば話の始まる場所になります。掲示の中身、机の配置、狭い区画での工夫を順に見ていきます。

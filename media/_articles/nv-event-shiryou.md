@@ -9,7 +9,7 @@ tags: ["新卒採用", "会社説明会", "説明会資料", "合同説明会"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-event-shiryou"
-related: ["nv-event-booth", "nv-event-chiho", "nv-event-entry", "nv-event-follow"]
+related: ["nv-event-jikan", "nv-event-booth", "nv-event-chiho", "nv-event-chimeido"]
 ---
 
 営業で使う会社案内に募集要項を足し、そのまま説明会で映す。手早い方法ですが、取引先に向けた資料と学生に向けた資料では、知りたいことが違います。**新卒採用の説明会資料は、「映す資料」「渡す資料」「あとで読む資料」の三つに分けて作ります。** 一つの資料に三つの役目を持たせると、文字が多くて映しても読めず、渡しても要点が分からないものになります。この記事では、それぞれの中身と作る順番、直し方を整理します。
