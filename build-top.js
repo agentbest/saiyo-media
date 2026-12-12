@@ -24,7 +24,7 @@ const SERVICES = [
     price: '入社承諾時のみ20万円の完全成果報酬' },
   { cls: 'svc-green', e: 'GREEN', name: 'Green運用代行', href: '/service/green/',
     desc: 'IT/Web業界の求人媒体Greenで、エンジニア・PdM・デザイナー・ビジネス職の採用を運用します。',
-    price: '成功報酬・入社時1名50万円（税別）' },
+    price: '完全成果報酬50万円／面談課金2万円／月額10万円〜の3プラン（税別）' },
   { cls: 'svc-infra', e: 'INFRA', name: '長期インターン採用（Infra）', href: '/service/infra/',
     desc: '長期インターン求人サイトInfraの掲載と運用。求人原稿から選考、受け入れまで。',
     price: 'サブスク2ヶ月20万円〜・デポジット1名9万円〜' },

@@ -85,7 +85,7 @@ const PILLAR_CTA = {
   green: {
     lead: 'GreenでのIT・Web職の採用、手が回っていますか',
     points: ['求人票・「気になる」・スカウト・面接調整まで、いまの運用を一緒に点検します',
-             'Green運用代行は入社時のみ課金の当社成功報酬（1名50万円・税別）。当社への初期費用・月額固定費はかかりません（Greenの利用料金は別途）',
+             'Green運用代行の料金は、完全成果報酬（入社1名50万円）・面談課金（面談1件2万円）・月額10万円〜の3プランから選べます（税別・Greenの利用料金は別途）',
              'エンジニア・PdM・デザイナー・ビジネス職の採用設計から相談できます'],
     label: 'Greenでの採用を相談する', short: 'Greenでの採用を無料で相談',
     media: 'Green',
@@ -368,7 +368,7 @@ function crumbs(items, wide) {
  * スカウト系→スカウト代行、媒体比較・採用ノウハウ→コーポレートの採用ご担当者さまページ（人材紹介も含む一覧）。 */
 const SERVICES = {
   infra:    { name: '長期インターン採用（Infra）', note: '月額5万円〜／デポジットプラン1名9万円〜', href: '/service/infra/' },
-  green:    { name: 'Green運用代行', note: '成功報酬・入社時1名50万円', href: '/service/green/' },
+  green:    { name: 'Green運用代行', note: '完全成果報酬・面談課金・月額の3プラン', href: '/service/green/' },
   offerbox: { name: 'OfferBox運用代行', note: '入社承諾時のみ20万円の完全成果報酬', href: 'https://offerboxapp.com/' },
   wantedly: { name: 'Wantedly販売代理店', note: '採用課題の相談から申込・運用代行まで', href: '/wantedly/' },
   scout:    { name: 'スカウト代行', note: '月額0円のプランから', href: '/service/scout/' },
