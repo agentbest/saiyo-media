@@ -9,7 +9,7 @@ tags: ["長期インターン", "多店舗サービスの店舗支援"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-store-ops-closeout"
-related: ["if-practice-store-ops-capacity", "if-practice-store-ops-brief", "if-practice-store-ops-backup"]
+related: ["if-practice-store-ops-backup", "if-practice-store-ops-escalation", "if-practice-store-ops-pilot", "if-practice-store-ops-portfolio"]
 ---
 
 多店舗サービスの店舗支援で長期インターンを採るとき、最終出勤の後も、途中の仕事や相談事項が残らないようにしたいという場面があります。最終出勤日の業務整理を考える手がかりとして、店舗別の案内差分が埋もれるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

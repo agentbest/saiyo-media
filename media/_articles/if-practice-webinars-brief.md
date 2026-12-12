@@ -9,7 +9,7 @@ tags: ["長期インターン", "ウェビナーの制作"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-webinars-brief"
-related: ["if-practice-webinars-review", "if-practice-webinars-pilot", "if-practice-webinars-capacity"]
+related: ["if-practice-webinars-review", "if-practice-webinars-backup", "if-practice-webinars-capacity", "if-practice-webinars-closeout"]
 ---
 
 ウェビナーの制作で長期インターンを採るとき、担当者が席を外しても依頼の意味が伝わるようにしたいという場面があります。依頼メモの書き方を考える手がかりとして、投影資料の差し替え漏れという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

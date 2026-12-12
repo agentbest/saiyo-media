@@ -9,7 +9,7 @@ tags: ["長期インターン", "物流センターの業務改善"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-logistics-portfolio"
-related: ["if-practice-logistics-closeout", "if-practice-logistics-sample-data", "if-practice-logistics-escalation"]
+related: ["if-practice-logistics-backup", "if-practice-logistics-closeout", "if-practice-logistics-escalation", "if-practice-logistics-pilot"]
 ---
 
 物流センターの業務改善で長期インターンを採るとき、学生が活動内容を説明できるようにしつつ、社内の資料を守りたいという場面があります。成果の社外利用の線引きを考える手がかりとして、引き継ぎ後に作業地点が分からないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

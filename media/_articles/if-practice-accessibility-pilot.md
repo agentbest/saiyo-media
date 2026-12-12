@@ -9,7 +9,7 @@ tags: ["長期インターン", "Webアクセシビリティの点検"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-accessibility-pilot"
-related: ["if-practice-accessibility-portfolio", "if-practice-accessibility-work-sample", "if-practice-accessibility-review"]
+related: ["if-practice-accessibility-backup", "if-practice-accessibility-closeout", "if-practice-accessibility-escalation", "if-practice-accessibility-portfolio"]
 ---
 
 Webアクセシビリティの点検で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、フォームの入力エラーから戻れないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

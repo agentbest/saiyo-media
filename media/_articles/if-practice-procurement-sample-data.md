@@ -9,7 +9,7 @@ tags: ["長期インターン", "購買部門の資料整備"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-procurement-sample-data"
-related: ["if-practice-procurement-brief", "if-practice-procurement-backup", "if-practice-procurement-closeout"]
+related: ["if-practice-procurement-capacity", "if-practice-procurement-backup", "if-practice-procurement-brief", "if-practice-procurement-closeout"]
 ---
 
 購買部門の資料整備で長期インターンを採るとき、公開前の情報を渡さずに仕事の流れを教えたいという場面があります。練習用データの作り方を考える手がかりとして、比較表の見積条件がそろわないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

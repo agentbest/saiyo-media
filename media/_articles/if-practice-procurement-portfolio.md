@@ -9,7 +9,7 @@ tags: ["長期インターン", "購買部門の資料整備"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-procurement-portfolio"
-related: ["if-practice-procurement-closeout", "if-practice-procurement-sample-data", "if-practice-procurement-escalation"]
+related: ["if-practice-procurement-backup", "if-practice-procurement-closeout", "if-practice-procurement-escalation", "if-practice-procurement-pilot"]
 ---
 
 購買部門の資料整備で長期インターンを採るとき、学生が活動内容を説明できるようにしつつ、社内の資料を守りたいという場面があります。成果の社外利用の線引きを考える手がかりとして、比較表の見積条件がそろわないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

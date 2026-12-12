@@ -9,7 +9,7 @@ tags: ["長期インターン", "イベント会場の運営"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-event-venue-capacity"
-related: ["if-practice-event-venue-work-sample", "if-practice-event-venue-review", "if-practice-event-venue-pilot"]
+related: ["if-practice-event-venue-sample-data", "if-practice-event-venue-backup", "if-practice-event-venue-brief", "if-practice-event-venue-closeout"]
 ---
 
 イベント会場の運営で長期インターンを採るとき、週のどこに仕事を切り出せるか決めたいという場面があります。受け入れ前の業務棚卸しを考える手がかりとして、案内経路の認識違いという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

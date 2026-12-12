@@ -9,7 +9,7 @@ tags: ["長期インターン", "顧客インタビューの分析"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-customer-research-pilot"
-related: ["if-practice-customer-research-portfolio", "if-practice-customer-research-work-sample", "if-practice-customer-research-review"]
+related: ["if-practice-customer-research-backup", "if-practice-customer-research-closeout", "if-practice-customer-research-escalation", "if-practice-customer-research-portfolio"]
 ---
 
 顧客インタビューの分析で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、発言と担当者の解釈が混ざるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

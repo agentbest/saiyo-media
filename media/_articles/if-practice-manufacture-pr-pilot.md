@@ -9,7 +9,7 @@ tags: ["長期インターン", "製造業の採用広報"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-manufacture-pr-pilot"
-related: ["if-practice-manufacture-pr-portfolio", "if-practice-manufacture-pr-work-sample", "if-practice-manufacture-pr-review"]
+related: ["if-practice-manufacture-pr-backup", "if-practice-manufacture-pr-closeout", "if-practice-manufacture-pr-escalation", "if-practice-manufacture-pr-portfolio"]
 ---
 
 製造業の採用広報で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、現場紹介文が仕事の実態とずれるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

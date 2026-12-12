@@ -9,7 +9,7 @@ tags: ["長期インターン", "会員コミュニティの運営"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-community-pilot"
-related: ["if-practice-community-portfolio", "if-practice-community-work-sample", "if-practice-community-review"]
+related: ["if-practice-community-backup", "if-practice-community-closeout", "if-practice-community-escalation", "if-practice-community-portfolio"]
 ---
 
 会員コミュニティの運営で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、参加直後に質問先が見つからないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

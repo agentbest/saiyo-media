@@ -9,7 +9,7 @@ tags: ["長期インターン", "ヘルプ記事の編集"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-help-center-work-sample"
-related: ["if-practice-help-center-sample-data", "if-practice-help-center-escalation", "if-practice-help-center-portfolio"]
+related: ["if-practice-help-center-backup", "if-practice-help-center-brief", "if-practice-help-center-capacity", "if-practice-help-center-closeout"]
 ---
 
 ヘルプ記事の編集で長期インターンを採るとき、経験年数に頼らず、候補者が確認の手順を組めるか知りたいという場面があります。面接のミニ課題を考える手がかりとして、画面変更後も旧手順が残るという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

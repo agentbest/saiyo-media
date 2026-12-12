@@ -9,7 +9,7 @@ tags: ["長期インターン", "ポッドキャストの制作"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-podcast-brief"
-related: ["if-practice-podcast-review", "if-practice-podcast-pilot", "if-practice-podcast-capacity"]
+related: ["if-practice-podcast-review", "if-practice-podcast-backup", "if-practice-podcast-capacity", "if-practice-podcast-closeout"]
 ---
 
 ポッドキャストの制作で長期インターンを採るとき、担当者が席を外しても依頼の意味が伝わるようにしたいという場面があります。依頼メモの書き方を考える手がかりとして、公開版に収録時の雑談が残るという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

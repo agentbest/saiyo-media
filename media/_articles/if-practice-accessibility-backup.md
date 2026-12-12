@@ -9,7 +9,7 @@ tags: ["長期インターン", "Webアクセシビリティの点検"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-accessibility-backup"
-related: ["if-practice-accessibility-pilot", "if-practice-accessibility-capacity", "if-practice-accessibility-brief"]
+related: ["if-practice-accessibility-closeout", "if-practice-accessibility-escalation", "if-practice-accessibility-pilot", "if-practice-accessibility-portfolio"]
 ---
 
 Webアクセシビリティの点検で長期インターンを採るとき、指導役が休んだ日に、学生も代理担当も次の作業を判断できないという場面があります。担当者不在時の引き継ぎを考える手がかりとして、フォームの入力エラーから戻れないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

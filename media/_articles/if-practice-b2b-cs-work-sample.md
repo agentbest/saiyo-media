@@ -9,7 +9,7 @@ tags: ["長期インターン", "BtoB SaaSの導入支援"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-b2b-cs-work-sample"
-related: ["if-practice-b2b-cs-sample-data", "if-practice-b2b-cs-escalation", "if-practice-b2b-cs-portfolio"]
+related: ["if-practice-b2b-cs-backup", "if-practice-b2b-cs-brief", "if-practice-b2b-cs-capacity", "if-practice-b2b-cs-closeout"]
 ---
 
 BtoB SaaSの導入支援で長期インターンを採るとき、経験年数に頼らず、候補者が確認の手順を組めるか知りたいという場面があります。面接のミニ課題を考える手がかりとして、初期設定で止まる導入案件という状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

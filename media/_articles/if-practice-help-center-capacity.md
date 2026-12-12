@@ -9,7 +9,7 @@ tags: ["長期インターン", "ヘルプ記事の編集"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-help-center-capacity"
-related: ["if-practice-help-center-work-sample", "if-practice-help-center-review", "if-practice-help-center-pilot"]
+related: ["if-practice-help-center-sample-data", "if-practice-help-center-backup", "if-practice-help-center-brief", "if-practice-help-center-closeout"]
 ---
 
 ヘルプ記事の編集で長期インターンを採るとき、週のどこに仕事を切り出せるか決めたいという場面があります。受け入れ前の業務棚卸しを考える手がかりとして、画面変更後も旧手順が残るという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

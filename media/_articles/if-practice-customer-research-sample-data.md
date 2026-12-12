@@ -9,7 +9,7 @@ tags: ["長期インターン", "顧客インタビューの分析"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-customer-research-sample-data"
-related: ["if-practice-customer-research-brief", "if-practice-customer-research-backup", "if-practice-customer-research-closeout"]
+related: ["if-practice-customer-research-capacity", "if-practice-customer-research-backup", "if-practice-customer-research-brief", "if-practice-customer-research-closeout"]
 ---
 
 顧客インタビューの分析で長期インターンを採るとき、公開前の情報を渡さずに仕事の流れを教えたいという場面があります。練習用データの作り方を考える手がかりとして、発言と担当者の解釈が混ざるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

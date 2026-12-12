@@ -9,7 +9,7 @@ tags: ["長期インターン", "モール型ECの運営"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-marketplace-review"
-related: ["if-practice-marketplace-escalation", "if-practice-marketplace-portfolio", "if-practice-marketplace-work-sample"]
+related: ["if-practice-marketplace-brief", "if-practice-marketplace-backup", "if-practice-marketplace-capacity", "if-practice-marketplace-closeout"]
 ---
 
 モール型ECの運営で長期インターンを採るとき、確認者ごとに直す箇所が違い、手戻りが続いているという場面があります。成果物レビューの観点を考える手がかりとして、商品登録時の項目漏れという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

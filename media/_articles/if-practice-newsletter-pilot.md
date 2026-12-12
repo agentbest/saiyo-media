@@ -9,7 +9,7 @@ tags: ["長期インターン", "メールマガジンの編集"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-newsletter-pilot"
-related: ["if-practice-newsletter-portfolio", "if-practice-newsletter-work-sample", "if-practice-newsletter-review"]
+related: ["if-practice-newsletter-backup", "if-practice-newsletter-closeout", "if-practice-newsletter-escalation", "if-practice-newsletter-portfolio"]
 ---
 
 メールマガジンの編集で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、本文とリンク先の内容違いという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

@@ -9,7 +9,7 @@ tags: ["長期インターン", "アンケート調査の集計"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-survey-quality-sample-data"
-related: ["if-practice-survey-quality-brief", "if-practice-survey-quality-backup", "if-practice-survey-quality-closeout"]
+related: ["if-practice-survey-quality-capacity", "if-practice-survey-quality-backup", "if-practice-survey-quality-brief", "if-practice-survey-quality-closeout"]
 ---
 
 アンケート調査の集計で長期インターンを採るとき、公開前の情報を渡さずに仕事の流れを教えたいという場面があります。練習用データの作り方を考える手がかりとして、設問の対象外を未回答と集計するという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

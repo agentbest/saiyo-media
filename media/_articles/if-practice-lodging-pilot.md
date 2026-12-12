@@ -9,7 +9,7 @@ tags: ["長期インターン", "宿泊施設の案内制作"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-lodging-pilot"
-related: ["if-practice-lodging-portfolio", "if-practice-lodging-work-sample", "if-practice-lodging-review"]
+related: ["if-practice-lodging-backup", "if-practice-lodging-closeout", "if-practice-lodging-escalation", "if-practice-lodging-portfolio"]
 ---
 
 宿泊施設の案内制作で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、予約前の案内と当日案内のずれという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

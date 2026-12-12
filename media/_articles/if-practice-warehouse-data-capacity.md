@@ -9,7 +9,7 @@ tags: ["長期インターン", "在庫データの照合"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-warehouse-data-capacity"
-related: ["if-practice-warehouse-data-work-sample", "if-practice-warehouse-data-review", "if-practice-warehouse-data-pilot"]
+related: ["if-practice-warehouse-data-sample-data", "if-practice-warehouse-data-backup", "if-practice-warehouse-data-brief", "if-practice-warehouse-data-closeout"]
 ---
 
 在庫データの照合で長期インターンを採るとき、週のどこに仕事を切り出せるか決めたいという場面があります。受け入れ前の業務棚卸しを考える手がかりとして、差異の理由が引き継がれないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

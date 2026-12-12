@@ -9,7 +9,7 @@ tags: ["長期インターン", "食品卸の商談準備"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-food-wholesale-review"
-related: ["if-practice-food-wholesale-escalation", "if-practice-food-wholesale-portfolio", "if-practice-food-wholesale-work-sample"]
+related: ["if-practice-food-wholesale-brief", "if-practice-food-wholesale-backup", "if-practice-food-wholesale-capacity", "if-practice-food-wholesale-closeout"]
 ---
 
 食品卸の商談準備で長期インターンを採るとき、確認者ごとに直す箇所が違い、手戻りが続いているという場面があります。成果物レビューの観点を考える手がかりとして、規格違いの商品が同じ資料に載るという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

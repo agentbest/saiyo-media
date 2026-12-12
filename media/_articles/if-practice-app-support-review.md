@@ -9,7 +9,7 @@ tags: ["長期インターン", "アプリの問い合わせ分析"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-app-support-review"
-related: ["if-practice-app-support-escalation", "if-practice-app-support-portfolio", "if-practice-app-support-work-sample"]
+related: ["if-practice-app-support-brief", "if-practice-app-support-backup", "if-practice-app-support-capacity", "if-practice-app-support-closeout"]
 ---
 
 アプリの問い合わせ分析で長期インターンを採るとき、確認者ごとに直す箇所が違い、手戻りが続いているという場面があります。成果物レビューの観点を考える手がかりとして、同じ質問の再入電という状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

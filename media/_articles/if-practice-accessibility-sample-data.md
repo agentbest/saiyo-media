@@ -9,7 +9,7 @@ tags: ["長期インターン", "Webアクセシビリティの点検"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-accessibility-sample-data"
-related: ["if-practice-accessibility-brief", "if-practice-accessibility-backup", "if-practice-accessibility-closeout"]
+related: ["if-practice-accessibility-capacity", "if-practice-accessibility-backup", "if-practice-accessibility-brief", "if-practice-accessibility-closeout"]
 ---
 
 Webアクセシビリティの点検で長期インターンを採るとき、公開前の情報を渡さずに仕事の流れを教えたいという場面があります。練習用データの作り方を考える手がかりとして、フォームの入力エラーから戻れないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

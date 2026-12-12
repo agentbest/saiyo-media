@@ -9,7 +9,7 @@ tags: ["長期インターン", "イベント会場の運営"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-event-venue-pilot"
-related: ["if-practice-event-venue-portfolio", "if-practice-event-venue-work-sample", "if-practice-event-venue-review"]
+related: ["if-practice-event-venue-backup", "if-practice-event-venue-closeout", "if-practice-event-venue-escalation", "if-practice-event-venue-portfolio"]
 ---
 
 イベント会場の運営で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、案内経路の認識違いという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

@@ -9,7 +9,7 @@ tags: ["長期インターン", "ノーコード業務改善の検証"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-no-code-qa-backup"
-related: ["if-practice-no-code-qa-pilot", "if-practice-no-code-qa-capacity", "if-practice-no-code-qa-brief"]
+related: ["if-practice-no-code-qa-closeout", "if-practice-no-code-qa-escalation", "if-practice-no-code-qa-pilot", "if-practice-no-code-qa-portfolio"]
 ---
 
 ノーコード業務改善の検証で長期インターンを採るとき、指導役が休んだ日に、学生も代理担当も次の作業を判断できないという場面があります。担当者不在時の引き継ぎを考える手がかりとして、申請フローの例外で処理が止まるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

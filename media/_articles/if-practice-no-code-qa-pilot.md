@@ -9,7 +9,7 @@ tags: ["長期インターン", "ノーコード業務改善の検証"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-no-code-qa-pilot"
-related: ["if-practice-no-code-qa-portfolio", "if-practice-no-code-qa-work-sample", "if-practice-no-code-qa-review"]
+related: ["if-practice-no-code-qa-backup", "if-practice-no-code-qa-closeout", "if-practice-no-code-qa-escalation", "if-practice-no-code-qa-portfolio"]
 ---
 
 ノーコード業務改善の検証で長期インターンを採るとき、小さく受け入れた結果を見て、次の募集を判断したいという場面があります。試験運用の振り返りを考える手がかりとして、申請フローの例外で処理が止まるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

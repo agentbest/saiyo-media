@@ -9,7 +9,7 @@ tags: ["長期インターン", "BtoB SaaSの導入支援"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-b2b-cs-sample-data"
-related: ["if-practice-b2b-cs-brief", "if-practice-b2b-cs-backup", "if-practice-b2b-cs-closeout"]
+related: ["if-practice-b2b-cs-capacity", "if-practice-b2b-cs-backup", "if-practice-b2b-cs-brief", "if-practice-b2b-cs-closeout"]
 ---
 
 BtoB SaaSの導入支援で長期インターンを採るとき、公開前の情報を渡さずに仕事の流れを教えたいという場面があります。練習用データの作り方を考える手がかりとして、初期設定で止まる導入案件という状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

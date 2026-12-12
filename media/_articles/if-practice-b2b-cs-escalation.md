@@ -9,7 +9,7 @@ tags: ["長期インターン", "BtoB SaaSの導入支援"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-b2b-cs-escalation"
-related: ["if-practice-b2b-cs-backup", "if-practice-b2b-cs-closeout", "if-practice-b2b-cs-sample-data"]
+related: ["if-practice-b2b-cs-backup", "if-practice-b2b-cs-closeout", "if-practice-b2b-cs-pilot", "if-practice-b2b-cs-portfolio"]
 ---
 
 BtoB SaaSの導入支援で長期インターンを採るとき、相談が遅れて、社員が初めて知るころには後工程に影響しているという場面があります。迷ったときの相談ルールを考える手がかりとして、初期設定で止まる導入案件という状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

@@ -9,7 +9,7 @@ tags: ["長期インターン", "地域メディアの取材編集"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-local-editor-escalation"
-related: ["if-practice-local-editor-backup", "if-practice-local-editor-closeout", "if-practice-local-editor-sample-data"]
+related: ["if-practice-local-editor-backup", "if-practice-local-editor-closeout", "if-practice-local-editor-pilot", "if-practice-local-editor-portfolio"]
 ---
 
 地域メディアの取材編集で長期インターンを採るとき、相談が遅れて、社員が初めて知るころには後工程に影響しているという場面があります。迷ったときの相談ルールを考える手がかりとして、取材後に掲載可否が曖昧になるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

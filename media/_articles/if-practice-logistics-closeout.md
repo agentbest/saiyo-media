@@ -9,7 +9,7 @@ tags: ["長期インターン", "物流センターの業務改善"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-logistics-closeout"
-related: ["if-practice-logistics-capacity", "if-practice-logistics-brief", "if-practice-logistics-backup"]
+related: ["if-practice-logistics-backup", "if-practice-logistics-escalation", "if-practice-logistics-pilot", "if-practice-logistics-portfolio"]
 ---
 
 物流センターの業務改善で長期インターンを採るとき、最終出勤の後も、途中の仕事や相談事項が残らないようにしたいという場面があります。最終出勤日の業務整理を考える手がかりとして、引き継ぎ後に作業地点が分からないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

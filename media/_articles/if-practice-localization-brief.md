@@ -9,7 +9,7 @@ tags: ["長期インターン", "Webサイトの翻訳進行"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-localization-brief"
-related: ["if-practice-localization-review", "if-practice-localization-pilot", "if-practice-localization-capacity"]
+related: ["if-practice-localization-review", "if-practice-localization-backup", "if-practice-localization-capacity", "if-practice-localization-closeout"]
 ---
 
 Webサイトの翻訳進行で長期インターンを採るとき、担当者が席を外しても依頼の意味が伝わるようにしたいという場面があります。依頼メモの書き方を考える手がかりとして、原文変更が翻訳に伝わらないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

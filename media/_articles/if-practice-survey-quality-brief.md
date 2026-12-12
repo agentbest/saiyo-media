@@ -9,7 +9,7 @@ tags: ["長期インターン", "アンケート調査の集計"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-survey-quality-brief"
-related: ["if-practice-survey-quality-review", "if-practice-survey-quality-pilot", "if-practice-survey-quality-capacity"]
+related: ["if-practice-survey-quality-review", "if-practice-survey-quality-backup", "if-practice-survey-quality-capacity", "if-practice-survey-quality-closeout"]
 ---
 
 アンケート調査の集計で長期インターンを採るとき、担当者が席を外しても依頼の意味が伝わるようにしたいという場面があります。依頼メモの書き方を考える手がかりとして、設問の対象外を未回答と集計するという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

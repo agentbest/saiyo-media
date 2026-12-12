@@ -9,7 +9,7 @@ tags: ["長期インターン", "宿泊施設の案内制作"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-lodging-work-sample"
-related: ["if-practice-lodging-sample-data", "if-practice-lodging-escalation", "if-practice-lodging-portfolio"]
+related: ["if-practice-lodging-backup", "if-practice-lodging-brief", "if-practice-lodging-capacity", "if-practice-lodging-closeout"]
 ---
 
 宿泊施設の案内制作で長期インターンを採るとき、経験年数に頼らず、候補者が確認の手順を組めるか知りたいという場面があります。面接のミニ課題を考える手がかりとして、予約前の案内と当日案内のずれという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

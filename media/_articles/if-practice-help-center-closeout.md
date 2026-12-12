@@ -9,7 +9,7 @@ tags: ["長期インターン", "ヘルプ記事の編集"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-help-center-closeout"
-related: ["if-practice-help-center-capacity", "if-practice-help-center-brief", "if-practice-help-center-backup"]
+related: ["if-practice-help-center-backup", "if-practice-help-center-escalation", "if-practice-help-center-pilot", "if-practice-help-center-portfolio"]
 ---
 
 ヘルプ記事の編集で長期インターンを採るとき、最終出勤の後も、途中の仕事や相談事項が残らないようにしたいという場面があります。最終出勤日の業務整理を考える手がかりとして、画面変更後も旧手順が残るという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

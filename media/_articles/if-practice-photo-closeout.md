@@ -9,7 +9,7 @@ tags: ["長期インターン", "商品撮影の進行"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-photo-closeout"
-related: ["if-practice-photo-capacity", "if-practice-photo-brief", "if-practice-photo-backup"]
+related: ["if-practice-photo-backup", "if-practice-photo-escalation", "if-practice-photo-pilot", "if-practice-photo-portfolio"]
 ---
 
 商品撮影の進行で長期インターンを採るとき、最終出勤の後も、途中の仕事や相談事項が残らないようにしたいという場面があります。最終出勤日の業務整理を考える手がかりとして、モデルと使用カットの取り違えという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

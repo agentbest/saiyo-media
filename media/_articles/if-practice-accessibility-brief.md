@@ -9,7 +9,7 @@ tags: ["長期インターン", "Webアクセシビリティの点検"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-accessibility-brief"
-related: ["if-practice-accessibility-review", "if-practice-accessibility-pilot", "if-practice-accessibility-capacity"]
+related: ["if-practice-accessibility-review", "if-practice-accessibility-backup", "if-practice-accessibility-capacity", "if-practice-accessibility-closeout"]
 ---
 
 Webアクセシビリティの点検で長期インターンを採るとき、担当者が席を外しても依頼の意味が伝わるようにしたいという場面があります。依頼メモの書き方を考える手がかりとして、フォームの入力エラーから戻れないという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。

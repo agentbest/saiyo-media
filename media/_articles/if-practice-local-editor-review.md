@@ -9,7 +9,7 @@ tags: ["長期インターン", "地域メディアの取材編集"]
 pubDate: 2026-12-04
 reviewedAt: "2026-12-04"
 slug: "if-practice-local-editor-review"
-related: ["if-practice-local-editor-escalation", "if-practice-local-editor-portfolio", "if-practice-local-editor-work-sample"]
+related: ["if-practice-local-editor-brief", "if-practice-local-editor-backup", "if-practice-local-editor-capacity", "if-practice-local-editor-closeout"]
 ---
 
 地域メディアの取材編集で長期インターンを採るとき、確認者ごとに直す箇所が違い、手戻りが続いているという場面があります。成果物レビューの観点を考える手がかりとして、取材後に掲載可否が曖昧になるという状況を取り上げます。以下は募集や受け入れを設計する採用担当者向けの例です。実際の担当範囲は、部署のルールと指導に使える時間に合わせて決めます。
