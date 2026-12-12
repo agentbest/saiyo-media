@@ -378,6 +378,8 @@ const SERVICES = {
 function serviceFor(a) {
   const tags = Array.isArray(a.tags) ? a.tags : [];
   const has = t => tags.includes(t);
+  /* OfferBox運用代行の検討記事は、slug やタグに intern・エンジニアが入っていても OfferBox へ */
+  if (/^ob-dk-(?!norikae-)/.test(a.slug)) return SERVICES.offerbox;
   if (a.pillar === 'infra') return SERVICES.infra;
   if (a.pillar === 'scout') return SERVICES.scout;
   if (a.pillar === 'chuto' || a.pillar === 'navi') return SERVICES.ad;
