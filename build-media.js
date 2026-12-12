@@ -32,6 +32,10 @@ const PILLARS = [
   { key: 'green',     name: 'Green・IT中途採用', lead: 'IT/Web業界の求人媒体Greenで、エンジニア・PdM・デザイナー・ビジネス職を採る。求人票、「気になる」、スカウト、選考まで。' },
   { key: 'infra',     name: 'Infra・長期インターン', lead: '長期インターン求人サイトInfraで、学生インターンを採って育てる。求人原稿、選考、受け入れ、新卒採用への接続まで。' },
   { key: 'knowhow',   name: '採用ノウハウ',     lead: 'スカウト文面、母集団形成、内定辞退、採用KPI、新卒スケジュール。媒体をまたいで使える採用の実務。' },
+  /* 2026-12-12 追加（saiyo-media-gen PLAN-2026-12.md）。記事が1本も無い柱はビルド時に外す（main の PILLARS.splice） */
+  { key: 'scout',     name: '中途スカウト',     lead: 'ビズリーチ・OpenWork・dodaダイレクト・AMBIなど、中途のスカウト媒体の運用と、スカウト代行の選び方・使い方。' },
+  { key: 'chuto',     name: '中途の求人広告',   lead: 'doda・マイナビ転職・typeなど、中途の求人広告の原稿の書き方、応募が来ないときの見直し、応募対応と選考まで。' },
+  { key: 'navi',      name: '新卒の就職サイト', lead: 'マイナビ・チアキャリアなどの就職サイトと合同説明会で、学生に会社を知ってもらい、エントリーから内定まで進める。' },
 ];
 const PILLAR = Object.fromEntries(PILLARS.map(p => [p.key, p]));
 
@@ -94,6 +98,30 @@ const PILLAR_CTA = {
     label: '長期インターンの採用を相談する', short: '長期インターンの採用を無料で相談',
     media: 'Infra',
     placeholder: '例：営業アシスタントの長期インターンを2名採りたい。初めての受け入れなので、原稿と体制から相談したい。' },
+  scout: {
+    lead: '中途のスカウト、送る手が足りていますか',
+    points: ['検索条件・文面・送る時期・返信後の面談まで、いまの運用を一緒に点検します',
+             'スカウト代行は、送信から日程調整まで任せられます',
+             'どの媒体で送るかから相談できます。申込前提でなくて構いません'],
+    label: 'スカウト運用を相談する', short: 'スカウト運用を無料で相談',
+    media: '未定・相談したい',
+    placeholder: '例：営業職を2名採りたい。スカウトを送っているが返信が少ないので、文面と対象を見直したい。' },
+  chuto: {
+    lead: '中途の求人広告、どこに出すかから相談できます',
+    points: ['職種・勤務地・採用人数から、出す求人サイトと掲載の組み方を一緒に考えます',
+             '原稿づくりと、掲載中の見直しまで伴走します',
+             '料金は各媒体の正規料金のまま。代理店を通しても上乗せはありません'],
+    label: '中途の求人広告を相談する', short: '中途の求人広告を無料で相談',
+    media: '未定・相談したい',
+    placeholder: '例：施工管理を2名採用したい。求人広告を出しているが応募が少ないので、媒体と原稿を見直したい。' },
+  navi: {
+    lead: '新卒の就職サイトと合同説明会、組み立てから相談できます',
+    points: ['採用人数と時期から、就職サイト・スカウト・イベントの組み合わせを一緒に考えます',
+             '企業ページの原稿づくりと、掲載中の見直しまで伴走します',
+             '料金は各媒体の正規料金のまま。ご相談・お見積りは無料です'],
+    label: '新卒採用の進め方を相談する', short: '新卒採用の進め方を無料で相談',
+    media: '未定・相談したい',
+    placeholder: '例：28卒で5名採用予定。就職サイトに出しているがエントリーが少ないので、原稿と組み合わせを見直したい。' },
   knowhow: {
     lead: '採用の進め方を、媒体選びから一緒に整理しませんか',
     points: ['採用人数・時期・体制から、どの媒体で何をするかを一緒に整理します',
@@ -344,12 +372,15 @@ const SERVICES = {
   offerbox: { name: 'OfferBox運用代行', note: '入社承諾時のみ20万円の完全成果報酬', href: 'https://offerboxapp.com/' },
   wantedly: { name: 'Wantedly販売代理店', note: '採用課題の相談から申込・運用代行まで', href: '/wantedly/' },
   scout:    { name: 'スカウト代行', note: '月額0円のプランから', href: '/service/scout/' },
+  ad:       { name: '求人広告代理店', note: '新卒・中途の求人媒体を比較からお申込み・運用まで', href: '/service/ad/' },
   business: { name: '採用ご担当者さま向けサービス一覧', note: '人材紹介・採用代行・求人広告代理店', href: 'https://www.agent-best.net/business/' },
 };
 function serviceFor(a) {
   const tags = Array.isArray(a.tags) ? a.tags : [];
   const has = t => tags.includes(t);
   if (a.pillar === 'infra') return SERVICES.infra;
+  if (a.pillar === 'scout') return SERVICES.scout;
+  if (a.pillar === 'chuto' || a.pillar === 'navi') return SERVICES.ad;
   if (a.pillar === 'green') return SERVICES.green;
   if (/intern/.test(a.slug) || has('インターン')) return SERVICES.infra;
   if (/green/.test(a.slug) || has('エンジニア採用')) return SERVICES.green;
@@ -1335,6 +1366,7 @@ function main() {
     if (a.pillar && !PILLAR[a.pillar]) bad.push(`${a.slug}: 知らない pillar「${a.pillar}」`);
     (a.related || []).forEach(s => { if (!all.some(x => x.slug === s)) bad.push(`${a.slug}: related のリンク先が無い（${s}）`); });
   });
+  for (let i = PILLARS.length - 1; i >= 0; i--) if (!all.some(a => a.pillar === PILLARS[i].key)) PILLARS.splice(i, 1);
   LIVE_TAGS = collectTags(all);
   const byPillar = {};
   PILLARS.forEach(p => byPillar[p.key] = all.filter(a => a.pillar === p.key));
