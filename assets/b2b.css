@@ -298,3 +298,17 @@ img{max-width:100%;height:auto}
 .lp h1,.lp h2,.lp h3,.lp .hero__facts b{word-break:auto-phrase}
 /* カードがちょうど4枚のときは 2×2 に（3＋1 にしない） */
 @media(min-width:901px){.lp .grid3:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== LPごとの色（2026-12-12 夜 ハチワレさん「色合いが全部一緒は気になる」）
+ * ヒーロー・相談の帯・表の見出し・リンクを、サービスの色の濃い色（--svc-deep／--svc-mid）で塗る。赤の相談ボタンは共通のまま。 */
+.svc-ad{--svc-deep:#2B1748;--svc-mid:#5B3392}
+.svc-scout{--svc-deep:#191B57;--svc-mid:#3D40C4}
+.svc-green{--svc-deep:#073A22;--svc-mid:#0E8443}
+.svc-infra{--svc-deep:#3F1E06;--svc-mid:#A4500A}
+.svc-offerbox{--svc-deep:#062F38;--svc-mid:#0B6C7F}
+.svc-wantedly{--svc-deep:#0A2A5E;--svc-mid:#1A5FC8}
+.lp{--accent:var(--svc-mid,#1E3A8A);--accent-soft:var(--svc-soft)}
+.lp .hero{background:linear-gradient(120deg,var(--svc-deep,#0F1F4D) 0%,var(--svc-mid,#1E3A8A) 100%)}
+.lp .cta{background:linear-gradient(120deg,var(--svc-deep,#0F1F4D),var(--svc-mid,#1E3A8A))}
+.lp .hd{border-bottom:3px solid var(--svc)}
+.lp .hd__logo{color:var(--svc-deep,var(--ink))}
