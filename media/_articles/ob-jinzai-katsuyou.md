@@ -9,7 +9,7 @@ tags: ["OfferBox", "人材サービス", "業界別", "こんな人", "新卒採
 pubDate: 2026-09-22
 reviewedAt: 2026-09-22
 slug: "ob-jinzai-katsuyou"
-related: ["ob-agri-katsuyou", "ob-butsuryu-katsuyou", "ob-consul-katsuyou", "ob-dantai-katsuyou"]
+related: ["ob-dk-ind-hr", "ob-agri-katsuyou", "ob-butsuryu-katsuyou", "ob-consul-katsuyou"]
 sources:
   - name: "OfferBox 企業向け利用規約（29卒対象プラン用）"
     url: "https://app.offerbox.jp/company/terms/29grad_20261001"

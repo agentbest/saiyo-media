@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "学生像", "ターゲット", "新卒採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-gakuseizou"
-related: ["ob-dk-hanni-hyou", "ob-dk-bunmen-shounin", "ob-dk-kaisha-shiryou", "ob-dk-kigyou-page"]
+related: ["ob-dk-fukusuu-kyoten", "ob-dk-fukusuu-shokushu", "ob-dk-genba", "ob-dk-hanni-hyou"]
 ---
 
 「素直で、明るくて、自分から動ける学生をお願いします」。運用代行の最初の打ち合わせで、こう伝える会社は珍しくありません。言っていることは本心です。ただ、この言葉を持ってOfferBoxの画面を開いても、誰に声をかけるかは決まりません。**代行会社に学生像を伝えるときは、性格を表す言葉を、プロフィールの文章から見つけられる「行動」に置き換えます。** そして、会いたい理由まで添えます。理由が分かれば、条件にぴったりでない学生にも気づいてもらえるからです。伝え方を具体的に見ていきます。

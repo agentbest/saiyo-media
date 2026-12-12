@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "依頼範囲", "分担表", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-hanni-hyou"
-related: ["ob-dk-gakuseizou", "ob-dk-bunmen-shounin", "ob-dk-kaisha-shiryou", "ob-dk-kigyou-page"]
+related: ["ob-dk-fukusuu-kyoten", "ob-dk-fukusuu-shokushu", "ob-dk-gakuseizou", "ob-dk-genba"]
 ---
 
 「オファー送信、日程調整、レポート作成」。代行会社の提案書に並ぶ言葉を見て、分かった気になって契約する。ところが始まってみると、断りの連絡は誰が送るのか、面談の前日の案内は入っているのか、と細かな確認が次々に出てきます。**依頼範囲を表にするときは、工程の名前を並べず、人が手を動かす「動作」の単位まで割り、一つずつ担当の名前を入れます。** 名前の入らない欄が、あとで困る場所です。表の作り方を、記入例と一緒に説明します。

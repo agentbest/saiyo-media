@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "企業ページ", "分担", "採用広報"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-kigyou-page"
-related: ["ob-dk-bunmen-shounin", "ob-dk-gakuseizou", "ob-dk-hanni-hyou", "ob-dk-kaisha-shiryou"]
+related: ["ob-dk-bunmen-shounin", "ob-dk-fukusuu-kyoten", "ob-dk-fukusuu-shokushu", "ob-dk-gakuseizou"]
 ---
 
 オファーを受け取った学生の多くは、返事をする前に送り主の会社がどんなところかを確かめます。そのとき目にするのが、OfferBoxの中の企業ページです。文面は運用代行に任せているのに、ページは申し込んだときのまま。この組み合わせでは、せっかくの文面が途中で力を失います。**企業ページを代行と作るなら、事実と写真は自社が出し、構成と文章の下書きは代行が受け持ち、公開してよいかの判断は自社が下す、という三つの分け方が扱いやすいです。** 誰が何をいつ出すのか、順番に見ていきます。

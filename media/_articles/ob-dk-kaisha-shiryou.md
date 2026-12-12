@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "会社紹介", "資料準備", "オファー
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-kaisha-shiryou"
-related: ["ob-dk-bunmen-shounin", "ob-dk-gakuseizou", "ob-dk-hanni-hyou", "ob-dk-kigyou-page"]
+related: ["ob-dk-bunmen-shounin", "ob-dk-fukusuu-kyoten", "ob-dk-fukusuu-shokushu", "ob-dk-gakuseizou"]
 ---
 
 運用代行との契約が決まると、初めに「会社の資料をください」と頼まれます。多くの担当者は、会社案内のPDFと採用サイトのアドレスを送ります。しばらくして届いたオファーの下書きを読むと、どこの会社にも当てはまりそうな文章が並んでいる。**渡す資料で揃えたいのは、会社の立派さを伝える冊子ではなく、学生に「そこで働く自分」を想像してもらうための材料です。** 代行会社は、もらった材料にないことは書けません。何を、どんな形で渡すかを順に説明します。

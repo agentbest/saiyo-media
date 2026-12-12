@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "オファー文", "社内承認", "確認フ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-bunmen-shounin"
-related: ["ob-dk-kaisha-shiryou", "ob-dk-gakuseizou", "ob-dk-hanni-hyou", "ob-dk-kigyou-page"]
+related: ["ob-dk-kaisha-shiryou", "ob-dk-fukusuu-kyoten", "ob-dk-fukusuu-shokushu", "ob-dk-gakuseizou"]
 ---
 
 代行会社から、オファー文の案が二十人分届く。夕方に見ようと思っているうちに会議が延び、翌日には次の案が届く。気づけば一週間分がたまり、最後は読まずに「大丈夫です」と返す。OfferBoxの運用代行を使う会社で、社内の確認はこうして形だけになります。**滞りを防ぐには、オファー文を丸ごと承認しようとせず、「共通の型」「学生ごとの書き出し」「いつもと違うもの」に分け、それぞれ確認の重さを変えます。** この記事でいう承認は、学生がオファーを承認することではなく、社内で文面を認める手続きを指します。
