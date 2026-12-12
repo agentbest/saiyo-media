@@ -12,7 +12,7 @@ slug: "hikaku-chuuto-ph-jugyoin-10"
 related: ["hikaku-chuuto-ph-chihou", "hikaku-chuuto-ph-chusho", "hikaku-chuuto-ph-daikigyo", "hikaku-chuuto-ph-family"]
 sources:
   - name: "Green運用代行の料金（株式会社エージェントベスト）"
-    url: "https://green.agent-best.net/#price"
+    url: "https://saiyo-media.agent-best.net/service/green/#price"
 ---
 
 従業員が10名に満たない会社では、中途採用を担うのはほとんどの場合、代表です。営業も、現場の管理も、お金の確認もしながら、その合間に求人を出し、応募に返し、面接をします。この規模では、一人の採用が組織の大きな割合を変えるので、媒体選びの失敗の影響も大きくなります。**結論から言うと、従業員10名以下の会社の中途採用は、媒体の評判より先に「代表が週に何時間採用に使えるか」を決め、その時間で回る型を一つ選ぶことが出発点です。** この記事では、判断軸の当て方、職種ごとの検討の順番、媒体と紹介の使い分け、分担を整理します。

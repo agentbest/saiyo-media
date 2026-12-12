@@ -12,7 +12,7 @@ slug: "gr-kd-kininaru-henshin-nai"
 related: ["gr-kd-chihou-oubo-konai", "gr-kd-jutaku-image", "gr-kd-scout-kaifu-sarenai", "gr-kd-casual-kara-susumanai"]
 sources:
   - name: "Green運用代行の料金（株式会社エージェントベスト）"
-    url: "https://green.agent-best.net/#price"
+    url: "https://saiyo-media.agent-best.net/service/green/#price"
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"
   - name: "Green 企業向けヘルプ「「気になる」と「スカウト」の違い」"

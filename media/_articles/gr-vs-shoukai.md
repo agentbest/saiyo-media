@@ -12,7 +12,7 @@ slug: "gr-vs-shoukai"
 related: ["gr-daikou-donyuu", "gr-daikou-erabikata", "gr-daikou-hanni", "gr-daikou-hikitsugi"]
 sources:
   - name: "Green運用代行の料金（株式会社エージェントベスト）"
-    url: "https://green.agent-best.net/#price"
+    url: "https://saiyo-media.agent-best.net/service/green/#price"
   - name: "Green 企業向けヘルプ「「気になる」と「スカウト」の違い」"
     url: "https://support.green-japan.com/hc/ja/articles/360000082153"
 ---

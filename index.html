@@ -3,912 +3,166 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>求人広告代理店｜新卒・中途・インターンの求人媒体選びから運用まで｜株式会社エージェントベスト</title>
-<meta name="description" content="エージェントベストは、運用代行に特化したRPO（採用代行）会社が営む求人広告代理店です。マイナビ・doda・type・OfferBox・Wantedly・ワンキャリア・チアキャリア・Infraなど、新卒・中途・インターンの求人媒体を、特定の媒体に寄せずに比較・選定し、お申込みから運用まで伴走します。媒体の利用料金は各社の正規料金のままです。">
-<link rel="canonical" href="https://saiyo-media.agent-best.net/">
+<title>採用メディア｜求人媒体の選び方と運用｜株式会社エージェントベスト</title>
+<meta name="description" content="OfferBox・Wantedly・ワンキャリア・Green・Infraの運用ノウハウと、業界・職種・規模ごとの求人媒体の選び方を2,199本の記事で解説。求人広告代理店・スカウト代行・媒体の運用代行の株式会社エージェントベストが運営しています。">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0B1A32">
+<meta name="theme-color" content="#0F1F4D">
+<link rel="canonical" href="https://saiyo-media.agent-best.net/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="株式会社エージェントベスト">
-<meta property="og:title" content="求人広告代理店｜新卒・中途・インターンの求人媒体選びから運用まで｜株式会社エージェントベスト">
-<meta property="og:description" content="どの媒体で採るか。そこから、一緒に。新卒・中途・インターンの媒体を特定の媒体に寄せずに比較し、お申込みから運用まで、運用代行に特化したRPO会社のエージェントベストが伴走します。">
+<meta property="og:site_name" content="採用メディア｜株式会社エージェントベスト">
+<meta property="og:title" content="採用メディア｜求人媒体の選び方と運用｜株式会社エージェントベスト">
+<meta property="og:description" content="OfferBox・Wantedly・ワンキャリア・Green・Infraの運用ノウハウと、業界・職種・規模ごとの求人媒体の選び方を2,199本の記事で解説。求人広告代理店・スカウト代行・媒体の運用代行の株式会社エージェントベストが運営しています。">
 <meta property="og:url" content="https://saiyo-media.agent-best.net/">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="https://saiyo-media.agent-best.net/images/og/lp.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://saiyo-media.agent-best.net/images/og/media-top.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-
-<style>
-  :root{
-    --paper:#F3F6FB;--surface:#FFFFFF;--surface-2:#E9EFF8;
-    --ink:#0E1B30;--ink-soft:#48586F;--ink-faint:#8291A5;
-    --line:#E0E8F2;--line-strong:#CAD6E5;
-    --accent:#6B3FA0;--accent-strong:#57318A;--accent-ink:#4C2A7A;--accent-tint:#EDE4F7;
-    --success:#12A150;--success-ink:#0B7A3B;--success-tint:#DCF3E6;
-    --navy:#0B1A32;--on-navy:#EAF0F8;--on-navy-soft:#9CB0CB;--on-navy-line:#20324D;
-    --ob:#0D7E93;--wt:#2B4BD0;--oc:#C2610C;
-    --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",YuGothic,"Noto Sans JP","Segoe UI",sans-serif;
-    --mono:"SFMono-Regular","SF Mono","Cascadia Code",Consolas,"Roboto Mono",monospace;
-    --maxw:1080px;--radius:16px;
-    --shadow:0 1px 2px rgba(14,27,48,.05),0 16px 38px -20px rgba(14,27,48,.26);
-  }
-  /* 白ベースに統一（B2B LP共通。ダークモードは無効） */
-  :root[data-theme="light"]{
-    --paper:#F3F6FB;--surface:#FFFFFF;--surface-2:#E9EFF8;--ink:#0E1B30;--ink-soft:#48586F;--ink-faint:#8291A5;
-    --line:#E0E8F2;--line-strong:#CAD6E5;--accent:#6B3FA0;--accent-strong:#57318A;--accent-ink:#4C2A7A;--accent-tint:#EDE4F7;
-    --success:#12A150;--success-ink:#0B7A3B;--success-tint:#DCF3E6;--navy:#0B1A32;--on-navy:#EAF0F8;--on-navy-soft:#9CB0CB;--on-navy-line:#20324D;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;
-    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
-  h1,h2,h3,h4,p{margin:0}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
-
-  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.95rem;padding:14px 26px;border-radius:11px;
-    cursor:pointer;border:1px solid transparent;transition:transform .15s ease,background .2s ease,box-shadow .2s ease;white-space:nowrap}
-  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px -10px var(--accent)}
-  .btn-primary:hover{background:var(--accent-strong);transform:translateY(-2px)}
-  .btn-ghost{border-color:var(--line-strong);color:var(--ink);background:var(--surface)}
-  .btn-ghost:hover{border-color:var(--accent);color:var(--accent-ink)}
-  .btn-lg{padding:17px 34px;font-size:1.02rem}
-  .btn .arw{font-family:var(--mono)}
-
-  header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 86%,transparent);
-    backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
-  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-  .brand{display:flex;align-items:center;gap:11px;font-weight:800}
-  .brand-logo{display:block;height:34px;width:auto;flex:none}
-  .brand .brand-sub{display:block;padding-left:11px;border-left:1px solid var(--line)}
-  .brand .nm{font-size:.98rem;line-height:1.2}
-  .brand .nm small{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.12em;color:var(--ink-faint);font-weight:600}
-  .nav .cta-mini{font-size:.9rem;padding:10px 20px}
-  @media (max-width:560px){.brand .brand-sub{display:none}}
-
-  .hero{position:relative;background:var(--navy);color:var(--on-navy);overflow:hidden;border-bottom:1px solid var(--on-navy-line)}
-  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;
-    background:radial-gradient(48% 44% at 86% 6%,rgba(107,63,160,.34),transparent 62%),
-      radial-gradient(42% 42% at 6% 96%,rgba(18,161,80,.20),transparent 64%)}
-  .hero-grid{position:absolute;inset:0;opacity:.5;pointer-events:none;
-    background-image:linear-gradient(var(--on-navy-line) 1px,transparent 1px);background-size:100% 48px;
-    -webkit-mask-image:linear-gradient(180deg,transparent,#000 16%,#000 74%,transparent);
-            mask-image:linear-gradient(180deg,transparent,#000 16%,#000 74%,transparent)}
-  .hero-in{position:relative;padding:66px 22px 54px}
-  .hero-eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;
-    text-transform:uppercase;color:var(--on-navy);font-weight:700;background:rgba(255,255,255,.08);
-    border:1px solid var(--on-navy-line);padding:7px 14px;border-radius:999px}
-  h1.hero-title{font-weight:900;letter-spacing:.005em;font-size:clamp(2.1rem,5.6vw,3.6rem);line-height:1.28;margin:22px 0 0;text-wrap:balance}
-  h1.hero-title .hl{color:var(--success);white-space:nowrap}
-  .hero-lead{margin:22px 0 0;max-width:37em;color:var(--on-navy-soft);font-size:1.06rem}
-  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 0;align-items:center}
-  .hero-cta .note{font-family:var(--mono);font-size:.72rem;color:var(--on-navy-soft)}
-  .hero-trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0 0}
-  .htile{background:rgba(255,255,255,.04);border:1px solid var(--on-navy-line);border-radius:13px;padding:18px}
-  .htile .n{font-family:var(--mono);font-weight:800;font-size:1.6rem;line-height:1;color:var(--on-navy);font-variant-numeric:tabular-nums}
-  .htile .n em{font-style:normal;font-size:.9rem;color:var(--success);margin-left:2px}
-  .htile .l{font-size:.76rem;color:var(--on-navy-soft);margin-top:8px}
-  @media (max-width:760px){.hero-trust{grid-template-columns:repeat(2,1fr)}}
-
-  .medias{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}
-  .mtag{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1px solid var(--on-navy-line);
-    background:rgba(255,255,255,.05);font-weight:800;font-size:.86rem;color:var(--on-navy)}
-  .mtag i{width:9px;height:9px;border-radius:50%;display:inline-block}
-  .mtag small{font-family:var(--mono);font-size:.62rem;color:var(--on-navy-soft);font-weight:600;letter-spacing:.06em}
-
-  section{padding:78px 0}
-  .band{background:var(--surface-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .sec-head{display:flex;flex-direction:column;gap:12px;margin-bottom:42px;max-width:46em}
-  .sec-head .kick{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);font-weight:600}
-  .sec-head.center{margin:0 auto 44px;text-align:center;align-items:center}
-  h2{font-weight:900;font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.34;text-wrap:balance}
-  .sec-head p{color:var(--ink-soft);font-size:1.02rem}
-
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .pcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
-  .pcard .ico{width:44px;height:44px;border-radius:11px;background:var(--accent-tint);color:var(--accent-ink);display:grid;place-items:center;margin-bottom:16px}
-  .pcard h4{font-size:1.12rem;font-weight:800;margin-bottom:8px}
-  .pcard p{color:var(--ink-soft);font-size:.95rem}
-  @media (max-width:760px){.grid3{grid-template-columns:1fr}}
-
-  /* media cards */
-  .mgroup{margin-top:34px}
-  .mgroup:first-of-type{margin-top:0}
-  .mgroup-h{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
-  .mgroup-h h3{font-size:1.2rem;font-weight:900}
-  .mgroup-h span{font-size:.84rem;color:var(--ink-soft)}
-  .mlist{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .mitem{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:16px;padding:18px 18px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column}
-  .mitem .kind{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--c);font-weight:700}
-  .mitem h4{font-size:1.14rem;font-weight:900;margin-top:6px;line-height:1.3}
-  .mitem .by{font-size:.74rem;color:var(--ink-faint);margin-top:2px}
-  .mitem p{font-size:.86rem;color:var(--ink-soft);margin-top:10px;line-height:1.75;flex:1}
-  .mitem a.more{font-size:.8rem;font-weight:700;color:var(--accent-ink);margin-top:10px}
-  .mnote{margin-top:22px;font-family:var(--mono);font-size:.7rem;color:var(--ink-faint);line-height:1.8}
-  @media (max-width:1000px){.mlist{grid-template-columns:repeat(2,1fr)}}
-  @media (max-width:560px){.mlist{grid-template-columns:1fr}}
-  .mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .mcard{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-  .mcard .top{padding:26px 26px 20px;border-top:5px solid var(--c)}
-  .mcard .kind{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c);font-weight:700}
-  .mcard h3{font-size:1.5rem;font-weight:900;margin-top:8px;line-height:1.2}
-  .mcard .by{font-size:.8rem;color:var(--ink-faint);margin-top:4px}
-  .mcard .desc{margin-top:14px;font-size:.94rem;color:var(--ink-soft)}
-  .mcard .nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 26px 6px}
-  .mcard .num{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-  .mcard .num b{font-family:var(--mono);font-size:1.25rem;font-weight:800;color:var(--c);display:block;line-height:1.1;font-variant-numeric:tabular-nums}
-  .mcard .num b em{font-style:normal;font-size:.72rem;margin-left:1px}
-  .mcard .num span{font-size:.72rem;color:var(--ink-soft);display:block;margin-top:5px;line-height:1.4}
-  .mcard .fit{padding:18px 26px 26px;margin-top:auto}
-  .mcard .fit h5{margin:0 0 8px;font-size:.78rem;font-weight:800;letter-spacing:.06em;color:var(--ink-faint)}
-  .mcard .fit ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
-  .mcard .fit li{display:flex;gap:9px;font-size:.9rem;color:var(--ink-soft)}
-  .mcard .fit li .ck{width:18px;height:18px;border-radius:50%;background:var(--c);color:#fff;flex:none;display:grid;place-items:center;font-size:.62rem;font-weight:800;margin-top:4px}
-  .mcard .src{padding:0 26px 22px;font-family:var(--mono);font-size:.66rem;color:var(--ink-faint);line-height:1.6}
-  @media (max-width:900px){.mcards{grid-template-columns:1fr}}
-
-  /* comparison table */
-  .tblwrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
-  table.cmp{width:100%;border-collapse:collapse;min-width:720px;font-size:.92rem}
-  table.cmp th,table.cmp td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-  table.cmp thead th{background:var(--navy);color:var(--on-navy);font-size:.86rem;font-weight:800}
-  table.cmp tbody th{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;color:var(--ink-faint);white-space:nowrap;font-weight:700;width:11em;background:var(--paper)}
-  table.cmp tbody tr:last-child th,table.cmp tbody tr:last-child td{border-bottom:0}
-  table.cmp td b{font-weight:800}
-  table.cmp td .pill{display:inline-block;font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:6px;background:var(--accent-tint);color:var(--accent-ink);margin-right:6px}
-  .cmp-note{margin-top:14px;font-family:var(--mono);font-size:.7rem;color:var(--ink-faint);line-height:1.7}
-
-  /* solution rows */
-  .sol{display:flex;flex-direction:column;gap:14px;max-width:900px;margin:0 auto}
-  .srow{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:flex-start;background:var(--surface);
-    border:1px solid var(--line);border-radius:var(--radius);padding:26px 30px;box-shadow:var(--shadow)}
-  .srow .no{width:46px;height:46px;border-radius:12px;flex:none;background:var(--navy);color:#fff;display:grid;place-items:center;font-family:var(--mono);font-weight:800;font-size:1.1rem}
-  .srow:nth-child(1) .no{background:var(--success)}
-  .srow h4{font-size:1.18rem;font-weight:800;margin-bottom:6px}
-  .srow p{color:var(--ink-soft);font-size:.96rem}
-  .srow .tag{display:inline-block;font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.08em;padding:3px 9px;border-radius:6px;background:var(--success-tint);color:var(--success-ink);margin-bottom:8px}
-
-  /* price cards */
-  .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .pbox{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
-  .pbox .ph{padding:22px 24px;background:var(--navy);color:var(--on-navy)}
-  .pbox .ph .kind{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--success)}
-  .pbox .ph h4{font-size:1.25rem;font-weight:900;margin-top:6px}
-  .pbox .pb{padding:22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
-  .pbox .pl{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;padding-bottom:12px;border-bottom:1px dashed var(--line-strong);font-size:.92rem;color:var(--ink-soft)}
-  .pbox .pl:last-of-type{border-bottom:0;padding-bottom:0}
-  .pbox .pl b{font-family:var(--mono);color:var(--ink);font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
-  .pbox .pl span{max-width:60%}
-  .pbox .pn{font-size:.76rem;color:var(--ink-faint);margin-top:auto;padding-top:8px}
-  @media (max-width:900px){.pgrid{grid-template-columns:1fr}}
-  .price-band{max-width:900px;margin:22px auto 0;background:var(--success-tint);border:1px solid #BFE6CE;border-radius:14px;padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
-  .price-band .ck{width:26px;height:26px;border-radius:50%;background:var(--success);color:#fff;flex:none;display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:2px}
-  .price-band p{font-size:.94rem;color:var(--success-ink);font-weight:700}
-  .price-band p small{display:block;font-weight:500;color:var(--ink-soft);margin-top:4px;font-size:.8rem}
-
-  /* cases */
-  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .case{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
-  .case .who{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);font-weight:700}
-  .case h4{font-size:1.14rem;font-weight:900;line-height:1.4}
-  .case .mix{display:flex;flex-wrap:wrap;gap:6px}
-  .case .mix span{font-size:.74rem;font-weight:800;padding:4px 10px;border-radius:999px;color:#fff}
-  .case dl{margin:0;display:flex;flex-direction:column;gap:10px}
-  .case dt{font-size:.74rem;font-weight:800;letter-spacing:.06em;color:var(--ink-faint)}
-  .case dd{margin:2px 0 0;font-size:.92rem;color:var(--ink-soft)}
-  @media (max-width:900px){.cases{grid-template-columns:1fr}}
-  /* checklist */
-  .checklist{max-width:860px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .checklist label{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;cursor:pointer;font-size:.94rem;color:var(--ink-soft);transition:border-color .15s}
-  .checklist label:hover{border-color:var(--accent)}
-  .checklist input{margin-top:4px;width:18px;height:18px;accent-color:var(--accent);flex:none}
-  .checklist b{display:block;color:var(--ink);font-weight:800;margin-bottom:2px}
-  .checklist-note{max-width:860px;margin:18px auto 0;font-size:.86rem;color:var(--ink-soft);text-align:center}
-  @media (max-width:680px){.checklist{grid-template-columns:1fr}}
-  /* media hubs */
-  .hubs{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-  .hub{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;transition:transform .15s,border-color .15s}
-  .hub:hover{transform:translateY(-3px);border-color:var(--accent)}
-  .hub b{font-size:1.02rem;font-weight:900}
-  .hub span{font-size:.84rem;color:var(--ink-soft);line-height:1.6}
-  .hub i{font-style:normal;font-family:var(--mono);font-size:.7rem;color:var(--accent-ink);font-weight:700;margin-top:auto;padding-top:6px}
-  .hubs-more{text-align:center;margin-top:24px}
-  @media (max-width:900px){.hubs{grid-template-columns:repeat(2,1fr)}}
-  @media (max-width:520px){.hubs{grid-template-columns:1fr}}
-  .nav-links{display:flex;gap:18px;font-size:.9rem;font-weight:700;color:var(--ink-soft);margin-left:auto;margin-right:8px}
-  .nav-links a:hover{color:var(--accent-ink)}
-  @media (max-width:720px){.nav-links{display:none}}
-
-  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .fstep{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative}
-  .fstep .no{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;color:var(--accent-ink);font-weight:700}
-  .fstep h4{font-size:1.05rem;font-weight:800;margin:8px 0 6px}
-  .fstep p{font-size:.88rem;color:var(--ink-soft)}
-  .fstep .arw{position:absolute;right:-11px;top:50%;transform:translateY(-50%);color:var(--line-strong);font-family:var(--mono);font-weight:800;z-index:1}
-  .fstep:last-child .arw{display:none}
-  @media (max-width:760px){.flow{grid-template-columns:1fr 1fr}.fstep .arw{display:none}}
-  @media (max-width:440px){.flow{grid-template-columns:1fr}}
-
-  /* faq */
-  .faq{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
-  .faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:0 22px;box-shadow:var(--shadow)}
-  .faq summary{cursor:pointer;list-style:none;display:flex;gap:14px;align-items:flex-start;padding:18px 0;font-weight:800;font-size:1rem}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary .q{font-family:var(--mono);color:var(--accent);font-weight:800;flex:none}
-  .faq summary .pm{margin-left:auto;font-family:var(--mono);color:var(--ink-faint);flex:none;transition:transform .2s}
-  .faq details[open] summary .pm{transform:rotate(45deg)}
-  .faq .a{padding:0 0 20px 2.2em;color:var(--ink-soft);font-size:.95rem}
-
-  /* profile / company */
-  .profile{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);max-width:920px;margin:0 auto}
-  .profile .left{background:var(--navy);color:var(--on-navy);padding:40px 30px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
-  .profile .left .av{width:128px;height:128px;border-radius:28px;margin:0 auto 20px;background:#fff;padding:18px;box-sizing:border-box;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-  .profile .left b{font-size:1.3rem;font-weight:900;display:block}
-  .profile .left span{font-size:.84rem;color:var(--on-navy-soft)}
-  .profile .right{padding:34px 32px}
-  .profile h4{font-size:.94rem;font-weight:800;margin-bottom:12px}
-  .profile .quote{margin-top:22px;padding:16px 18px;background:var(--accent-tint);border-radius:12px;color:var(--accent-ink);font-size:.92rem;font-weight:700}
-  .profile .profile-link{display:inline-block;margin-top:16px;font-size:.9rem;font-weight:700;color:var(--accent-ink)}
-  .profile .profile-link:hover{text-decoration:underline}
-  .ilist{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-  .ilist li{display:flex;gap:10px;font-size:.94rem;color:var(--ink-soft)}
-  .ilist li .ck{width:20px;height:20px;border-radius:50%;background:var(--success-tint);color:var(--success-ink);flex:none;display:grid;place-items:center;font-size:.7rem;font-weight:800;margin-top:3px}
-  .chips{display:flex;flex-wrap:wrap;gap:10px}
-  .chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.86rem;color:var(--ink-soft)}
-  @media (max-width:760px){.profile{grid-template-columns:1fr}}
-
-  .company{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;max-width:960px;margin:0 auto}
-  .cinfo{display:flex;flex-direction:column;gap:14px}
-  .cinfo .row{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;font-size:.95rem}
-  .cinfo .row .k{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;color:var(--ink-faint);padding-top:3px;white-space:nowrap}
-  .cinfo .row .v a{color:var(--accent-ink);font-weight:700}
-  .voice{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px;position:relative}
-  .voice blockquote{margin:8px 0 0;font-size:1.05rem;font-weight:600;line-height:1.7}
-  .voice .who{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px}
-  .voice .who .av{width:40px;height:40px;border-radius:11px;background:linear-gradient(140deg,var(--accent),var(--success));flex:none}
-  .voice .who .av.av--logo{background:#fff;border:1px solid var(--line);padding:5px;box-sizing:border-box}
-  .voice .who b{font-size:.92rem}
-  .voice .who span{display:block;font-size:.78rem;color:var(--ink-faint)}
-  @media (max-width:680px){.company{grid-template-columns:1fr}}
-
-  .final{position:relative;overflow:hidden;background:var(--navy);color:var(--on-navy);border-radius:22px;padding:56px 44px;text-align:center}
-  .final::before{content:"";position:absolute;inset:0;background:
-    radial-gradient(46% 80% at 18% 6%,rgba(18,161,80,.22),transparent 60%),
-    radial-gradient(46% 80% at 86% 94%,rgba(107,63,160,.30),transparent 60%)}
-  .final>*{position:relative}
-  .final .lbl{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--success)}
-  .final h2{margin-top:14px}
-  .final p{color:var(--on-navy-soft);margin:16px auto 0;max-width:34em}
-
-  footer.ft{border-top:1px solid var(--line);padding:40px 0;color:var(--ink-faint);font-size:.82rem}
-  .ft-links{display:flex;flex-wrap:wrap;gap:14px 24px;margin-bottom:22px;padding-bottom:20px;border-bottom:1px solid var(--line)}
-  .ft-links a{color:var(--ink-soft);font-weight:700;font-size:.9rem}
-  .ft-links a:hover{color:var(--accent-ink)}
-  .ft-tag{line-height:1.7}
-  .ft-tm{margin-top:14px;line-height:1.7;font-size:.76rem}
-
-  .formcard{max-width:640px;margin:30px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,4vw,40px);box-shadow:var(--shadow);text-align:left;color:var(--ink)}
-  .field{margin-bottom:18px}
-  .field>label,.field .lbl{display:block;font-size:.86rem;font-weight:800;letter-spacing:.03em;margin-bottom:7px}
-  .opt{font-size:.64rem;font-weight:700;color:var(--ink);opacity:.6;border:1px solid currentColor;border-radius:999px;padding:.1em .7em;margin-left:.5em;letter-spacing:.08em;vertical-align:1px}
-  .field select{appearance:auto;cursor:pointer}
-  .req{font-size:.64rem;font-weight:700;color:var(--accent-ink);border:1px solid var(--accent);border-radius:999px;padding:.1em .7em;margin-left:.5em;letter-spacing:.08em;vertical-align:1px}
-  .field input[type=text],.field input[type=email],.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;color:var(--ink);background:var(--paper);border:1px solid var(--line-strong);border-radius:10px;padding:.8em 1em;transition:border-color .2s,box-shadow .2s}
-  .field textarea{resize:vertical;line-height:1.8}
-  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-tint)}
-  .checks{display:flex;flex-wrap:wrap;gap:8px 14px}
-  .checks label{display:inline-flex;align-items:center;gap:7px;font-size:.92rem;font-weight:700;margin:0;cursor:pointer}
-  .checks input{accent-color:var(--accent);width:16px;height:16px}
-  .form-error{color:#B23B3B;font-size:.86rem;min-height:1.2em;margin-bottom:.4rem}
-  .submit-btn{width:100%;justify-content:center;font-size:1rem;padding-block:1.05em}
-  .submit-btn:disabled{opacity:.6;cursor:default;transform:none}
-  .privacy-note{margin-top:14px;font-size:.75rem;color:var(--ink-faint);text-align:center}
-  .thanks{text-align:center;padding:16px 0}
-  .thanks-mark{width:46px;height:46px;border-radius:50%;border:2px solid var(--success);display:inline-block;position:relative}
-  .thanks-mark::after{content:"";position:absolute;left:15px;top:8px;width:12px;height:21px;border-right:2px solid var(--success);border-bottom:2px solid var(--success);transform:rotate(40deg)}
-  .thanks h3{font-size:1.3rem;font-weight:900;margin-top:16px}
-  .thanks p{color:var(--ink-soft);margin-top:10px;font-size:.94rem}
-  .thanks .sched{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.9rem;color:var(--ink-soft)}
-  .thanks .sched a{color:var(--accent-ink);font-weight:800;text-decoration:underline;text-underline-offset:3px}
-
-  .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
-  .rv.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
-  .av img{width:100%;height:100%;object-fit:contain;display:block}
-</style>
-<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
-<!-- GA4（記事メディア /media/ と同じプロパティ。送信は generate_lead イベントで数える） -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/b2b.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"採用メディア","url":"https://saiyo-media.agent-best.net/","publisher":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"}},{"@context":"https://schema.org","@type":"ItemList","name":"採用ご担当者さま向けサービス","itemListElement":[{"@type":"ListItem","position":1,"name":"求人広告代理店","url":"https://saiyo-media.agent-best.net/service/ad/"},{"@type":"ListItem","position":2,"name":"スカウト代行","url":"https://saiyo-media.agent-best.net/service/scout/"},{"@type":"ListItem","position":3,"name":"OfferBox運用代行","url":"https://offerboxapp.com/"},{"@type":"ListItem","position":4,"name":"Green運用代行","url":"https://saiyo-media.agent-best.net/service/green/"},{"@type":"ListItem","position":5,"name":"長期インターン採用（Infra）","url":"https://saiyo-media.agent-best.net/service/infra/"},{"@type":"ListItem","position":6,"name":"Wantedly販売代理店","url":"https://saiyo-media.agent-best.net/wantedly/"}]}]</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
-<script>
-  window.dataLayer=window.dataLayer||[];
-  function gtag(){dataLayer.push(arguments)}
-  gtag('js',new Date());
-  gtag('config','G-1XXMP8Y1B4');
-</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "代理店を通すと、料金は高くなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "高くなりません。媒体の利用料金は各社の正規料金と同一で、当社への手数料は媒体側から支払われます。貴社の負担は直接申し込む場合と同じです。"}}, {"@type": "Question", "name": "すでに媒体を使っています。相談できますか？", "acceptedAnswer": {"@type": "Answer", "text": "ご相談いただけます。更新・追加のお手続きは媒体各社の規定により当社経由で扱えない場合がありますが、運用のご相談やスカウト代行は現在の契約のままでもお受けできます。"}}, {"@type": "Question", "name": "複数の媒体を同時に申し込めますか？", "acceptedAnswer": {"@type": "Answer", "text": "できます。新卒でOfferBoxとワンキャリアを併用する、新卒と中途で媒体を分ける、といった組み合わせを1回のご相談でまとめてご案内します。"}}, {"@type": "Question", "name": "申込みだけでなく、運用も頼めますか？", "acceptedAnswer": {"@type": "Answer", "text": "お受けできます。当社はもともと運用代行に特化したRPO（採用代行）会社で、運用が本業です。スカウト文面の作成・送信・返信対応の代行、掲載原稿の作成支援に対応しています。OfferBoxは完全成果報酬型の運用代行（入社承諾時に20万円／1名）もございます。"}}, {"@type": "Question", "name": "中途採用でも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "使えます。中途はdoda・マイナビ転職・type・Wantedlyなどを扱っています。新卒はマイナビ2028・OfferBox・ワンキャリア・チアキャリア、長期インターンはInfraです。"}}, {"@type": "Question", "name": "ここに載っていない媒体も扱えますか？", "acceptedAnswer": {"@type": "Answer", "text": "媒体によってはお取り扱いできます。ご検討中の媒体名をお知らせください。扱えない場合も、選び方や運用のご相談はお受けします。"}}, {"@type": "Question", "name": "契約や請求はどこと行いますか？", "acceptedAnswer": {"@type": "Answer", "text": "原則として媒体各社と貴社の間でのご契約・ご請求になります（当社は求人広告代理店として手続きをお手伝いします）。媒体によっては当社経由でのご請求に切り替えられる場合もあります。"}}]}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-1XXMP8Y1B4');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cta]');if(a&&window.gtag)gtag('event','cta_click',{cta_location:'top-'+a.getAttribute('data-cta')});});</script>
 </head>
 <body>
-
-<header class="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="株式会社エージェントベスト">
-      <img class="brand-logo" src="logo.png" alt="株式会社エージェントベスト" width="508" height="120">
-      <span class="nm brand-sub"><small>求人広告代理店</small></span>
-    </a>
-    <nav class="nav-links">
-      <a href="#media">取り扱い媒体</a>
-      <a href="#price">料金</a>
-      <a href="/media/">記事</a>
+<header class="hd">
+  <div class="hd__in">
+    <a class="hd__logo" href="/">採用メディア<small>求人媒体の選び方と運用｜株式会社エージェントベスト</small></a>
+    <nav class="hd__nav" aria-label="サイト内">
+      <a class="hd__opt" href="/media/all/">記事一覧</a>
+      <a class="hd__opt" href="/#service">サービス</a>
+      <a class="hd__cta" href="/service/ad/?from=top#entry" data-cta="nav">無料で相談する</a>
     </nav>
-    <a href="#entry" class="btn btn-primary cta-mini">お問い合わせ</a>
   </div>
 </header>
+<main class="wrap">
+<nav class="crumb" aria-label="パンくず"><span>採用メディア</span></nav>
+<section class="hero">
+  <p class="hero__e">SAIYO MEDIA</p>
+  <h1>どの媒体で採るか。<br>どう運用するか。</h1>
+  <p>採用ご担当者さまのための採用メディア。OfferBox・Wantedly・ワンキャリア・Green・Infraの使いこなしから、業界・職種・会社の規模ごとの求人媒体の選び方まで、2,199本の記事で解説しています。運営は、求人媒体の申込と運用代行を手がける株式会社エージェントベストです。</p>
+  <div class="hero__btns"><a class="btn btn--wh" href="#service" data-cta="hero-service">サービスを見る</a><a class="btn btn--pri" href="/service/ad/?from=top#entry" data-cta="hero">無料で相談する</a></div>
+</section>
 
-<main id="top">
+<section class="ls" id="service">
+  <h2>採用ご担当者さま向けサービス</h2>
+  <p class="ls__lead">読んで終わりにしないために。媒体選びから運用の代行まで、必要なところだけ外に出せます。</p>
+  <div class="svcs"><a class="svc svc-ad" href="/service/ad/" data-cta="svc-ad"><span class="svc__e">JOB AD AGENCY</span><b>求人広告代理店</b><p>新卒・中途・インターンの求人媒体を、採りたい職種・人数・時期から比べて選ぶところから。申込と、申し込んだあとの運用まで。</p><span class="svc__price">媒体の料金は正規料金のまま・上乗せなし</span><span class="svc__go">サービスの詳細を見る →</span></a><a class="svc svc-scout" href="/service/scout/" data-cta="svc-scout"><span class="svc__e">SCOUT</span><b>スカウト代行</b><p>主要なスカウト媒体の候補者検索・文面づくり・送信・日程調整までを代行します。</p><span class="svc__price">月額0円のプランから</span><span class="svc__go">サービスの詳細を見る →</span></a><a class="svc svc-offerbox" href="https://offerboxapp.com/" data-cta="svc-offerbox"><span class="svc__e">OFFERBOX</span><b>OfferBox運用代行</b><p>新卒スカウトのOfferBoxを、検索条件・オファー文面・承認後の面談まで運用します。</p><span class="svc__price">入社承諾時のみ20万円の完全成果報酬</span><span class="svc__go">サービスの詳細を見る →</span></a><a class="svc svc-green" href="/service/green/" data-cta="svc-green"><span class="svc__e">GREEN</span><b>Green運用代行</b><p>IT/Web業界の求人媒体Greenで、エンジニア・PdM・デザイナー・ビジネス職の採用を運用します。</p><span class="svc__price">成功報酬・入社時1名50万円（税別）</span><span class="svc__go">サービスの詳細を見る →</span></a><a class="svc svc-infra" href="/service/infra/" data-cta="svc-infra"><span class="svc__e">INFRA</span><b>長期インターン採用（Infra）</b><p>長期インターン求人サイトInfraの掲載と運用。求人原稿から選考、受け入れまで。</p><span class="svc__price">サブスク2ヶ月20万円〜・デポジット1名9万円〜</span><span class="svc__go">サービスの詳細を見る →</span></a><a class="svc svc-wantedly" href="/wantedly/" data-cta="svc-wantedly"><span class="svc__e">WANTEDLY</span><b>Wantedly販売代理店</b><p>Wantedlyの申込から、会社ページ・ストーリー・募集・スカウトの運用代行まで。</p><span class="svc__price">料金はWantedlyの正規料金のまま</span><span class="svc__go">サービスの詳細を見る →</span></a></div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-grid"></div>
-    <div class="wrap hero-in">
-      <span class="hero-eyebrow">運用代行のRPO会社 ／ 求人広告代理店</span>
-      <h1 class="hero-title">どの媒体で採るか。<br><span class="hl">そこから、一緒に</span>。</h1>
-      <p class="hero-lead">
-        エージェントベストは、スカウト・求人媒体の<b style="color:var(--on-navy)">運用代行に特化したRPO（採用代行）会社</b>です。
-        その運用の経験を土台に、新卒・中途・インターンの求人媒体を扱う求人広告代理店として、特定の媒体に寄せず「どの媒体が自社の採用に合うのか」の比較から、お申込み、掲載・スカウトの運用まで、採用担当者さまの隣で進めます。
-        媒体の利用料金は<b style="color:var(--on-navy)">各社の正規料金のまま</b>。当社を通しても上乗せはありません。
-      </p>
-      <div class="hero-cta">
-        <a href="#entry" class="btn btn-primary btn-lg">媒体選びを相談する<span class="arw">→</span></a>
-        <a href="#media" class="btn btn-ghost btn-lg" style="background:rgba(255,255,255,.06);border-color:var(--on-navy-soft);color:var(--on-navy)">取り扱い媒体を見る</a>
-        <span class="note">相談無料／営業のお電話はいたしません</span>
-      </div>
-      <div class="medias" aria-label="主な取り扱い媒体">
-        <span class="mtag"><i style="background:var(--ob)"></i>マイナビ2028 <small>新卒</small></span>
-        <span class="mtag"><i style="background:var(--ob)"></i>OfferBox <small>新卒</small></span>
-        <span class="mtag"><i style="background:var(--ob)"></i>ワンキャリア <small>新卒</small></span>
-        <span class="mtag"><i style="background:var(--ob)"></i>チアキャリア <small>新卒</small></span>
-        <span class="mtag"><i style="background:var(--wt)"></i>doda <small>中途</small></span>
-        <span class="mtag"><i style="background:var(--wt)"></i>マイナビ転職 <small>中途</small></span>
-        <span class="mtag"><i style="background:var(--wt)"></i>type <small>中途</small></span>
-        <span class="mtag"><i style="background:var(--wt)"></i>Wantedly <small>新卒・中途</small></span>
-        <span class="mtag"><i style="background:var(--oc)"></i>Infra <small>長期インターン</small></span>
-      </div>
-      <div class="hero-trust">
-        <div class="htile"><div class="n">3<em>領域</em></div><div class="l">新卒・中途・インターンの媒体に対応</div></div>
-        <div class="htile"><div class="n">0<em>円</em></div><div class="l">媒体選定のご相談・お見積り</div></div>
-        <div class="htile"><div class="n">正規<em>料金</em></div><div class="l">代理店経由でも上乗せなし</div></div>
-        <div class="htile"><div class="n">運用<em>代行</em></div><div class="l">RPO会社として運用代行が本業</div></div>
-      </div>
-    </div>
-  </section>
+<section class="ls">
+  <h2>媒体・テーマから読む</h2>
+  <ul class="chips"><li><a href="/media/offerbox/">OfferBox<small>225</small></a></li><li><a href="/media/wantedly/">Wantedly<small>294</small></a></li><li><a href="/media/onecareer/">ワンキャリア<small>230</small></a></li><li><a href="/media/hikaku/">媒体比較・選び方<small>349</small></a></li><li><a href="/media/green/">Green・IT中途採用<small>200</small></a></li><li><a href="/media/infra/">Infra・長期インターン<small>500</small></a></li><li><a href="/media/knowhow/">採用ノウハウ<small>401</small></a></li><li><a href="/media/tag/">タグから探す</a></li><li><a href="/media/all/">記事一覧<small>2,199</small></a></li></ul>
+</section>
 
-  <!-- PROBLEM -->
-  <section id="problem">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="kick">01 ・ 媒体選びの悩み</span>
-        <h2>媒体は増えたのに、「どれを使えばいいか」は分かりにくい。</h2>
-        <p>採用担当者さまからよく伺う3つの声です。</p>
-      </div>
-      <div class="grid3">
-        <div class="pcard rv">
-          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div>
-          <h4>媒体ごとに営業を受けるのが大変</h4>
-          <p>各社から個別に提案を受け、料金体系もバラバラ。並べて比較する時間が取れないまま、なんとなく前年踏襲になりがち。</p>
-        </div>
-        <div class="pcard rv">
-          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div>
-          <h4>契約したあと、運用が回らない</h4>
-          <p>掲載やスカウトは「申し込んで終わり」ではなく、日々の運用で成果が変わる。ひとり人事では手が回らない。</p>
-        </div>
-        <div class="pcard rv">
-          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-          <h4>新卒と中途で、窓口が分かれている</h4>
-          <p>新卒はスカウト型、中途は共感採用、と媒体が違えば担当も契約も別々。全体を見て設計できる相手がいない。</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="ls">
+  <h2>業界から読む</h2>
+  <p class="ls__lead">業界ごとに、新卒・中途で先に検討する媒体と、その業界で起きやすいつまずき。</p>
+  <ul class="chips"><li><a href="/media/hikaku-it-erabikata/">IT・Web</a></li><li><a href="/media/hikaku-npo-erabikata/">NPO</a></li><li><a href="/media/hikaku-saas-erabikata/">SaaS</a></li><li><a href="/media/hikaku-ses-erabikata/">SES</a></li><li><a href="/media/hikaku-sier-erabikata/">SIer</a></li><li><a href="/media/hikaku-infra-gyokai-erabikata/">インフラ</a></li><li><a href="/media/hikaku-energy-erabikata/">エネルギー</a></li><li><a href="/media/hikaku-enta-erabikata/">エンタメ</a></li><li><a href="/media/hikaku-game-erabikata/">ゲーム</a></li><li><a href="/media/hikaku-consul-erabikata/">コンサルティング</a></li><li><a href="/media/hikaku-startup-erabikata/">スタートアップ</a></li><li><a href="/media/hikaku-venture-erabikata/">ベンチャー</a></li><li><a href="/media/hikaku-hotel-erabikata/">ホテル・観光</a></li><li><a href="/media/hikaku-media-erabikata/">マスコミ</a></li><li><a href="/media/hikaku-maker-erabikata/">メーカー</a></li><li><a href="/media/hikaku-iryo-erabikata/">医療</a></li><li><a href="/media/hikaku-inshoku-erabikata/">飲食</a></li><li><a href="/media/hikaku-kagaku-erabikata/">化学</a></li><li><a href="/media/hikaku-kaigo-erabikata/">介護</a></li><li><a href="/media/hikaku-dantai-erabikata/">官公庁・団体</a></li><li><a href="/media/hikaku-kyoiku-erabikata/">教育</a></li><li><a href="/media/hikaku-ginko-erabikata/">銀行</a></li><li><a href="/media/hikaku-kensetsu-erabikata/">建設</a></li><li><a href="/media/hikaku-kokoku-erabikata/">広告</a></li><li><a href="/media/hikaku-shigyo-erabikata/">士業事務所</a></li><li><a href="/media/hikaku-jidosha-erabikata/">自動車</a></li><li><a href="/media/hikaku-jutaku-erabikata/">住宅</a></li><li><a href="/media/hikaku-shosha-erabikata/">商社</a></li><li><a href="/media/hikaku-kouri-erabikata/">小売</a></li><li><a href="/media/hikaku-shoken-erabikata/">証券</a></li><li><a href="/media/hikaku-shokuhin-erabikata/">食品</a></li><li><a href="/media/hikaku-jinzai-erabikata/">人材サービス</a></li><li><a href="/media/hikaku-seiyaku-erabikata/">製薬</a></li><li><a href="/media/hikaku-denki-erabikata/">電機</a></li><li><a href="/media/hikaku-agri-erabikata/">農業</a></li><li><a href="/media/hikaku-handoutai-erabikata/">半導体</a></li><li><a href="/media/hikaku-fudosan-erabikata/">不動産</a></li><li><a href="/media/hikaku-butsuryu-erabikata/">物流</a></li><li><a href="/media/hikaku-hoiku-erabikata/">保育</a></li><li><a href="/media/hikaku-hoken-erabikata/">保険</a></li></ul>
+</section>
+<section class="ls">
+  <h2>職種から読む</h2>
+  <p class="ls__lead">採りたい職種から、どの媒体のどの機能を使うかを逆算。</p>
+  <ul class="chips"><li><a href="/media/hikaku-it-consul-erabikata/">ITコンサルタント</a></li><li><a href="/media/hikaku-uiux-erabikata/">UI/UXデザイナー</a></li><li><a href="/media/hikaku-inside-sales-erabikata/">インサイドセールス</a></li><li><a href="/media/hikaku-infra-erabikata/">インフラエンジニア</a></li><li><a href="/media/hikaku-engineer-erabikata/">エンジニア</a></li><li><a href="/media/hikaku-cs-erabikata/">カスタマーサクセス</a></li><li><a href="/media/hikaku-consultant-erabikata/">コンサルタント</a></li><li><a href="/media/hikaku-sales-erabikata/">セールス</a></li><li><a href="/media/hikaku-data-erabikata/">データエンジニア・アナリスト</a></li><li><a href="/media/hikaku-designer-erabikata/">デザイナー</a></li><li><a href="/media/hikaku-backend-erabikata/">バックエンドエンジニア</a></li><li><a href="/media/hikaku-pjm-erabikata/">プロジェクトマネージャー</a></li><li><a href="/media/hikaku-pdm-erabikata/">プロダクトマネージャー</a></li><li><a href="/media/hikaku-frontend-erabikata/">フロントエンドエンジニア</a></li><li><a href="/media/hikaku-marketer-erabikata/">マーケター</a></li><li><a href="/media/hikaku-eigyo-erabikata/">営業職</a></li><li><a href="/media/hikaku-kaigo-shoku-erabikata/">介護職</a></li><li><a href="/media/hikaku-kango-erabikata/">看護師</a></li><li><a href="/media/hikaku-kikai-sekkei-erabikata/">機械設計</a></li><li><a href="/media/hikaku-keiri-erabikata/">経理・財務</a></li><li><a href="/media/hikaku-kenkyu-erabikata/">研究開発職</a></li><li><a href="/media/hikaku-sekou-kanri-erabikata/">施工管理</a></li><li><a href="/media/hikaku-jimu-erabikata/">事務職</a></li><li><a href="/media/hikaku-jinji-erabikata/">人事</a></li><li><a href="/media/hikaku-seisan-gijutsu-erabikata/">生産技術</a></li><li><a href="/media/hikaku-sogo-erabikata/">総合職</a></li><li><a href="/media/hikaku-tenpo-erabikata/">店舗運営職</a></li><li><a href="/media/hikaku-denki-sekkei-erabikata/">電気・電子設計</a></li><li><a href="/media/hikaku-hanbai-erabikata/">販売職</a></li><li><a href="/media/hikaku-hinshitsu-erabikata/">品質管理</a></li></ul>
+</section>
+<section class="ls">
+  <h2>会社の規模・フェーズから読む</h2>
+  <p class="ls__lead">採用人数・人事の体制・資金調達の段階で、合う媒体の組み合わせは変わります。</p>
+  <ul class="chips"><li><a href="/media/hikaku-ipo-erabikata/">IPO準備企業</a></li><li><a href="/media/hikaku-startup-seed-erabikata/">シード期スタートアップ</a></li><li><a href="/media/hikaku-startup-a-erabikata/">シリーズAのスタートアップ</a></li><li><a href="/media/hikaku-startup-b-erabikata/">シリーズB以降のスタートアップ</a></li><li><a href="/media/hikaku-mega-venture-erabikata/">メガベンチャー</a></li><li><a href="/media/hikaku-gaishi-erabikata/">外資系企業</a></li><li><a href="/media/hikaku-kyuu-seichou-erabikata/">急成長フェーズの会社</a></li><li><a href="/media/hikaku-kosen-erabikata/">高専生を採りたい会社</a></li><li><a href="/media/hikaku-jugyoin-100-erabikata/">従業員100名規模の会社</a></li><li><a href="/media/hikaku-jugyoin-10-erabikata/">従業員10名以下の会社</a></li><li><a href="/media/hikaku-jugyoin-300-erabikata/">従業員300名規模の会社</a></li><li><a href="/media/hikaku-jugyoin-30-erabikata/">従業員30名規模の会社</a></li><li><a href="/media/hikaku-hajimete-erabikata/">初めて新卒採用をする会社</a></li><li><a href="/media/hikaku-shokibo-erabikata/">小規模事業者</a></li><li><a href="/media/hikaku-joujou-erabikata/">上場企業</a></li><li><a href="/media/hikaku-shinki-jigyo-erabikata/">新規事業を立ち上げる会社</a></li><li><a href="/media/hikaku-shinsotsu-1-3-erabikata/">新卒1〜3名を採る会社</a></li><li><a href="/media/hikaku-shinsotsu-10-erabikata/">新卒10名を採る会社</a></li><li><a href="/media/hikaku-shinsotsu-30-erabikata/">新卒30名を採る会社</a></li><li><a href="/media/hikaku-shinsotsu-50-erabikata/">新卒50名以上を採る会社</a></li><li><a href="/media/hikaku-shinsotsu-5-erabikata/">新卒5名を採る会社</a></li><li><a href="/media/hikaku-jinji-hitori-erabikata/">人事が1人の会社</a></li><li><a href="/media/hikaku-jinji-fuzai-erabikata/">専任の人事がいない会社</a></li><li><a href="/media/hikaku-daikigyo-erabikata/">大企業</a></li><li><a href="/media/hikaku-chihou-erabikata/">地方に本社がある会社</a></li><li><a href="/media/hikaku-chusho-erabikata/">中小企業</a></li><li><a href="/media/hikaku-tokyo-erabikata/">東京本社で全国採用する会社</a></li><li><a href="/media/hikaku-family-erabikata/">同族・オーナー企業</a></li><li><a href="/media/hikaku-bunkei-erabikata/">文系学生を採りたい会社</a></li><li><a href="/media/hikaku-rikei-erabikata/">理系学生を採りたい会社</a></li></ul>
+</section>
 
-  <!-- MEDIA -->
-  <section class="band" id="media">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="kick">02 ・ 取り扱い媒体</span>
-        <h2>採用の種類ごとに、得意な媒体がある。</h2>
-        <p>当社は新卒・中途・インターンの求人媒体を扱う求人広告代理店です。特定の媒体に寄せず、貴社の採用に合うものをご提案します。ここに無い媒体も、お取り扱いできる場合がありますのでご相談ください。</p>
-      </div>
-      <div class="mgroup">
-        <div class="mgroup-h rv"><h3>新卒採用</h3><span>就職情報サイト・スカウト・イベント</span></div>
-        <div class="mlist">
-          <article class="mitem rv" style="--c:var(--ob)">
-            <span class="kind">求人掲載 ＋ 合同説明会</span>
-            <h4>マイナビ2028</h4>
-            <p class="by">株式会社マイナビ</p>
-            <p>大手から中小企業まで幅広い企業が掲載する就職情報サイト。合同企業説明会「マイナビ就職EXPO」など、学生と直接出会う場もあります。</p>
-          </article>
-          <article class="mitem rv" style="--c:var(--ob)">
-            <span class="kind">スカウト型（逆求人）</span>
-            <h4>OfferBox</h4>
-            <p class="by">株式会社i-plug</p>
-            <p>企業から学生に直接オファーを送る新卒スカウト型サービス。適性検査を標準搭載し、条件だけでなく学生の個性から探せます。</p>
-          </article>
-          <article class="mitem rv" style="--c:var(--ob)">
-            <span class="kind">掲載 ＋ スカウト ＋ イベント</span>
-            <h4>ワンキャリア</h4>
-            <p class="by">株式会社ワンキャリア</p>
-            <p>学生のクチコミ・選考体験談を軸にした就活サイト。求人掲載、スカウト、イベントを組み合わせて年間の接点をつくれます。</p>
-          </article>
-          <article class="mitem rv" style="--c:var(--ob)">
-            <span class="kind">掲載 ＋ スカウト</span>
-            <h4>チアキャリア</h4>
-            <p class="by">株式会社Cheer</p>
-            <p>ベンチャー・成長企業に特化した就活サイト。社名よりも成長環境や理念への共感で企業を選ぶ学生と出会えます。</p>
-          </article>
-        </div>
-      </div>
-      <div class="mgroup">
-        <div class="mgroup-h rv"><h3>中途採用</h3><span>転職サイトへの求人広告・スカウト</span></div>
-        <div class="mlist">
-          <article class="mitem rv" style="--c:var(--wt)">
-            <span class="kind">求人広告掲載</span>
-            <h4>doda</h4>
-            <p class="by">パーソルキャリア株式会社</p>
-            <p>転職サイト「doda」に求人を掲載し、幅広い業種・職種の転職希望者に届けます。</p>
-          </article>
-          <article class="mitem rv" style="--c:var(--wt)">
-            <span class="kind">求人広告掲載 ＋ スカウト</span>
-            <h4>マイナビ転職</h4>
-            <p class="by">株式会社マイナビ</p>
-            <p>総合転職サイト。大都市圏の採用からエリア採用まで、求人掲載とスカウトで候補者に届けます。</p>
-          </article>
-          <article class="mitem rv" style="--c:var(--wt)">
-            <span class="kind">求人広告掲載 ＋ スカウト</span>
-            <h4>type</h4>
-            <p class="by">株式会社キャリアデザインセンター</p>
-            <p>IT業界を中心に、キャリア志向の20〜30代やエンジニアに向けて求人を届ける転職サイトです。</p>
-          </article>
-          <article class="mitem rv" style="--c:var(--wt)">
-            <span class="kind">共感でつながる採用 ／ 新卒・中途</span>
-            <h4>Wantedly</h4>
-            <p class="by">ウォンテッドリー株式会社</p>
-            <p>会社の想いやカルチャーへの共感を軸にマッチングするビジネスSNS。会社ページ・ストーリー・募集・スカウトで発信できます。</p>
-            <a class="more" href="/wantedly/">Wantedlyの代理店サービスを詳しく →</a>
-          </article>
-        </div>
-      </div>
-      <div class="mgroup">
-        <div class="mgroup-h rv"><h3>長期インターン</h3><span>学生のうちから接点をつくる</span></div>
-        <div class="mlist">
-          <article class="mitem rv" style="--c:var(--oc)">
-            <span class="kind">長期インターン ／ 掲載 ＋ スカウト</span>
-            <h4>Infra</h4>
-            <p class="by">株式会社Legaseed</p>
-            <p>長期インターンに特化した求人・スカウトサービス。早くからキャリアを考える学生を検索し、スカウトできます。</p>
-            <a class="more" href="https://infra.agent-best.net/" target="_blank" rel="noopener">Infraの詳しいご案内 &#8599;</a>
-          </article>
-        </div>
-      </div>
-      <p class="mnote">※ 媒体の説明は各社の公式サイト（2026年9月時点）をもとに当社が要約したものです。名称は各社の商標またはサービス名です。</p>
-    </div>
-  </section>
+<section class="ls">
+  <h2>新着記事</h2>
+  <div class="cards"><a class="card" href="/media/if-practice-accessibility-backup/"><span>Infra・長期インターン</span><b>長期インターンの担当者不在時の引き継ぎ｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-brief/"><span>Infra・長期インターン</span><b>長期インターンの依頼メモの書き方｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-capacity/"><span>Infra・長期インターン</span><b>長期インターンの受け入れ前の業務棚卸し｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-closeout/"><span>Infra・長期インターン</span><b>長期インターンの最終出勤日の業務整理｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-escalation/"><span>Infra・長期インターン</span><b>長期インターンの迷ったときの相談ルール｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-pilot/"><span>Infra・長期インターン</span><b>長期インターンの試験運用の振り返り｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-portfolio/"><span>Infra・長期インターン</span><b>長期インターンの成果の社外利用の線引き｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-review/"><span>Infra・長期インターン</span><b>長期インターンの成果物レビューの観点｜Webアクセシビリティの点検</b></a></div>
+  <a class="ls__more" href="/media/">新着順の一覧を見る →</a>
+</section>
 
-  <!-- COMPARISON -->
-  <section id="compare">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="kick">03 ・ 目的別の選び方</span>
-        <h2>何を採りたいかで、先に検討する媒体が変わる。</h2>
-        <p>迷ったら、この表を持ってご相談ください。組み合わせのご提案もできます。</p>
-      </div>
-      <div class="tblwrap rv">
-        <table class="cmp">
-          <thead><tr><th scope="col">採りたいもの</th><th scope="col">先に検討する媒体</th><th scope="col">考え方</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">新卒を幅広く</th><td><b>マイナビ2028</b>・<b>ワンキャリア</b></td><td>掲載で母集団をつくり、合同説明会やイベントで接点を増やす</td></tr>
-            <tr><th scope="row">新卒に自分から会う</th><td><b>OfferBox</b>・<b>ワンキャリア</b>（スカウト）</td><td>条件や個性で学生を探してオファーを送る。文面を書く人の時間が要る</td></tr>
-            <tr><th scope="row">ベンチャー志向の学生</th><td><b>チアキャリア</b>・<b>Wantedly</b></td><td>成長環境や理念への共感で企業を選ぶ学生に届ける</td></tr>
-            <tr><th scope="row">中途を幅広い職種で</th><td><b>doda</b>・<b>マイナビ転職</b></td><td>求人広告で広く告知する。職種とエリアで掲載の組み立てを変える</td></tr>
-            <tr><th scope="row">IT・20〜30代の中途</th><td><b>type</b>・<b>Wantedly</b></td><td>職種に合った掲載と、カルチャーの発信・スカウトを組み合わせる</td></tr>
-            <tr><th scope="row">長期インターンから</th><td><b>Infra</b></td><td>学生のうちから一緒に働き、新卒採用につなげる</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="cmp-note">※ 当社の考え方の一例です。採用人数・時期・予算によって組み合わせは変わります。各媒体の仕様・料金は各社の定めによります。</p>
-    </div>
-  </section>
+<section class="ls" id="p-offerbox">
+  <h2>OfferBox<small style="font-weight:600;color:var(--ink-3);font-size:12.5px;margin-left:8px">225本</small></h2>
+  <p class="ls__lead">新卒スカウト型のOfferBoxを、申し込んだあとにどう運用するか。ターゲット設計、オファー文面、承認後の面談まで。</p>
+  <div class="cards"><a class="card" href="/media/ob-sd-chihou-gakusei-mendan/"><span>OfferBox</span><b>OfferBox経由の地方の学生との面談｜移動の負担を会社が持つ</b></a><a class="card" href="/media/ob-daigakuin-sei/"><span>OfferBox</span><b>OfferBoxで大学院生（修士・博士）にオファーするときの考え方｜職種と処遇</b></a><a class="card" href="/media/ob-joshi-gakusei/"><span>OfferBox</span><b>OfferBoxで女子学生からの承認が少ないとき｜見直す4つの順番</b></a><a class="card" href="/media/ob-boshu-youkou-kinou/"><span>OfferBox</span><b>OfferBoxの募集要項は何をいつまでに書くか｜規約の3つの決まりと入力前に揃える項目</b></a><a class="card" href="/media/ob-ex-option/"><span>OfferBox</span><b>OfferBoxのオプションの種類と使いどころ｜EXオプションの判断</b></a><a class="card" href="/media/ob-game-katsuyou/"><span>OfferBox</span><b>ゲーム業界の新卒採用でOfferBoxを使うときの設計｜作ったもので探す</b></a><a class="card" href="/media/ob-bunkei-unyou/"><span>OfferBox</span><b>文系学生を採りたい会社のOfferBox運用｜最初に決めること</b></a><a class="card" href="/media/ob-heiyou-careerticket/"><span>OfferBox</span><b>OfferBoxと新卒紹介の併用｜スカウトと紹介の役割分担</b></a></div>
+  <a class="ls__more" href="/media/offerbox/">OfferBoxの記事をすべて見る →</a>
+</section>
+<section class="ls" id="p-wantedly">
+  <h2>Wantedly<small style="font-weight:600;color:var(--ink-3);font-size:12.5px;margin-left:8px">294本</small></h2>
+  <p class="ls__lead">共感でつながるWantedlyの会社ページ・ストーリー・募集・スカウトの作り方と運用。新卒も中途も。</p>
+  <div class="cards"><a class="card" href="/media/wt-sd-boshu-1hon-me/"><span>Wantedly</span><b>Wantedlyの最初の募集記事を書く前に決めること｜五つの前提</b></a><a class="card" href="/media/wt-alumni/"><span>Wantedly</span><b>Wantedlyで退職した元社員（アルムナイ）に向けて発信する｜題材の型と届け方</b></a><a class="card" href="/media/wt-intern-ukeire/"><span>Wantedly</span><b>Wantedlyで来たインターン生の受け入れ準備が追いつかないとき｜整える順番</b></a><a class="card" href="/media/wt-mendan-tantou-ikusei/"><span>Wantedly</span><b>Wantedlyのカジュアル面談を任せられる社員の育て方｜選び方と任せる段階</b></a><a class="card" href="/media/wt-ai-kinou/"><span>Wantedly</span><b>WantedlyのAIエージェントモードとは｜できること・使える企業の条件・人が持つ判断</b></a><a class="card" href="/media/wt-keiyaku-henkou/"><span>Wantedly</span><b>Wantedlyのプラン変更・途中解約の扱い｜途中解約と変更の扱い</b></a><a class="card" href="/media/wt-agri-katsuyou/"><span>Wantedly</span><b>農業業界の会社がWantedlyで採用するときの設計｜暮らしの実態で書く</b></a><a class="card" href="/media/wt-backend-boshu/"><span>Wantedly</span><b>Wantedlyでバックエンドエンジニアを採る募集記事の書き方｜扱うデータと規模</b></a></div>
+  <a class="ls__more" href="/media/wantedly/">Wantedlyの記事をすべて見る →</a>
+</section>
+<section class="ls" id="p-onecareer">
+  <h2>ワンキャリア<small style="font-weight:600;color:var(--ink-3);font-size:12.5px;margin-left:8px">230本</small></h2>
+  <p class="ls__lead">クチコミと就活データを軸にしたワンキャリアの掲載・スカウト・イベントの使い方。</p>
+  <div class="cards"><a class="card" href="/media/oc-sd-daikou-renkei/"><span>ワンキャリア</span><b>ワンキャリアの運用を外に出すときの分担｜任せる作業と残す判断</b></a><a class="card" href="/media/oc-daigakuin-sei/"><span>ワンキャリア</span><b>ワンキャリアで大学院生（修士・博士）にスカウトを送るときの考え方｜面談の形を書く</b></a><a class="card" href="/media/oc-es-sekkei/"><span>ワンキャリア</span><b>ワンキャリアの募集で使うエントリーシートの設問の作り方｜面接から逆に作る</b></a><a class="card" href="/media/oc-gakusei-jouhou/"><span>ワンキャリア</span><b>ワンキャリアで得た学生情報を社内でどこまで共有するか｜範囲・渡し方・期間</b></a><a class="card" href="/media/oc-intern-sekkei/"><span>ワンキャリア</span><b>ワンキャリアで募集するインターンシップのプログラム設計｜持ち帰るものから組む</b></a><a class="card" href="/media/oc-ats/"><span>ワンキャリア</span><b>ワンキャリアの採用管理システム（ATS）｜できることと連携の範囲</b></a><a class="card" href="/media/oc-ats-renkei/"><span>ワンキャリア</span><b>ワンキャリアと採用管理システムの連携｜つなぐ前にプランと経路を確認</b></a><a class="card" href="/media/oc-denki-sekkei-keisai/"><span>ワンキャリア</span><b>ワンキャリアで電気・電子設計を募集するときの掲載とスカウト｜回路かソフトかを書く</b></a></div>
+  <a class="ls__more" href="/media/onecareer/">ワンキャリアの記事をすべて見る →</a>
+</section>
+<section class="ls" id="p-hikaku">
+  <h2>媒体比較・選び方<small style="font-weight:600;color:var(--ink-3);font-size:12.5px;margin-left:8px">349本</small></h2>
+  <p class="ls__lead">OfferBox・Wantedly・ワンキャリア、そして他媒体。規模・業界・職種・予算ごとに、どれを先に検討するか。</p>
+  <div class="cards"><a class="card" href="/media/hikaku-chuuto-backend/"><span>媒体比較・選び方</span><b>中途でバックエンドエンジニアを採る媒体の選び方</b></a><a class="card" href="/media/hikaku-chuuto-ind-agri/"><span>媒体比較・選び方</span><b>農業業界の中途採用の媒体選び｜異業種からの転職者に届ける</b></a><a class="card" href="/media/hikaku-chuuto-kd-baitai-fuman/"><span>媒体比較・選び方</span><b>今の媒体に不満があるときの見直し順</b></a><a class="card" href="/media/hikaku-chuuto-ph-10nin/"><span>媒体比較・選び方</span><b>年に10名規模を中途採用する会社の媒体の選び方</b></a><a class="card" href="/media/hikaku-heiyou-2baitai/"><span>媒体比較・選び方</span><b>2媒体を併用するときの予算と工数｜主と従を先に決める</b></a><a class="card" href="/media/hikaku-intern-chihou/"><span>媒体比較・選び方</span><b>地方企業の長期インターン媒体｜通える範囲から選ぶ</b></a><a class="card" href="/media/hikaku-minaoshi-aratana-baitai/"><span>媒体比較・選び方</span><b>新しい媒体を試すときの小さく始める方法</b></a><a class="card" href="/media/hikaku-shinsotsu-3nen-aki/"><span>媒体比較・選び方</span><b>3年生の秋以降に使う新卒媒体｜夏の続きと新しい出会い</b></a></div>
+  <a class="ls__more" href="/media/hikaku/">媒体比較・選び方の記事をすべて見る →</a>
+</section>
+<section class="ls" id="p-green">
+  <h2>Green・IT中途採用<small style="font-weight:600;color:var(--ink-3);font-size:12.5px;margin-left:8px">200本</small></h2>
+  <p class="ls__lead">IT/Web業界の求人媒体Greenで、エンジニア・PdM・デザイナー・ビジネス職を採る。求人票、「気になる」、スカウト、選考まで。</p>
+  <div class="cards"><a class="card" href="/media/gr-backend-kyujin/"><span>Green・IT中途採用</span><b>Greenでバックエンドエンジニアを採る求人票｜仕事内容と条件の書き方</b></a><a class="card" href="/media/gr-backend-scout/"><span>Green・IT中途採用</span><b>Greenでバックエンドエンジニアへ送るスカウト文面｜返信につながる書き出し</b></a><a class="card" href="/media/gr-kd-casual-kara-susumanai/"><span>Green・IT中途採用</span><b>Greenのカジュアル面談から選考に進まないとき</b></a><a class="card" href="/media/gr-un-casual-shitsumon/"><span>Green・IT中途採用</span><b>Greenのカジュアル面談で聞くこと・聞かないこと</b></a><a class="card" href="/media/gr-100nin/"><span>Green・IT中途採用</span><b>社員100名規模の会社のGreen運用｜複数職種を同時に動かす</b></a><a class="card" href="/media/gr-adtech/"><span>Green・IT中途採用</span><b>広告・マーケティングテック企業のGreen活用</b></a><a class="card" href="/media/gr-backend/"><span>Green・IT中途採用</span><b>Greenでバックエンドエンジニアを採る｜求人票とスカウトの要点</b></a><a class="card" href="/media/gr-casual-mendan/"><span>Green・IT中途採用</span><b>Greenのカジュアル面談の進め方｜選考と分けて話すこと</b></a></div>
+  <a class="ls__more" href="/media/green/">Green・IT中途採用の記事をすべて見る →</a>
+</section>
+<section class="ls" id="p-infra">
+  <h2>Infra・長期インターン<small style="font-weight:600;color:var(--ink-3);font-size:12.5px;margin-left:8px">500本</small></h2>
+  <p class="ls__lead">長期インターン求人サイトInfraで、学生インターンを採って育てる。求人原稿、選考、受け入れ、新卒採用への接続まで。</p>
+  <div class="cards"><a class="card" href="/media/if-practice-accessibility-backup/"><span>Infra・長期インターン</span><b>長期インターンの担当者不在時の引き継ぎ｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-brief/"><span>Infra・長期インターン</span><b>長期インターンの依頼メモの書き方｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-capacity/"><span>Infra・長期インターン</span><b>長期インターンの受け入れ前の業務棚卸し｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-practice-accessibility-work-sample/"><span>Infra・長期インターン</span><b>長期インターンの面接ミニ課題｜Webアクセシビリティの点検</b></a><a class="card" href="/media/if-bizdev-genkou/"><span>Infra・長期インターン</span><b>事業開発の長期インターン求人原稿｜学生が応募を決める書き方</b></a><a class="card" href="/media/if-bizdev-ukeire/"><span>Infra・長期インターン</span><b>事業開発の長期インターン生の最初の1か月｜任せる仕事と育て方</b></a><a class="card" href="/media/if-ik-career-soudan/"><span>Infra・長期インターン</span><b>長期インターン生のキャリア相談に乗るとき</b></a><a class="card" href="/media/if-kd-chikoku/"><span>Infra・長期インターン</span><b>長期インターン生の遅刻・欠勤への向き合い方</b></a></div>
+  <a class="ls__more" href="/media/infra/">Infra・長期インターンの記事をすべて見る →</a>
+</section>
+<section class="ls" id="p-knowhow">
+  <h2>採用ノウハウ<small style="font-weight:600;color:var(--ink-3);font-size:12.5px;margin-left:8px">401本</small></h2>
+  <p class="ls__lead">スカウト文面、母集団形成、内定辞退、採用KPI、新卒スケジュール。媒体をまたいで使える採用の実務。</p>
+  <div class="cards"><a class="card" href="/media/kh-ch-baitai-erabi/"><span>採用ノウハウ</span><b>中途採用の手段の選び方｜媒体・紹介・スカウト・リファラル</b></a><a class="card" href="/media/kh-dt-ats/"><span>採用ノウハウ</span><b>採用管理システムのデータの使い方｜入っている数を判断に変える</b></a><a class="card" href="/media/kh-in-1day/"><span>採用ノウハウ</span><b>1dayインターンの作り方｜半日で伝えること</b></a><a class="card" href="/media/kh-pr-chihou/"><span>採用ノウハウ</span><b>地方企業の採用広報｜地元と都市部で変えること</b></a><a class="card" href="/media/kh-rn-denwa-mail/"><span>採用ノウハウ</span><b>電話とメールの使い分け｜残す連絡と聞く連絡</b></a><a class="card" href="/media/kh-tc-1kagetsu/"><span>採用ノウハウ</span><b>入社1か月の面談｜聞くことと伝えること</b></a><a class="card" href="/media/kh-tn-baitai-tantou/"><span>採用ノウハウ</span><b>媒体の担当者との付き合い方</b></a><a class="card" href="/media/kh-kj-abtest/"><span>採用ノウハウ</span><b>求人票を2パターン作って比べる方法｜変える場所は一つ</b></a></div>
+  <a class="ls__more" href="/media/knowhow/">採用ノウハウの記事をすべて見る →</a>
+</section>
 
-  <!-- CASES -->
-  <section class="band" id="cases">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="kick">04 ・ 活用シナリオ</span>
-        <h2>規模と目的が違えば、組み合わせも変わる。</h2>
-        <p>ご相談で多い3つの型を整理しました。実在の企業ではなく、モデルケースです。</p>
-      </div>
-      <div class="cases">
-        <article class="case rv">
-          <span class="who">Case 01 ・ 初めての新卒採用</span>
-          <h4>新卒3〜5名、人事は兼務1名。何から始めるか。</h4>
-          <div class="mix"><span style="background:var(--ob)">OfferBox 成功報酬型</span></div>
-          <dl>
-            <dt>組み立て</dt><dd>まずOfferBoxの成功報酬型1本に絞ります。初期費用を抑えつつ、学生に自分から会いに行く動きを社内に作るのが先。</dd>
-            <dt>運用</dt><dd>オファー文面は当社でたたき台を作成。承認後の面談は現場の若手社員に出てもらい、人事は日程調整に集中。</dd>
-            <dt>次の一手</dt><dd>2年目に母集団を広げたくなったら、ワンキャリアの掲載を足すか、OfferBoxを早期型へ切り替えるかを実績を見て判断。</dd>
-          </dl>
-        </article>
-        <article class="case rv">
-          <span class="who">Case 02 ・ 新卒30名 ＋ 若手中途</span>
-          <h4>従業員300名。新卒と中途を別々の窓口で回していた。</h4>
-          <div class="mix"><span style="background:var(--ob)">マイナビ2028 掲載</span><span style="background:var(--ob)">OfferBox 早期型</span><span style="background:var(--wt)">doda 求人広告</span></div>
-          <dl>
-            <dt>組み立て</dt><dd>新卒はマイナビ2028の掲載と合同説明会で母集団を作り、理系の狙い撃ちにOfferBoxを併用。中途はdodaの求人広告で職種ごとに広く募集。</dd>
-            <dt>運用</dt><dd>媒体ごとの申込・キャンペーン・請求の窓口を当社に一本化。スカウト送信は当社が代行し、人事は面接と内定者フォローに専念。</dd>
-            <dt>次の一手</dt><dd>媒体ごとの内定承諾率を並べて、翌年の予算配分を組み直します。</dd>
-          </dl>
-        </article>
-        <article class="case rv">
-          <span class="who">Case 03 ・ スタートアップのエンジニア採用</span>
-          <h4>シリーズA。中途エンジニアが中心、新卒は少数でも採りたい。</h4>
-          <div class="mix"><span style="background:var(--wt)">Wantedly スタンダード</span><span style="background:var(--wt)">type 求人広告</span><span style="background:var(--ob)">OfferBox 成功報酬型</span></div>
-          <dl>
-            <dt>組み立て</dt><dd>Wantedlyで会社ページとストーリーを整え、募集記事とスカウトでエンジニアに直接届ける。求人広告はtypeでエンジニア向けに出す。新卒はOfferBoxの成功報酬型で理系に絞ってオファー。</dd>
-            <dt>運用</dt><dd>ストーリーは月1本を目安に当社が構成案を出し、社員インタビューを記事化。スカウト文面は職種ごとに型を作って回します。</dd>
-            <dt>次の一手</dt><dd>採用が続く段階で、Wantedlyの契約期間を長くして月額を下げるか、プレミアムへ上げるかを検討。</dd>
-          </dl>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- WHY US -->
-  <section id="why">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="kick">05 ・ 当社を通すメリット</span>
-        <h2>媒体に直接申し込むのと、何が違うのか。</h2>
-      </div>
-      <div class="sol">
-        <div class="srow rv">
-          <div class="no">01</div>
-          <div><span class="tag" style="background:var(--accent-tint);color:var(--accent-ink)">運用に強い</span><h4>運用代行に特化したRPO会社だから、申し込んだあとも安心</h4><p>当社はもともと、スカウト代行・求人媒体の運用代行に特化したRPO（採用代行）会社です。媒体は申し込んでからが本番で、成果は日々の運用で変わります。スカウトの対象選び、文面の作成と送信、返信対応、掲載原稿の見直しまで、運用を本業として担ってきたチームが支えます。運用のご相談だけでも、代行でもお受けします。</p></div>
-        </div>
-        <div class="srow rv">
-          <div class="no">02</div>
-          <div><span class="tag">上乗せなし</span><h4>料金はそのまま、比較と選定が付いてくる</h4><p>媒体の利用料金は各社の正規料金と同じです。当社への手数料は媒体側から支払われるため、貴社の負担は増えません。そのうえで、取り扱い媒体を横並びで比較し、貴社の採用要件に合う組み合わせをご提案します。</p></div>
-        </div>
-        <div class="srow rv">
-          <div class="no">03</div>
-          <div><h4>特定の媒体に寄らない、中立の提案</h4><p>当社は新卒・中途・インターンの媒体を扱う求人広告代理店です。「新卒はマイナビとOfferBoxの併用、中途はdodaとWantedly」のように、採用計画全体を見て配分を設計できます。</p></div>
-        </div>
-        <div class="srow rv">
-          <div class="no">04</div>
-          <div><h4>申込みから運用まで、窓口はひとつ</h4><p>お申込みの手続き、キャンペーンのご案内、運用のご相談まで当社が窓口になります。契約後に「誰に聞けばいいか分からない」をなくします。</p></div>
-        </div>
-        <div class="srow rv">
-          <div class="no">05</div>
-          <div><span class="tag">運用まで</span><h4>スカウト代行・運用代行と組み合わせられる</h4><p>媒体の申込みと運用代行を同じ窓口でまとめて頼めます。スカウト文面の作成、送信、返信対応まで代行できます。OfferBoxは完全成果報酬型の運用代行もご用意しています。</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRICE -->
-  <section class="band" id="price">
-    <div class="wrap">
-      <div class="sec-head center rv">
-        <span class="kick">06 ・ 料金の考え方</span>
-        <h2>各媒体の正規料金で、お申込みいただけます。</h2>
-        <p>料金表は媒体ごと・時期ごとに変わるため、ご相談時に最新のものをお渡しします。ここでは料金の決まり方だけご案内します。</p>
-      </div>
-      <div class="pgrid">
-        <div class="pbox rv">
-          <div class="ph"><span class="kind">求人広告（掲載型）</span><h4>期間と掲載プランで決まる</h4></div>
-          <div class="pb">
-            <div class="pl"><span>掲載期間</span><b>週・月単位</b></div>
-            <div class="pl"><span>原稿・掲載プラン</span><b>露出の大きさ</b></div>
-            <div class="pl"><span>オプション</span><b>上位表示など</b></div>
-            <p class="pn">※ マイナビ・doda・typeなどの求人広告。職種数や掲載エリアでプランの組み立てが変わります。</p>
-          </div>
-        </div>
-        <div class="pbox rv">
-          <div class="ph"><span class="kind">スカウト型・共感型</span><h4>通数・期間／成功報酬</h4></div>
-          <div class="pb">
-            <div class="pl"><span>定額（期間・通数）</span><b>期間契約</b></div>
-            <div class="pl"><span>成功報酬</span><b>採用決定時に課金</b></div>
-            <div class="pl"><span>イベント・オプション</span><b>枠ごと</b></div>
-            <p class="pn">※ OfferBox・Wantedly・ワンキャリア・チアキャリア・Infraなど。媒体により定額型と成功報酬型を選べます。</p>
-          </div>
-        </div>
-        <div class="pbox rv">
-          <div class="ph"><span class="kind">当社の運用支援（任意）</span><h4>申し込んだあとの運用</h4></div>
-          <div class="pb">
-            <div class="pl"><span>OfferBox運用代行</span><b>20万円／1名</b></div>
-            <div class="pl"><span>スカウト代行</span><b>ご相談</b></div>
-            <div class="pl"><span>掲載原稿の作成支援</span><b>ご相談</b></div>
-            <p class="pn">※ OfferBox運用代行は入社承諾時のみ課金の完全成果報酬型です。</p>
-          </div>
-        </div>
-      </div>
-      <div class="price-band rv">
-        <span class="ck">✓</span>
-        <p>お見積り・媒体選定のご相談は無料です。<small>複数媒体を同時に検討される場合も、1回のご相談でまとめてご案内します。各媒体のキャンペーン（早期申込・複数年など）も、条件に合うものがあればご案内します。</small></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FLOW -->
-  <section id="flow">
-    <div class="wrap">
-      <div class="sec-head center rv">
-        <span class="kick">07 ・ ご利用の流れ</span>
-        <h2>ご相談から、利用開始まで。</h2>
-      </div>
-      <div class="flow">
-        <div class="fstep rv"><div class="no">STEP 01</div><h4>ご相談</h4><p>フォームから採用計画（職種・人数・時期）をお送りください。担当者よりご連絡します。</p><span class="arw" aria-hidden="true">→</span></div>
-        <div class="fstep rv"><div class="no">STEP 02</div><h4>媒体選定・お見積り</h4><p>取り扱い媒体を横並びで比較し、貴社に合う媒体と組み合わせ、料金をご提案します。</p><span class="arw" aria-hidden="true">→</span></div>
-        <div class="fstep rv"><div class="no">STEP 03</div><h4>お申込み</h4><p>当社経由でお申込み手続きを進めます。ご契約・ご請求は媒体各社の規定に従います。</p><span class="arw" aria-hidden="true">→</span></div>
-        <div class="fstep rv"><div class="no">STEP 04</div><h4>利用開始・運用</h4><p>初期設定をサポート。ご希望に応じてスカウト代行・運用代行で成果まで伴走します。</p><span class="arw" aria-hidden="true">→</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CHECKLIST -->
-  <section class="band" id="checklist">
-    <div class="wrap">
-      <div class="sec-head center rv">
-        <span class="kick">08 ・ 申込前チェックリスト</span>
-        <h2>ご相談の前に、この8つが決まっていると早い。</h2>
-        <p>決まっていなくても大丈夫です。一緒に整理するところから始められます。</p>
-      </div>
-      <div class="checklist rv">
-        <label><input type="checkbox"><span><b>採用人数と職種</b>新卒・中途それぞれ何名、どの職種か</span></label>
-        <label><input type="checkbox"><span><b>入社時期と選考の締切</b>いつまでに内定を出したいか</span></label>
-        <label><input type="checkbox"><span><b>採用に割ける時間</b>週に何時間、誰が動けるか（オファーや記事を書く人がいるか）</span></label>
-        <label><input type="checkbox"><span><b>年間の媒体予算</b>上限の目安。決まっていなければ「未定」で構いません</span></label>
-        <label><input type="checkbox"><span><b>いま使っている媒体と契約期間</b>更新時期が近いものがあるか</span></label>
-        <label><input type="checkbox"><span><b>採りたい学生・候補者の像</b>大学群・学部・経験・志向など、言葉になっている範囲で</span></label>
-        <label><input type="checkbox"><span><b>会社の強みと弱み</b>知名度・立地・待遇・カルチャーのうち、どれで勝負するか</span></label>
-        <label><input type="checkbox"><span><b>運用を外に出したい範囲</b>文面作成・送信・返信対応・面談設定のどこまでか</span></label>
-      </div>
-      <p class="checklist-note">チェックの状態は送信されません。整理用としてお使いください。</p>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap">
-      <div class="sec-head center rv">
-        <span class="kick">09 ・ よくあるご質問</span>
-        <h2>代理店経由について、よく聞かれること。</h2>
-      </div>
-      <div class="faq rv">
-        <details><summary><span class="q">Q</span>代理店を通すと、料金は高くなりますか？<span class="pm">＋</span></summary><div class="a">高くなりません。媒体の利用料金は各社の正規料金と同一で、当社への手数料は媒体側から支払われます。貴社の負担は直接申し込む場合と同じです。</div></details>
-        <details><summary><span class="q">Q</span>すでに媒体を使っています。相談できますか？<span class="pm">＋</span></summary><div class="a">ご相談いただけます。更新・追加のお手続きは媒体各社の規定により当社経由で扱えない場合がありますが、運用のご相談やスカウト代行は現在の契約のままでもお受けできます。</div></details>
-        <details><summary><span class="q">Q</span>複数の媒体を同時に申し込めますか？<span class="pm">＋</span></summary><div class="a">できます。新卒でOfferBoxとワンキャリアを併用する、新卒と中途で媒体を分ける、といった組み合わせを1回のご相談でまとめてご案内します。</div></details>
-        <details><summary><span class="q">Q</span>申込みだけでなく、運用も頼めますか？<span class="pm">＋</span></summary><div class="a">お受けできます。当社はもともと運用代行に特化したRPO（採用代行）会社で、運用が本業です。スカウト文面の作成・送信・返信対応の代行、掲載原稿の作成支援に対応しています。OfferBoxは完全成果報酬型の運用代行（入社承諾時に20万円／1名）もございます。</div></details>
-        <details><summary><span class="q">Q</span>中途採用でも使えますか？<span class="pm">＋</span></summary><div class="a">使えます。中途はdoda・マイナビ転職・type・Wantedlyなどを扱っています。新卒はマイナビ2028・OfferBox・ワンキャリア・チアキャリア、長期インターンはInfraです。</div></details>
-        <details><summary><span class="q">Q</span>ここに載っていない媒体も扱えますか？<span class="pm">＋</span></summary><div class="a">媒体によってはお取り扱いできます。ご検討中の媒体名をお知らせください。扱えない場合も、選び方や運用のご相談はお受けします。</div></details>
-        <details><summary><span class="q">Q</span>契約や請求はどこと行いますか？<span class="pm">＋</span></summary><div class="a">原則として媒体各社と貴社の間でのご契約・ご請求になります（当社は求人広告代理店として手続きをお手伝いします）。媒体によっては当社経由でのご請求に切り替えられる場合もあります。</div></details>
-      </div>
-    </div>
-  </section>
-
-  <!-- MEDIA HUBS -->
-  <section class="band" id="articles">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="kick">10 ・ 記事で読む</span>
-        <h2>媒体の使いこなしと選び方を、記事にしています。</h2>
-        <p>申し込んだあとに困らないための運用ノウハウと、規模・業界・職種ごとの媒体の選び方。求人広告代理店の立場で書いています。</p>
-      </div>
-      <div class="hubs">
-        <a class="hub rv" href="/media/offerbox/"><b>OfferBox</b><span>ターゲット設計、オファー文面、承認後の面談まで。</span><i>記事を見る →</i></a>
-        <a class="hub rv" href="/media/wantedly/"><b>Wantedly</b><span>会社ページ・ストーリー・募集・スカウトの作り方と運用。</span><i>記事を見る →</i></a>
-        <a class="hub rv" href="/media/onecareer/"><b>ワンキャリア</b><span>掲載・スカウト・イベント・クチコミの使い方。</span><i>記事を見る →</i></a>
-        <a class="hub rv" href="/media/hikaku/"><b>媒体比較・選び方</b><span>規模・業界・職種・予算ごとに、どれを先に検討するか。</span><i>記事を見る →</i></a>
-        <a class="hub rv" href="/media/green/"><b>Green・IT中途採用</b><span>エンジニア・PdM・デザイナーをGreenで採る。求人票、「気になる」、スカウト。</span><i>記事を見る →</i></a>
-        <a class="hub rv" href="/media/infra/"><b>Infra・長期インターン</b><span>長期インターンを採って育てる。原稿、選考、受け入れ、新卒への接続。</span><i>記事を見る →</i></a>
-        <a class="hub rv" href="/media/knowhow/"><b>採用ノウハウ</b><span>スカウト文面、母集団形成、内定辞退、KPI、スケジュール。</span><i>記事を見る →</i></a>
-      </div>
-      <div class="hubs-more rv"><a href="/media/" class="btn btn-ghost">記事一覧を見る<span class="arw">→</span></a></div>
-    </div>
-  </section>
-
-  <!-- COMPANY -->
-  <section id="company">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="kick">11 ・ 運営会社</span>
-        <h2>株式会社エージェントベスト</h2>
-      </div>
-      <div class="company">
-        <div class="cinfo rv">
-          <div class="row"><span class="k">代表者</span><span class="v">代表取締役　松岡 良次</span></div>
-          <div class="row"><span class="k">設立</span><span class="v">2020年4月1日</span></div>
-          <div class="row"><span class="k">所在地</span><span class="v">東京都港区六本木4-8-7　嶋田ビル5階</span></div>
-          <div class="row"><span class="k">事業内容</span><span class="v">求人広告代理店（新卒・中途・インターンの求人媒体）／採用支援（RPO・スカウト代行）／有料職業紹介事業／採用代行・RPOマッチングサイト「<a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">エラベル</a>」／転職メディア・求人サイトの運営</span></div>
-          <div class="row"><span class="k">許可番号</span><span class="v">有料職業紹介事業 許可番号 13-ユ-316964</span></div>
-          <div class="row"><span class="k">公式サイト</span><span class="v"><a href="https://www.agent-best.net/" target="_blank" rel="noopener">www.agent-best.net</a>　／　<a href="https://www.agent-best.net/company/" target="_blank" rel="noopener">会社情報</a></span></div>
-        </div>
-        <div class="voice rv" style="box-shadow:none">
-          <blockquote style="font-size:1.02rem">日本に、<br>磁力を生む。</blockquote>
-          <div class="who"><span class="av av--logo"><img src="icon-192.png" alt="" width="192" height="192"></span><div><b>MISSION</b><span>力のある人が、力を発揮できる企業に集まる流れを、一人ずつ、一社ずつ。</span></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section id="entry">
-    <div class="wrap">
-      <div class="final rv">
-        <span class="lbl">Contact ・ 相談無料</span>
-        <h2>まずは、採用計画からお聞かせください。</h2>
-        <p>採用ご担当者さま向けの窓口です。検討中の媒体があればその比較から、決まっていなければ媒体選びから、一緒に整理します。内容を確認のうえ、担当者よりご連絡いたします。</p>
-
-        <div class="formcard">
-          <form id="contact-form" novalidate>
-            <div class="field">
-              <label for="company">会社名 <span class="req">必須</span></label>
-              <input type="text" id="company" name="company" required autocomplete="organization">
-            </div>
-            <div class="field">
-              <label for="name">お名前 <span class="req">必須</span></label>
-              <input type="text" id="name" name="name" required autocomplete="name">
-            </div>
-            <div class="field">
-              <label for="email">メールアドレス <span class="req">必須</span></label>
-              <input type="email" id="email" name="email" required autocomplete="email">
-            </div>
-            <div class="field">
-              <span class="lbl">ご興味のある媒体（任意・複数可）</span>
-              <div class="checks">
-                <label><input type="checkbox" name="media" value="OfferBox">OfferBox</label>
-                <label><input type="checkbox" name="media" value="Wantedly">Wantedly</label>
-                <label><input type="checkbox" name="media" value="ワンキャリア">ワンキャリア</label>
-                <label><input type="checkbox" name="media" value="マイナビ">マイナビ</label>
-                <label><input type="checkbox" name="media" value="doda">doda</label>
-                <label><input type="checkbox" name="media" value="type">type</label>
-                <label><input type="checkbox" name="media" value="チアキャリア">チアキャリア</label>
-                <label><input type="checkbox" name="media" value="Infra">Infra</label>
-                <label><input type="checkbox" name="media" value="未定・相談したい">未定・相談したい</label>
-              </div>
-            </div>
-            <div class="field">
-              <label for="howfound">当社を知ったきっかけ <span class="opt">任意</span></label>
-              <select id="howfound" name="howfound">
-                <option value="">選択してください</option>
-                <option>検索（Google・Yahoo!など）</option>
-                <option>生成AI（ChatGPT・Gemini・Claudeなど）</option>
-                <option>記事・コラムを読んで</option>
-                <option>SNS（X・note・LinkedInなど）</option>
-                <option>ご紹介・口コミ</option>
-                <option>採用媒体・パートナー企業から</option>
-                <option>以前から知っていた・取引がある</option>
-                <option>その他</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="message">お問い合わせ内容 <span class="req">必須</span></label>
-              <textarea id="message" name="message" rows="6" required placeholder="例：28卒で営業職を5名、中途でエンジニアを2名採用予定。どの媒体を組み合わせるか相談したい。"></textarea>
-            </div>
-            <p class="form-error" id="form-error" role="alert"></p>
-            <button type="submit" class="btn btn-primary submit-btn" id="submit-btn">送信する <span class="arw" aria-hidden="true">→</span></button>
-            <p class="privacy-note">送信いただいた情報は、お問い合わせ対応の目的にのみ利用いたします。</p>
-          </form>
-
-          <div class="thanks" id="thanks" hidden>
-            <span class="thanks-mark" aria-hidden="true"></span>
-            <h3>送信しました</h3>
-            <p>お問い合わせありがとうございます。<br>内容を確認のうえ、担当者よりご連絡いたします。</p>
-            <p class="sched">
-              お急ぎの場合は、こちらから打ち合わせの日程を直接ご予約いただけます。<br>
-              <a href="https://timerex.net/s/r_matsuoka/6666f3b5/" target="_blank" rel="noopener">日程を選んで予約する ↗</a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<aside class="cta">
+  <p class="cta__h">CONSULTING</p>
+  <h2>読んでも決めきれないときは、相談してください</h2>
+  <p>採りたい職種・人数・時期から、取り扱いのある媒体を横並びで比べます。申し込んだあとの運用まで、手が回らないところだけ外に出せます。相談は無料、営業のお電話はしません。</p>
+  <div class="cta__b"><a class="btn btn--pri" href="/service/ad/?from=top#entry" data-cta="band">無料で相談する</a><a class="btn btn--wh" href="#service" data-cta="band-service">サービスを見る</a></div>
+</aside>
 </main>
-
 <footer class="ft">
-  <div class="wrap">
-    <nav class="ft-links">
-      <a href="#entry">お問い合わせ</a>
-      <a href="/media/">記事トップ</a>
-      <a href="/media/all/">記事一覧</a>
-      <a href="/wantedly/">Wantedly販売代理店</a>
-      <a href="https://www.agent-best.net/" target="_blank" rel="noopener">エージェントベスト公式サイト &#8599;</a>
-      <a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行サービス &#8599;</a>
-      <a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行 &#8599;</a>
-      <a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行 &#8599;</a>
-      <a href="https://infra.agent-best.net/" target="_blank" rel="noopener">Infra長期インターン採用代理店 &#8599;</a>
-      <a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行マッチング「エラベル」 &#8599;</a>
-    </nav>
-    <p class="ft-tag">日本に、磁力を生む。<br>
-      東京都港区六本木4-8-7 嶋田ビル5階／有料職業紹介事業 許可番号 13-ユ-316964<br>
-      © 株式会社エージェントベスト. 求人広告代理店。</p>
-    <p class="ft-tm">掲載の媒体名は各社の商標またはサービス名です（OfferBox：株式会社i-plug／Wantedly：ウォンテッドリー株式会社／ワンキャリア：株式会社ワンキャリア／マイナビ2028・マイナビ転職：株式会社マイナビ／doda：パーソルキャリア株式会社／type：株式会社キャリアデザインセンター／チアキャリア：株式会社Cheer／Infra：株式会社Legaseed）。当社は求人広告代理店であり、各サービスの運営者ではありません。</p>
-  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://infra.agent-best.net/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+  <div class="ft__in">
+    <div class="ft__cols">
+      <div><p class="ft__h">採用ご担当者さま向けサービス</p><ul>
+        <li><a href="/service/ad/">求人広告代理店（媒体選び・申込・運用）</a></li>
+        <li class="ch"><a href="/service/infra/">└ 長期インターン採用（Infra）</a></li>
+        <li class="ch"><a href="/wantedly/">└ Wantedly販売代理店</a></li>
+        <li><a href="/service/scout/">スカウト代行</a></li>
+        <li class="ch"><a href="https://offerboxapp.com/">└ OfferBox運用代行</a></li>
+        <li class="ch"><a href="/service/green/">└ Green運用代行</a></li>
+        <li><a href="https://www.agent-best.net/business/">人材紹介（求人のご依頼）</a></li>
+      </ul></div>
+      <div><p class="ft__h">採用メディア</p><ul>
+        <li><a href="/">記事トップ</a></li>
+        <li><a href="/media/all/">記事一覧</a></li>
+        <li><a href="/media/offerbox/">OfferBox</a></li>
+        <li><a href="/media/wantedly/">Wantedly</a></li>
+        <li><a href="/media/onecareer/">ワンキャリア</a></li>
+        <li><a href="/media/green/">Green・IT中途採用</a></li>
+        <li><a href="/media/infra/">Infra・長期インターン</a></li>
+        <li><a href="/media/hikaku/">媒体比較・選び方</a></li>
+        <li><a href="/media/knowhow/">採用ノウハウ</a></li>
+      </ul></div>
+      <div><p class="ft__h">運営会社</p><ul>
+        <li><a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></li>
+      </ul></div>
+    </div>
+    <p class="ft__legal">掲載の媒体名は各社の商標またはサービス名です。当社は求人広告代理店であり、各サービスの運営者ではありません。<br>運営：株式会社エージェントベスト（有料職業紹介事業 許可番号 13-ユ-316964）</p>
+    <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://saiyo-media.agent-best.net/service/scout/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://saiyo-media.agent-best.net/service/green/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://saiyo-media.agent-best.net/service/infra/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end -->
+  </div>
 </footer>
-
-<script>
-  (function(){
-    var els=document.querySelectorAll('.rv');
-    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-    var io=new IntersectionObserver(function(en){
-      en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
-    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e,i){e.style.transitionDelay=(Math.min(i%3,2)*70)+'ms';io.observe(e);});
-  })();
-
-  (function(){
-    // お問い合わせ：コーポレートサイト（agent-best.net/contact）と同一のGoogleフォームへ送信
-    var FORM_ACTION='https://docs.google.com/forms/d/e/1FAIpQLSd8Zk9Rxsg292K8R_ttnRYa5d4uXMBkSFrnlEVTFts6feRx6g/formResponse';
-    var ENTRY={company:'entry.1620407772',name:'entry.2140471957',email:'entry.417521654',message:'entry.1952858857'};
-    var SOURCE='求人広告代理店LP（saiyo-media.agent-best.net）';
-
-  // 知ったきっかけ（任意の選択）と流入元（最初に来たときの参照元・utm_source）を本文末に付ける
-  (function(){try{if(sessionStorage.getItem('ab_ref'))return;
-    var q='';try{q=new URLSearchParams(location.search).get('utm_source')||'';}catch(e){}
-    var r=document.referrer,h='';try{h=r?new URL(r).hostname:'';}catch(e){}
-    var v=q?('utm_source='+q+(h&&h!==location.hostname?'（'+h+'）':'')):(h&&h!==location.hostname?h:(r?'':'参照元なし'));
-    if(v)sessionStorage.setItem('ab_ref',v+' → '+location.pathname);}catch(e){}})();
-  var trail=function(){
-    var el=document.getElementById('howfound'),how=el&&el.value?el.value:'未回答',ref='';
-    try{ref=sessionStorage.getItem('ab_ref')||'';}catch(e){}
-    return '\n\n知ったきっかけ：'+how+'\n流入元：'+(ref||'不明');
-  };
-
-    var form=document.getElementById('contact-form'),
-        thanks=document.getElementById('thanks'),
-        errBox=document.getElementById('form-error'),
-        submitBtn=document.getElementById('submit-btn');
-    if(!form)return;
-
-    // 記事メディアからの導線（/?from=ページ&media=媒体#entry）。媒体は事前にチェックし、from は文面に付ける
-    var qs=new URLSearchParams(location.search), FROM=(qs.get('from')||'').slice(0,120), PRE=qs.get('media');
-    if(PRE)Array.prototype.forEach.call(form.querySelectorAll('input[name="media"]'),function(c){if(c.value===PRE)c.checked=true;});
-    var ev=function(n,p){try{if(window.gtag)gtag('event',n,p||{});}catch(_){}};
-    var started=false;
-    form.addEventListener('input',function(){if(!started){started=true;ev('form_start',{form_location:'lp',from:FROM});}});
-
-    form.addEventListener('submit',function(e){
-      e.preventDefault();
-      errBox.textContent='';
-      var get=function(id){return document.getElementById(id).value.trim();};
-      var company=get('company'),name=get('name'),email=get('email'),message=get('message');
-      if(!company||!name||!email||!message){errBox.textContent='必須項目をご入力ください。';return;}
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){errBox.textContent='メールアドレスの形式をご確認ください。';return;}
-      var media=Array.prototype.map.call(form.querySelectorAll('input[name="media"]:checked'),function(c){return c.value;}).join('、');
-
-      submitBtn.disabled=true;submitBtn.textContent='送信中...';
-      var data=new FormData();
-      data.append(ENTRY.company,company);
-      data.append(ENTRY.name,name);
-      data.append(ENTRY.email,email);
-      data.append(ENTRY.message,message+(media?'\n\n興味のある媒体：'+media:'')+trail()+'\n\n---\nお問い合わせ元：'+SOURCE+(FROM?'（導線：'+FROM+'）':''));
-
-      fetch(FORM_ACTION,{method:'POST',mode:'no-cors',body:data})
-        .then(function(){
-          form.hidden=true;thanks.hidden=false;
-          ev('generate_lead',{form_location:'lp',from:FROM});
-          thanks.scrollIntoView({behavior:'smooth',block:'center'});
-        })
-        .catch(function(){
-          submitBtn.disabled=false;submitBtn.textContent='送信する';
-          errBox.textContent='送信に失敗しました。お手数ですが、時間をおいて再度お試しください。';
-        });
-    });
-  })();
-</script>
-<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="saiyomedia" data-mode="business" data-label="求人広告代理店LP"></script><!-- ab-chat:end -->
+<nav class="eg-bar" aria-label="相談">
+  <a class="eg-sec" href="/media/all/">記事を読む</a>
+  <a class="eg-pri" href="/service/ad/?from=top#entry" data-cta="sticky">無料で相談する</a>
+</nav>
+<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="saiyomedia" data-mode="business" data-label="採用メディア トップ"></script><!-- ab-chat:end -->
 </body>
 </html>

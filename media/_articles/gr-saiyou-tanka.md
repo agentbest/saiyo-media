@@ -12,7 +12,7 @@ slug: "gr-saiyou-tanka"
 related: ["gr-heiyou-shoukai", "gr-vs-shoukai", "gr-daikou-donyuu", "gr-daikou-erabikata"]
 sources:
   - name: "Green運用代行の料金（株式会社エージェントベスト）"
-    url: "https://green.agent-best.net/#price"
+    url: "https://saiyo-media.agent-best.net/service/green/#price"
 ---
 
 IT職の採用にかかる費用を、経営層に説明しなければならない。そのときに使われるのが「1名あたりの採用単価」です。ところが、何を費用に含めるかによって、同じ採用でも単価は大きく変わります。**採用単価を比べるときは、外部への支払いだけでなく、社内の時間と、採用人数の見込みを含めて組み立てることが大切です。そうしないと、媒体・運用代行・人材紹介の3つを並べたときに、見かけの単価だけで判断してしまいます。** この記事では、当社が媒体の運用代行と人材紹介の両方を行っている立場から、IT職の採用単価の考え方と、3つの手段の並べ方を整理します。

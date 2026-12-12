@@ -36,7 +36,7 @@ const PILLARS = [
 const PILLAR = Object.fromEntries(PILLARS.map(p => [p.key, p]));
 
 /* CTA。読者は採用企業だけ。窓口はLPの /#entry */
-const CTA = { href: '/#entry', label: '媒体選びを相談する',
+const CTA = { href: '/service/ad/#entry', label: '媒体選びを相談する',
   lead: 'どの媒体で採るか。そこから、一緒に',
   sub: 'エージェントベストは新卒・中途・インターンの求人媒体を扱う求人広告代理店です。媒体の比較からお申込み、運用まで伴走します。料金は各媒体の正規料金のままです。' };
 
@@ -107,7 +107,7 @@ const TRUST = ['相談無料', '営業のお電話はしません', '正規料�
 
 /* LPのフォームへの導線。from は問い合わせの文面に付いて、どのページから来たかが分かる */
 const entryHref = (from, media) =>
-  `/?from=${encodeURIComponent(from)}${media ? '&media=' + encodeURIComponent(media) : ''}#entry`;
+  `/service/ad/?from=${encodeURIComponent(from)}${media ? '&media=' + encodeURIComponent(media) : ''}#entry`;
 
 /* アイキャッチ（tools/eyecatch/render.js が images/media/<slug>.jpg に作る）。無い記事は画像なしで出す */
 const IMG_DIR = path.join(DIR, 'images', 'media');
@@ -249,7 +249,7 @@ function mdToHtml(src) {
 /* ---------- ページの外枠 ---------- */
 const BRAND = `<a class="brand" href="/" aria-label="株式会社エージェントベスト">
       <img class="brand-logo" src="/logo.png" alt="株式会社エージェントベスト" width="508" height="120">
-      <span class="brand-sub">求人広告代理店</span>
+      <span class="brand-sub">採用メディア</span>
     </a>`;
 
 function head(o) {
@@ -293,9 +293,9 @@ ${o.jsonld ? `<script type="application/ld+json">${JSON.stringify(o.jsonld)}</sc
   <div class="wrap nav-in">
     ${BRAND}
     <nav class="nav-links">
-      <a href="/media/">記事</a>
-      <a href="/#media">取り扱い媒体</a>
-      <a href="/#price">料金</a>
+      <a href="/">記事トップ</a>
+      <a href="/media/all/">記事一覧</a>
+      <a href="/#service">サービス</a>
     </nav>
     <a class="btn btn-primary cta-mini" href="${escAttr(o.navCta || entryHref('media-nav'))}" data-cta="nav">無料相談</a>
   </div>
@@ -311,8 +311,9 @@ function foot() {
         <div style="margin-top:6px">求人広告代理店（新卒・中途・インターン）</div>
       </div>
       <div class="foot-links">
-        <a href="/">求人広告代理店について</a>
-        <a href="/media/">記事トップ</a>
+        <a href="/">記事トップ</a>
+        <a href="/service/">サービス一覧</a>
+        <a href="/service/ad/">求人広告代理店について</a>
         <a href="/media/all/">記事一覧</a>
         ${PILLARS.map(p => `<a href="/media/${p.key}/">${esc(p.name)}</a>`).join('\n        ')}
         <a href="${escAttr(entryHref('media-footer'))}" data-cta="footer">お問い合わせ</a>
@@ -320,7 +321,7 @@ function foot() {
       </div>
     </div>
     <div class="foot-copy">掲載の媒体名は各社の商標またはサービス名です。当社は求人広告代理店であり、各サービスの運営者ではありません。<br>運営：株式会社エージェントベスト（有料職業紹介事業 許可番号 13-ユ-316964）</div>
-  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://infra.agent-best.net/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://saiyo-media.agent-best.net/service/scout/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://saiyo-media.agent-best.net/service/green/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://saiyo-media.agent-best.net/service/infra/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://eraberusaiyodaiko.com/" target="_blank" rel="noopener">採用代行の担当者を選ぶ「エラベル」</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
 </footer>
 <!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="saiyomedia" data-mode="business" data-label="求人広告代理店LP"></script><!-- ab-chat:end -->
 </body>
@@ -338,11 +339,11 @@ function crumbs(items, wide) {
  * 判定は 記事の中身（slug・タグ）→ 柱 の順。インターン→Infra、エンジニア/Green→Green運用代行、OfferBox→OfferBox運用代行、
  * スカウト系→スカウト代行、媒体比較・採用ノウハウ→コーポレートの採用ご担当者さまページ（人材紹介も含む一覧）。 */
 const SERVICES = {
-  infra:    { name: '長期インターン採用（Infra）', note: '月額5万円〜／デポジットプラン1名9万円〜', href: 'https://infra.agent-best.net/' },
-  green:    { name: 'Green運用代行', note: '成功報酬・入社時1名50万円', href: 'https://green.agent-best.net/' },
+  infra:    { name: '長期インターン採用（Infra）', note: '月額5万円〜／デポジットプラン1名9万円〜', href: '/service/infra/' },
+  green:    { name: 'Green運用代行', note: '成功報酬・入社時1名50万円', href: '/service/green/' },
   offerbox: { name: 'OfferBox運用代行', note: '入社承諾時のみ20万円の完全成果報酬', href: 'https://offerboxapp.com/' },
   wantedly: { name: 'Wantedly販売代理店', note: '採用課題の相談から申込・運用代行まで', href: '/wantedly/' },
-  scout:    { name: 'スカウト代行', note: '月額0円のプランから', href: 'https://scout.agent-best.net/' },
+  scout:    { name: 'スカウト代行', note: '月額0円のプランから', href: '/service/scout/' },
   business: { name: '採用ご担当者さま向けサービス一覧', note: '人材紹介・採用代行・求人広告代理店', href: 'https://www.agent-best.net/business/' },
 };
 function serviceFor(a) {
@@ -1434,7 +1435,7 @@ function main() {
   fs.writeFileSync(path.join(DIR, 'tools', 'eyecatch', 'og-specs.json'),
     JSON.stringify(OG_SPECS.filter(x => !seenOg.has(x.name) && seenOg.add(x.name)), null, 1), 'utf8');
 
-  const urls = ['/', '/wantedly/', '/media/', '/media/all/'].concat(PILLARS.map(p => `/media/all/${p.key}/`)).concat(['/media/tag/']).concat([...LIVE_TAGS.keys()].map(tagUrl)).concat(PILLARS.map(p => `/media/${p.key}/`)).concat(all.map(a => `/media/${a.slug}/`));
+  const urls = ['/', '/service/', '/service/ad/', '/service/scout/', '/service/green/', '/service/infra/', '/wantedly/', '/media/', '/media/all/'].concat(PILLARS.map(p => `/media/all/${p.key}/`)).concat(['/media/tag/']).concat([...LIVE_TAGS.keys()].map(tagUrl)).concat(PILLARS.map(p => `/media/${p.key}/`)).concat(all.map(a => `/media/${a.slug}/`));
   fs.writeFileSync(path.join(DIR, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
     + urls.map(u => {
@@ -1446,6 +1447,8 @@ function main() {
   fs.writeFileSync(path.join(DIR, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`, 'utf8');
   console.log(`media/ に ${all.length}記事 ＋ ハブ${PILLARS.length}本 ＋ トップを書き出しました`);
   console.log(`sitemap.xml: ${urls.length}URL`);
+  /* 記事トップ（/）とサービス一覧（/service/）。2026-12-12〜 LP は /service/ad/ へ移した（build-top.js） */
+  require('./build-top').buildTop(DIR, { all, byPillar, PILLARS, PILLAR, image: topImg() });
 }
 
 main();

@@ -1,4 +1,13 @@
-# saiyo-media — 求人広告代理店LP（採用企業向け・B2B）
+# saiyo-media — 採用メディア（記事トップ）＋採用ご担当者さま向けサービスLP（B2B）
+
+## ⚠ 2026-12-12 構成を変更（ハチワレさん「記事サイトがトップ、下位にLP」「トップは営業転職 Career の形式」「各LPは0ベースで見た目を作り直す」「プロフィールは不要」）
+- `/` ＝ 記事トップ（`build-top.js`。`build-media.js` の最後から呼ぶ）。形式は www.eigyotenshoku.com/career-media/ と同じ
+- `/service/` 一覧・`/service/ad/`（求人広告代理店。旧 `/`）・`/service/scout/`・`/service/green/`・`/service/infra/`（旧 scout/green/infra.agent-best.net は各リポジトリで転送ページ）・`/wantedly/`（URLそのまま）
+- 見た目は `assets/b2b.css`（共通。offerboxapp.com に写し）と `assets/partials.html`（共通ヘッダー・フッター）。方針は `assets/B2B-DESIGN.md`
+- 記事からLPへの導線（entryHref・CTA）は `/service/ad/?from=…#entry`
+- **12/12 判明：旧LPの多く（求人広告代理店・スカウト・Infra・OfferBox）で、運営会社セクションの id="company" が会社名の入力欄より前にあり、送信JSがセクションを読んでエラー＝問い合わせが送れていなかった**（8/11〜）。新ページは運営会社の id を corp にした。**id="company" は入力欄だけに使う**
+- 以下は 12/12 より前の記述（LP＝トップだった頃）。URL は上の表に読み替える
+
 
 - 公開予定URL: https://saiyo-media.agent-best.net/ （GitHub Pages、`.nojekyll` ＋ `CNAME`）※ドメインは公開前に要確認
 - サービス: **求人広告代理店**（2026-09-30に3媒体の販売パートナーLPから転換。松岡さん「3媒体に絞りたいわけではない」）。新卒＝マイナビ2028・OfferBox・ワンキャリア・チアキャリア／中途＝doda・マイナビ転職・type・Wantedly／長期インターン＝Infra。他にも取り扱いあり（媒体を足すときは index.html の NEWGRAD/MID/INTERN 相当のカードと目的別表・フォームの選択肢・フッターの商標表記を直す）。媒体の事実は saiyo-media-gen/data/baitai-list.md

@@ -12,7 +12,7 @@ slug: "gr-dx"
 related: ["gr-adtech", "gr-ai", "gr-consulting", "gr-ec"]
 sources:
   - name: "Green運用代行の料金（株式会社エージェントベスト）"
-    url: "https://green.agent-best.net/#price"
+    url: "https://saiyo-media.agent-best.net/service/green/#price"
   - name: "Green（IT/Web業界の転職サイト／株式会社アトラエ）"
     url: "https://www.green-japan.com/"
   - name: "Green 企業向けヘルプ「「気になる」と「スカウト」の違い」"

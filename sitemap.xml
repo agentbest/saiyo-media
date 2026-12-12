@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://saiyo-media.agent-best.net/</loc></url>
+  <url><loc>https://saiyo-media.agent-best.net/service/</loc></url>
+  <url><loc>https://saiyo-media.agent-best.net/service/ad/</loc></url>
+  <url><loc>https://saiyo-media.agent-best.net/service/scout/</loc></url>
+  <url><loc>https://saiyo-media.agent-best.net/service/green/</loc></url>
+  <url><loc>https://saiyo-media.agent-best.net/service/infra/</loc></url>
   <url><loc>https://saiyo-media.agent-best.net/wantedly/</loc></url>
   <url><loc>https://saiyo-media.agent-best.net/media/</loc></url>
   <url><loc>https://saiyo-media.agent-best.net/media/all/</loc></url>
