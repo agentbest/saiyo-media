@@ -9,7 +9,7 @@ tags: ["ドライバー", "物流", "求人広告", "中途採用", "倉庫"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-logistics"
-related: ["ct-job-logistics-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-logistics-oubo", "ct-ind-logistics", "ct-job-accounting", "ct-job-accounting-oubo"]
 ---
 
 トラックの運転を仕事にしてきた人は、求人を見て「で、何を積むのか」と考えます。同じ車でも、飲料の箱を手で積むのか、パレットごとリフトで載せるのかで、体の疲れ方が違うからです。**結論から言うと、物流・ドライバーの原稿は、車、荷物、距離、積み降ろしの四つを冒頭でそろえることが土台になります。** 給与はその仕事の中身とセットで読まれます。運送会社、自社便を持つメーカーや卸、倉庫会社の採用担当者に向けて、欄ごとに書き方を見ていきます。

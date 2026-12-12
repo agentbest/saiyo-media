@@ -9,7 +9,7 @@ tags: ["施工管理", "求人広告", "中途採用", "建設", "原稿作成"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-construction"
-related: ["ct-job-construction-oubo", "ct-job-engineer-be", "ct-job-engineer-fe", "ct-job-accounting"]
+related: ["ct-job-construction-oubo", "ct-job-engineer-be", "ct-job-engineer-fe", "ct-ind-construction"]
 ---
 
 施工管理の経験者は、求人広告を読みながら、頭の中で「明日からの現場」を組み立てています。何を建てるのか、どこへ通うのか、所長は誰か。**結論から言うと、施工管理の原稿で先に伝えたいのは、工事の種類、任せる立場、現場への通い方の三つです。** ここが抜けると、待遇が良くても判断の材料が足りません。この記事では、総合建設会社、専門工事会社、リフォーム会社などの採用担当者に向けて、原稿の各欄に何を書くかを順に説明します。
