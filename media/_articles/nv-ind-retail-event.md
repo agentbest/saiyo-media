@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "小売", "EC"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-retail-event"
-related: ["nv-ind-retail", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-retail", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 「あ、このお店知ってます」。小売のブースでは、うれしいことに学生のほうから声をかけてもらえます。ところが、その先が続きません。好きな商品の話で盛り上がり、資料を渡して別れると、学生の中にはお客としての好印象だけが残ります。**小売・ECの合同説明会で目指すのは、客の目から売り手の目へ、立つ場所を一度入れ替えてもらうことです。そのために、小さな棚を一段だけ持っていきます。** 文具や食器を扱う雑貨店のチェーンで、自社の通販サイトも運営する会社を例に説明します。

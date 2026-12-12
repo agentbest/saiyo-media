@@ -9,7 +9,7 @@ tags: ["新卒採用", "Web業界", "アプリ開発", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-web"
-related: ["nv-ind-web-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-web-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 作ったものを、学生がその場で自分の携帯から開ける。Web・アプリ開発の会社には、ほかの業界がうらやむ強みがあります。ところが、開いた学生の感想が「きれいなサイトですね」で終わると、採用にはつながりません。**Web・アプリ開発の新卒採用では、作品を見せたあとに「誰がどこを作り、新人はどの作業から加わるのか」を続けて書くことが、応募を考える材料になります。** この記事では、旅館やホテルのサイトを受託で作りながら、自社で銭湯を探すアプリも運営している会社を例にします。

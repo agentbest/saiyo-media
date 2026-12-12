@@ -9,7 +9,7 @@ tags: ["新卒採用", "コンサルティング", "就職サイト", "採用ペ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-consulting"
-related: ["nv-ind-consulting-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-consulting-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 コンサルティングは、志望する学生が多い一方で、入社一年目の一日を説明できる学生が少ない仕事です。「成長できそう」「いろいろな業界に関われそう」という期待は集まります。けれども、議事録を三度直した話や、倉庫で荷物の数を数えた話は、会社の側から出さないと届きません。**就職サイトで先に見せるのは、経営者に提案する姿より、新人が一週間で手を動かしたものです。** ここでは、地方の旅館やバス会社の立て直しを手伝う中堅のコンサルティング会社を想定して、ページの中身を決めていきます。

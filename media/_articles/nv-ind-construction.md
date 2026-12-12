@@ -9,7 +9,7 @@ tags: ["新卒採用", "建設", "不動産", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-construction"
-related: ["nv-ind-construction-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-construction-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 駅前に立つ五階建ての賃貸マンション。学生がその前を毎日通っていても、土地を探した人、足場の上で鉄筋を数えた人、入居者の鍵の相談に応じている人の存在には気づきません。建設と不動産は一つの業界名でくくられますが、仕事の時期も相手もまるで違います。**就職サイトでは、一つの建物の一生を横に並べ、自社がそのどこを担っているかを示すと、ばらばらに見えた職種が一本につながります。** 中規模のマンションを建て、管理まで請け負う地域の会社を想定して、書く内容を決めていきます。

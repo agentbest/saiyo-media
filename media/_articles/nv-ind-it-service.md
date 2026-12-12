@@ -9,7 +9,7 @@ tags: ["新卒採用", "SIer", "ITサービス", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-it-service"
-related: ["nv-ind-it-service-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-it-service-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 「幅広い業界のお客様に、最適なITソリューションを提供しています」。就職サイトでこの紹介文を三社続けて読んだ学生は、会社の名前を入れ替えても気づかないでしょう。**ITサービス・SIerの新卒採用で見せたいのは、どの仕事を、どの立場で、どこまで受け持つ会社なのかという三つです。** この記事では、路線バスの会社に向けて、運転士の勤務と車両の割り当てを組む仕組みを作っている会社を例に、学生に違いが伝わる見せ方を説明します。

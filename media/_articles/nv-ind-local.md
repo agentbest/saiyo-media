@@ -9,7 +9,7 @@ tags: ["新卒採用", "地方企業", "中小企業", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-local"
-related: ["nv-ind-local-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-local-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 総務と経理を兼ねる担当者が、就職サイトの入力画面の前で手を止めている。「先輩社員の声」の欄に書ける若手がいない。いちばん若い社員でも、入社から十年以上たっている。地方の中小企業が新卒採用を始めると、こうした空欄に何度もぶつかります。**埋めにくい欄を無理に埋めるより、「久しぶりの新人を、誰がどう迎えるのか」を一本の柱にして書くほうが、小さな会社の原稿は信用されます。** 学校や旅館に納める木の建具をつくる、山あいの町の会社を例に進めます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "SaaS", "合同説明会", "ブース"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-saas-event"
-related: ["nv-ind-saas", "nv-ind-advertising-event", "nv-ind-consulting-event", "nv-ind-education-event"]
+related: ["nv-ind-saas", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-consulting-event"]
 ---
 
 ブースの大きな画面に管理画面を映し、機能を順番に説明する。SaaSの会社が合同説明会でやりがちな進め方ですが、学生は企業向けの画面を見ても、どこがすごいのか判断できません。**SaaSの合同説明会では、製品を入れる前に現場で使われていた紙や道具を先に見せ、何が面倒だったのかを分かってもらってから画面に移ると話が通じます。** ビルの清掃会社に向けて、作業の報告をまとめるクラウドを作る会社を例に、当日の流れを組み立てます。

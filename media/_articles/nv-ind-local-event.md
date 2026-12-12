@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "中小企業", "地方採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-local-event"
-related: ["nv-ind-local", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-local", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 商工会議所が開く合同説明会に行ってみると、左右のブースは同じ会合で顔を合わせる社長ばかり。学生の席より、社長どうしの立ち話のほうがにぎわっている。地方の中小企業の出展で、笑い話のように語られる光景です。**この会場で学生に向けて準備したいのは、大がかりな資料ではなく、「この町の誰の暮らしを、どう支えている会社か」を社長と現場の二人で話せるようにしておくことです。** 灯油の配達と給湯器の修理を手がける、家族経営に近い会社を例に考えます。

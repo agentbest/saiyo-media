@@ -9,7 +9,7 @@ tags: ["合同説明会", "人材サービス", "新卒採用", "人材紹介"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-hr-event"
-related: ["nv-ind-hr", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-hr", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 「履歴書の書き方を教えてもらえますか」。人材サービスの会社がブースを開くと、こう言って座る学生がいます。会場の隅には主催者の相談コーナーもあり、見分けが付かないのです。業界の名前が、そのまま誤解のもとになっています。**人材サービスの会社が合同説明会に出るときは、仕事を紹介する場ではなく、一緒に働く社員を募る場であることを、掲示と最初の言葉で示すことから始めます。** 求人広告の制作と採用の代行を営む会社を例に、誤解を解いたあと何を見せ、どう次につなぐかを順に考えます。

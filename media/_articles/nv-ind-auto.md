@@ -9,7 +9,7 @@ tags: ["新卒採用", "自動車業界", "モビリティ", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-auto"
-related: ["nv-ind-auto-event", "nv-ind-advertising", "nv-ind-care", "nv-ind-construction"]
+related: ["nv-ind-auto-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-care"]
 ---
 
 車に関わる会社のページを学生が開くとき、頭に浮かんでいるのは街を走る完成車とそのエンブレムです。ところが募集しているのは、座席の骨組みをつくる会社や、販売店、配送車の運行を支えるソフトの会社だったりします。**自動車・モビリティの新卒採用でページの最初に置きたいのは、「車のどこを受け持ち、それで乗る人の何が変わるのか」という説明です。** 座席の骨組みを設計・生産する部品会社を例に、就職サイトでの見せ方を組み立てます。

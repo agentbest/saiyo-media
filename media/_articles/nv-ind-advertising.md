@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "広告業界", "マーケティング
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-advertising"
-related: ["nv-ind-advertising-event", "nv-ind-education", "nv-ind-energy", "nv-ind-media"]
+related: ["nv-ind-advertising-event", "nv-ind-agri", "nv-ind-education", "nv-ind-energy"]
 ---
 
 電車の中吊り、動画の合間、検索結果のいちばん上。学生は毎日たくさんの広告を見ていますが、それを作った会社の名前はほとんど知りません。就職サイトで広告会社を探すときも、頭にあるのは「テレビCMを作る仕事」という大きな絵です。**広告・マーケティングの新卒採用では、完成した広告を並べるより、一つの広告ができるまでに自社の誰が何を受け渡しているかを見せるほうが、応募する人の像が定まります。** この記事では、就職サイトの企業ページと募集の欄に、その受け渡しをどう落とし込むかを順に書きます。

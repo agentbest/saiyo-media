@@ -9,7 +9,7 @@ tags: ["合同説明会", "介護", "福祉", "新卒採用", "障害福祉"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-care-event"
-related: ["nv-ind-care", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-construction-event"]
+related: ["nv-ind-care", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 「福祉に興味はありますか」と声をかけると、学生の多くは困った顔で会釈して通り過ぎます。興味がないわけではありません。はいと言えば重い話が始まりそうで、いいえと言えば冷たい人に見えそうだからです。**介護・福祉のブースでは、関心を問う代わりに、柄の曲がったスプーンのような道具を一つ渡し、「これは何のための形だと思いますか」と始めるのが近道です。** この記事では、障害のある人の就労支援の事業所とグループホームを営む法人を例に、当日の話し方を組み立てます。

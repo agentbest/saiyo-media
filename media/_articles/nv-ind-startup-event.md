@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "スタートアップ", "ブース運
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-startup-event"
-related: ["nv-ind-startup", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-startup", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 右隣は誰もが知るメーカーで、左隣は全国に支店のある銀行。その間に、聞いたことのない社名の小さな机が一つ。スタートアップが合同説明会に出ると、こうした並びになることがあります。**立派に見せようとするほど差は目立ちます。むしろ「まだできていないこと」を机に広げ、学生に考えてもらう場にするほうが、足を止めた人の記憶に残ります。** 規格外の野菜を乾燥スープに変えて届ける会社が出展する場合を例に、準備と当日の話し方を見ていきます。

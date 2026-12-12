@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "ゲーム業界", "エンタメ"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-game-event"
-related: ["nv-ind-game", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-game", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 ライブの映像を流したとたん、ブースの前に人垣ができる。ところが映像が終わると、ほとんどの学生が満足そうに離れていく。ゲーム・エンタメの会社が合同説明会で味わいやすい光景です。**この業界の出展で考えたいのは、人の集め方よりも、「見て楽しい」から「働くことを考える」へ学生の気持ちを切り替える仕掛けです。** 音楽ライブや舞台の制作を請け負う会社を例に、会場での進め方をまとめます。

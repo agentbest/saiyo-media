@@ -9,7 +9,7 @@ tags: ["合同説明会", "新卒採用", "出版", "メディア", "ブース"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-media-event"
-related: ["nv-ind-media", "nv-ind-advertising-event", "nv-ind-consulting-event", "nv-ind-education-event"]
+related: ["nv-ind-media", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-consulting-event"]
 ---
 
 見本誌を積んだ机に学生が集まり、ぱらぱらとめくって、一冊もらって去っていく。出版社や新聞社のブースでは、人が絶えないのに誰とも話していない、という状態が起こります。**メディア・出版の合同説明会では、作品を配る場にせず、学生に小さな編集をしてもらい、そこから「読者に届けるまで」の仕事へ話を広げることが伝え方の軸になります。** この記事では、見本誌の扱い、題材、職種の話し方、答えにくい話題への備えを順に書きます。

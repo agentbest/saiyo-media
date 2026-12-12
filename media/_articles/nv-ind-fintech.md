@@ -9,7 +9,7 @@ tags: ["新卒採用", "金融", "フィンテック", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-fintech"
-related: ["nv-ind-fintech-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-fintech-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 「金融に興味があります」と話す学生の頭にあるのは、銀行の窓口、証券会社の営業、保険の相談カウンターです。飲食店の決済端末の裏側や、会社どうしの支払いを肩代わりする仕組みは、その中に入っていません。**金融・フィンテックの会社が就職サイトで最初に見せたいのは、理念でも技術でもなく「誰のお金が、どこからどこへ動き、その途中で自社が何をしているか」です。** ここでは、個人経営の店に決済端末と売上の入金サービスを届ける会社を例に、ページの組み立て方を見ていきます。

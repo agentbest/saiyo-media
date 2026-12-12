@@ -9,7 +9,7 @@ tags: ["新卒採用", "スタートアップ", "新卒一期生", "就職サイ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-startup"
-related: ["nv-ind-startup-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-startup-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 「新卒の一期生を募集します」。この言葉に胸を躍らせる学生がいる一方で、同じ言葉に「教えてくれる先輩はいないのか」と身構える学生もいます。**スタートアップが就職サイトで最初に片づけたいのは、夢の大きさよりも、「経験者ではなく新卒を採る理由」と「入社した人を育てる人の名前」です。** この二つが空欄のままだと、熱のある文章ほど不安を呼びます。介護施設の送迎の道順を組むサービスを開発する、社員二十人ほどの会社を例に考えます。

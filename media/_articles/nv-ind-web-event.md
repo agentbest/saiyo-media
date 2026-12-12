@@ -9,7 +9,7 @@ tags: ["新卒採用", "アプリ開発", "合同説明会", "Web業界"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-web-event"
-related: ["nv-ind-web", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-web", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 「このアプリ、使ったことあります」。Web・アプリ開発の会社のブースでは、そんな一言から会話が始まることがあります。うれしくなって機能の説明を続けると、学生は利用者のまま帰ってしまいます。**Web・アプリ開発の合同説明会で目指したいのは、使う側だった学生に、作る側の迷いを一度だけ体験してもらうことです。** 地域の子どもの習い事を探すアプリを運営する会社を例に、ブースの中身と会話の運び方を紹介します。

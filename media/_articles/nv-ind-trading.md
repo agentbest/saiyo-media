@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "専門商社", "企業ページ", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-trading"
-related: ["nv-ind-trading-event", "nv-ind-advertising", "nv-ind-education", "nv-ind-energy"]
+related: ["nv-ind-trading-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-education"]
 ---
 
 学生が就職サイトの絞り込みで「商社」を選ぶと、資源や海外の大きな事業を手がける会社と、ねじや塗料や冷凍の魚を扱う会社が、同じ一覧に並びます。知っている社名だけが開かれ、残りは素通りされる。専門商社の採用担当者には見慣れた光景です。**商社の新卒採用では、就職サイトに取扱品目を広く並べるより、学生が触れたことのある品を一つ選び、その品が届くまでに自社がいないと何が困るかを書くほうが、会社の存在が伝わります。** この記事では、専門商社を主な読み手として、企業ページの組み立てを説明します。

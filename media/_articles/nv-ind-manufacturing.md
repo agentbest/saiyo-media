@@ -9,7 +9,7 @@ tags: ["新卒採用", "製造業", "就職サイト", "メーカー"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-manufacturing"
-related: ["nv-ind-manufacturing-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-manufacturing-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 製造業の採用ページには、製品の写真が大きく載ります。銀色に光るポンプ、精密な歯車、整然とした組立ライン。社員には誇らしい一枚でも、学生の目には「大きな機械」としか映らないことがあります。**就職サイトで見せたいのは製品の立派さではなく、その製品のどこに、どの職種の人が関わったかです。** 田んぼやビルの屋上に水を送るポンプを作る、地方の機械メーカーを例に、見せ方を順に考えます。

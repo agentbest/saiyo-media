@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "金融", "フィンテック"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-fintech-event"
-related: ["nv-ind-fintech", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-fintech", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 合同説明会の会場で、金融・フィンテックの会社は不利な場所から始まります。隣が食品メーカーなら商品が机に並び、向かいが銀行なら看板だけで人が足を止めます。自社にあるのは、目に見えない取引の仕組みだけです。**そこで役に立つのが、学生自身が払ったことのあるお金です。スポーツジムの会費や部屋の家賃が引き落とされる裏側から話せば、説明は急に身近になります。** この記事では、会費や家賃の集金を事業者に代わって行う会社が出展する場合を例に、当日の進め方をまとめます。

@@ -9,7 +9,7 @@ tags: ["合同説明会", "飲食", "新卒採用", "ブース"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-food-event"
-related: ["nv-ind-food", "nv-ind-advertising-event", "nv-ind-consulting-event", "nv-ind-education-event"]
+related: ["nv-ind-food", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-consulting-event"]
 ---
 
 湯気も香りも、会場には持って行けません。飲食の会社が合同説明会に出ると、いちばん自慢できるものを置いてくることになります。のれんや料理の写真で飾っても、学生の目には「食事をする店」と映るだけです。**飲食のブースでは、味を伝えることをあきらめ、「明日は何人分を仕込むか」のような店の判断を学生と一緒に考えると、働く姿が伝わります。** この記事では、焼き鳥の居酒屋と持ち帰りの惣菜店を営む会社が出展する場合を例に、机の上の準備から会の後の案内までを説明します。

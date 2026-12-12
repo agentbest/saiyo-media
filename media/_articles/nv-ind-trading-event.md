@@ -9,7 +9,7 @@ tags: ["合同説明会", "新卒採用", "専門商社", "ブース", "営業�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-trading-event"
-related: ["nv-ind-trading", "nv-ind-advertising-event", "nv-ind-consulting-event", "nv-ind-education-event"]
+related: ["nv-ind-trading", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-consulting-event"]
 ---
 
 商社のブースで困るのは、見せる物がないことではなく、見せる物が多すぎることです。扱う品は何千とあり、拠点は各地にあり、取引先の業種も広い。全部を紹介しようとすると、何をしている会社なのかがかえって分からなくなります。**商社の合同説明会では、持ち込む品を一つに絞り、その品をめぐる「間に合わない」という相談を学生と一緒に解いてみるのが、仕事を伝える近道になります。** この記事では、専門商社がブースで使う品の選び方、相談の題材の作り方、比べられたときの話し方を整理します。

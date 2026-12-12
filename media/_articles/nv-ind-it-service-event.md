@@ -9,7 +9,7 @@ tags: ["新卒採用", "SIer", "合同説明会", "ITサービス"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-it-service-event"
-related: ["nv-ind-it-service", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-it-service", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 右隣もITサービス、向かいもシステム開発。合同説明会のIT業界の区画では、学生が三つ目のブースを出る頃には、どこで何を聞いたか混ざっています。**ITサービス・SIerが合同説明会で覚えてもらうには、会社の違いを言葉で説明するより、自社の案件から小さな問題を一つ出し、一緒に解いてもらうのが効きます。** ここでは、学校給食の献立づくりと食材の発注を支える仕組みを手がける会社を例に、ブースの中身を決めていきます。

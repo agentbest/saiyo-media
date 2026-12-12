@@ -9,7 +9,7 @@ tags: ["合同説明会", "医療", "ヘルスケア", "新卒採用", "臨床�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-medical-event"
-related: ["nv-ind-medical", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-medical", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 健康診断で採った血液は、その日のうちにどこへ行くのか。聞かれて説明できる学生はあまりいません。診療所の多くは、検査を専門の会社に任せています。医療は身近なのに、裏側の仕事は知られていない。合同説明会で話すべきことは、この差の中にあります。**医療・ヘルスケアのブースでは、誰もが受けたことのある健診や診察を出発点にし、そこから自社の仕事へたどると、専攻を問わず話が通じます。** ここでは、診療所から血液などの検体を預かって調べる検査会社を例に、当日の伝え方をまとめます。

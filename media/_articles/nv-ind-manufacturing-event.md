@@ -9,7 +9,7 @@ tags: ["新卒採用", "製造業", "合同説明会", "工場見学"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-manufacturing-event"
-related: ["nv-ind-manufacturing", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-manufacturing", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 工場は会場に持ち込めません。機械の響きも、ゴムの焼ける匂いも、出荷前の慌ただしさもないところで、白い机を挟んで説明することになります。それでも製造業には、ほかの業界にない強みがあります。手のひらに載る本物があることです。**合同説明会では、良品と不良品を並べて「どちらが出荷できないと思いますか」と尋ねるところから始めると、仕事の中身が一気に見えてきます。** 水道の蛇口や炊飯器に使われるゴムのパッキンを作る会社を例に、準備から見学への誘い方まで説明します。

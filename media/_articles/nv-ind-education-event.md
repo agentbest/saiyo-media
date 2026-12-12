@@ -9,7 +9,7 @@ tags: ["合同説明会", "新卒採用", "教育業界", "学習塾", "ブー�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-education-event"
-related: ["nv-ind-education", "nv-ind-advertising-event", "nv-ind-consulting-event", "nv-ind-energy-event"]
+related: ["nv-ind-education", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-consulting-event"]
 ---
 
 教える仕事の人は、人前で話すのが上手です。それが合同説明会では裏目に出ることがあります。よどみなく理念と実績を語り、学生は授業を受けるようにうなずき、質問のないまま席を立つ。**教育の合同説明会では、上手に教えるのをやめて、生徒や保護者とのよくある出来事を学生に考えてもらうほうが、自社の仕事の幅が伝わります。** この記事では、塾や学校法人、教材の会社がブースで使える題材と、教員を目指す学生との向き合い方を説明します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "教育業界", "学習塾", "企業�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-education"
-related: ["nv-ind-education-event", "nv-ind-advertising", "nv-ind-energy", "nv-ind-media"]
+related: ["nv-ind-education-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-energy"]
 ---
 
 教員免許を取るつもりで大学に入り、途中で迷い始めた。塾のアルバイトが楽しくて、仕事にしてもよいのか考えている。教育の会社のページを開く学生には、こうした揺れを抱えた人が少なくありません。**教育の新卒採用では、就職サイトで理念を語る前に、「学校の先生とどこが同じで、どこが違うのか」と「授業のない時間に何をしているのか」を書くことが、迷っている学生への最初の手がかりになります。** この記事では、塾、学校法人、教材や研修の会社を例に、企業ページの中身を整理します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "建設", "不動産"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-construction-event"
-related: ["nv-ind-construction", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-construction", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 完成した建物の写真を何枚並べても、学生の足はなかなか止まりません。きれいな外観は、住宅のちらしで見慣れているからです。目を引くのは、その手前の姿です。壁を剥がした天井裏、配管がむき出しの床、仮の階段。**建設・不動産の合同説明会では、工事中と完成後の同じ場所を見比べてもらい、「隠れて見えなくなった仕事」を話の中心に置くと、写真が会話に変わります。** 古いビルを直して貸し出す、改修と賃貸管理の会社を例に、当日の組み立てを紹介します。

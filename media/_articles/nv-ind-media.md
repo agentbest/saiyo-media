@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "出版", "メディア", "企業ペ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-media"
-related: ["nv-ind-media-event", "nv-ind-advertising", "nv-ind-education", "nv-ind-energy"]
+related: ["nv-ind-media-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-education"]
 ---
 
 「小学生のころから御社の雑誌を読んでいました」。出版社の採用担当者なら、何度も目にしてきた書き出しです。愛読者からの応募はありがたいものですが、読む側の好きと、作って届ける側の仕事は別のものです。**メディア・出版の新卒採用では、就職サイトで作品への共感を集めるより、読者に届くまでの工程と、編集以外の仕事の面白さを先に見せることで、入社後のずれが小さくなります。** この記事では、愛読者が多い会社と、名前を知られていない会社の両方を念頭に、企業ページの作り方を書きます。

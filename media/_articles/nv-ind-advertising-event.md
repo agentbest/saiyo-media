@@ -9,7 +9,7 @@ tags: ["合同説明会", "新卒採用", "広告業界", "マーケティング
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-advertising-event"
-related: ["nv-ind-advertising", "nv-ind-consulting-event", "nv-ind-education-event", "nv-ind-energy-event"]
+related: ["nv-ind-advertising", "nv-ind-agri-event", "nv-ind-consulting-event", "nv-ind-education-event"]
 ---
 
 「このCM、見たことありますか」。広告会社のブースでよく聞く切り出しです。うなずいてはもらえますが、そこから先は会社側が話し続けることになりがちです。**広告・マーケティングの会社が合同説明会で伝えるなら、有名な広告の紹介より、学生に二つの広告案を見比べてもらい、選んだ理由を話してもらう時間を作るほうが、仕事の中身が残ります。** この記事では、その題材の作り方、立つ社員の組み合わせ、聞かれやすいことへの返し方を、会場の流れに沿って説明します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "SaaS", "就職サイト", "IT業界"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-saas"
-related: ["nv-ind-saas-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-saas-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 学生は、毎日のようにクラウドのサービスを使っています。大学の履修登録も、アルバイト先のシフト表もそうです。それなのに「SaaS企業です」と書かれた途端、自分とは縁のない難しい業界に見えてしまいます。**SaaSの新卒採用では、業界の説明から始めず、製品を使う人の一日がどう変わったかを先に見せると、就職サイトで足を止めてもらいやすくなります。** ここでは、学習塾の出欠と月謝をまとめて管理するクラウドを作る会社を例に、見せ方を考えます。

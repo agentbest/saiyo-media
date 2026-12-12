@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "コンサルティング", "ブース
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-consulting-event"
-related: ["nv-ind-consulting", "nv-ind-advertising-event", "nv-ind-education-event", "nv-ind-energy-event"]
+related: ["nv-ind-consulting", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-education-event"]
 ---
 
 コンサルティングのブースには、二種類の学生が来ます。業界研究を重ね、専門用語で質問をする人。そして「コンサルって、結局何をする仕事ですか」と小声で尋ねる人です。前者に合わせて話すと、後者は黙って帰ります。**両方に応じるには、会社の説明を短く切り上げ、身近な店の相談を一緒に考える時間を作るのが近道です。** 考える過程そのものが、この仕事の見本になるからです。以下では、小さな商店や町工場の業務改善を請け負う会社の出展を例にします。

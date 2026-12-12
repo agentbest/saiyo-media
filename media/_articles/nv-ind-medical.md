@@ -9,7 +9,7 @@ tags: ["新卒採用", "医療", "ヘルスケア", "就職サイト", "医療�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-medical"
-related: ["nv-ind-medical-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-medical-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 「医療系の学部ではないので、対象外だと思っていました」。医療機器の販売会社や病院の事務部門が学生と話すと、こうした声に出会います。医療という言葉から浮かぶのは医師や看護師で、その周りで働く人の姿は見えにくいのです。**医療・ヘルスケアの新卒採用では、仕事の魅力を語る前に、資格が要る仕事と要らない仕事を画面の上の方で分けて見せることが欠かせません。** この記事では、病院へ検査機器や処置用の用品を届ける販売会社を主な例に、就職サイトの原稿を考えます。

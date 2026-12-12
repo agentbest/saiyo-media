@@ -9,7 +9,7 @@ tags: ["合同説明会", "物流", "新卒採用", "国際物流", "倉庫見�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-logistics-event"
-related: ["nv-ind-logistics", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-logistics", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 段ボール箱は、会場のあちこちに転がっています。どの出展企業も、荷物をそれに詰めて送ってきたからです。物流の会社にとって、これほど都合のよい教材はありません。**物流のブースでは、荷札の付いた箱を一つ机に載せ、「この箱が届くまでに、誰が何を決めたと思いますか」と尋ねると、会社の説明を始めるより早く仕事の話に入れます。** 海外の工場から日用品を運び、港の倉庫を経て国内の店へ届ける会社を例に、当日の組み立てを説明します。

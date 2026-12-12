@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "自動車業界", "整備士採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-auto-event"
-related: ["nv-ind-auto", "nv-ind-advertising-event", "nv-ind-care-event", "nv-ind-construction-event"]
+related: ["nv-ind-auto", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-care-event"]
 ---
 
 「車は好きですか」。自動車・モビリティの会社のブースで、つい最初に出てしまう問いかけです。好きと言える学生は足を止めますが、免許も持っていない学生は、この質問で通り過ぎます。**合同説明会では、車そのものより「車に困った人を、どう助けているか」から話すと、会場の学生の多くが自分にも関わる話として聞けます。** ここでは、地域に販売と整備の店を持つ会社が出展する場合を例に、当日の準備をまとめます。

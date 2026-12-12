@@ -9,7 +9,7 @@ tags: ["新卒採用", "合同説明会", "ホテル", "観光業"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-hotel-event"
-related: ["nv-ind-hotel", "nv-ind-advertising-event", "nv-ind-auto-event", "nv-ind-care-event"]
+related: ["nv-ind-hotel", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-auto-event"]
 ---
 
 ホテルのブースの前で、学生が荷物を足元に置いたまま立って話を聞いている。それを見た別の学生は、「お客様にも、ああなのかな」と感じるかもしれません。**ホテル・観光の会社にとって合同説明会のブースは、説明の場であると同時に、接客の実物を見せる場です。迎え方、待たせ方、見送り方まで含めて準備すると、話す内容に説得力が出ます。** 海辺でホテルを営む会社が出展する場合を例に、当日の組み立てをまとめます。

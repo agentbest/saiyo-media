@@ -9,7 +9,7 @@ tags: ["合同説明会", "新卒採用", "エネルギー業界", "電力・ガ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-energy-event"
-related: ["nv-ind-energy", "nv-ind-advertising-event", "nv-ind-consulting-event", "nv-ind-education-event"]
+related: ["nv-ind-energy", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-consulting-event"]
 ---
 
 発電所は会場に持ってこられません。送電線も、地中のガス管も同じです。エネルギーの会社がブースで苦労するのは、仕事の現場が大きすぎるか、人の目に触れない場所にあるからです。そのため説明は「社会を支える」「未来をつくる」といった大きな言葉に寄っていきます。**エネルギーの合同説明会では、業界の未来を語る前に、学生が昨日使った電気やガスの話から始め、現場の小さな記録に触れてもらうほうが、働く姿が伝わります。** この記事では、会話の始め方から、環境についての質問、会のあとの現場見学まで、順を追って説明します。

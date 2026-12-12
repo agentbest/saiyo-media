@@ -9,7 +9,7 @@ tags: ["新卒採用", "小売", "EC", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-retail"
-related: ["nv-ind-retail-event", "nv-ind-advertising", "nv-ind-auto", "nv-ind-care"]
+related: ["nv-ind-retail-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-auto"]
 ---
 
 小売は、学生がいちばんよく知っている業界です。買い物をし、レジの前に並び、自分で店に立った経験のある人もいます。よく知っているからこそ、「品出しとレジの仕事でしょう」という見方が先に固まっています。**小売・ECの就職サイトでは、会社の規模や理念より前に、アルバイトの仕事と社員の仕事の違いを、ある一日の判断で示すのが有効です。** 総菜に力を入れる地域のスーパーが、店舗の社員とネット注文の担当を募集する場合で考えます。
