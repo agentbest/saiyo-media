@@ -388,6 +388,7 @@ function serviceFor(a) {
   if (['wantedly', 'hikaku', 'knowhow'].includes(a.pillar) && !has('新卒採用') &&
       (/(^|-)(engineer|backend|frontend|infra|sre|mobile|data|pdm|pm|designer|it|saas|web|tech|findy|bizreach|youtrust|doda|linkedin)(-|$)/.test(a.slug) || has('IT業界') || has('エンジニア')))
     return SERVICES.green;
+  if (/^ob-dk-norikae-/.test(a.slug)) return { name: 'OfferBox運用代行の乗り換えのご案内', note: '他社の運用代行からの乗り換えをご検討中の企業さまへ', href: 'https://offerboxapp.com/norikae/' };
   if (a.pillar === 'offerbox' || /(^|-)ob-|offerbox/.test(a.slug)) return SERVICES.offerbox;
   /* Wantedlyの記事は Wantedly販売代理店の記事LP（/wantedly/）へ（2026-11-14） */
   if (a.pillar === 'wantedly' || /(^|-)(wt|wantedly)(-|$)/.test(a.slug)) return SERVICES.wantedly;
