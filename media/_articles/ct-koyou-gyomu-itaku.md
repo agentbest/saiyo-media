@@ -9,7 +9,7 @@ tags: ["求人広告", "業務委託", "フリーランス", "外部パートナ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-gyomu-itaku"
-related: ["ct-koyou-fukugyo", "ct-koyou-dai2", "ct-koyou-haken-kirikae", "ct-koyou-part"]
+related: ["ct-koyou-gyomu-itaku-mensetsu", "ct-koyou-gyomu-itaku-oubo", "ct-koyou-fukugyo", "ct-koyou-dai2"]
 ---
 
 デザイン、開発、記事の制作、経理の月次。社員を一人雇うほどの量はないけれど、腕のある人に頼みたい仕事があります。そこで求人広告に「業務委託も可」と書き足す会社が出てきます。ところが、雇う募集と頼む募集では、読み手も、示すべき条件も、受けたあとの進め方も違います。**業務委託の募集で最初に伝えるのは、待遇ではなく「何を、どんな状態で受け取れば完了なのか」です。** 雇用の求人に一言足す形から離れ、仕事の発注として組み立てる方法をまとめます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "事務職", "会社説明会", "合同説明会"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-jimu-setsumeikai"
-related: ["nv-job-jimu", "nv-job-consul-setsumeikai", "nv-job-eigyo-setsumeikai", "nv-job-iryou-setsumeikai"]
+related: ["nv-job-jimu", "nv-job-jimu-intern", "nv-job-jimu-media", "nv-job-jimu-mensetsu"]
 ---
 
 工場なら機械が動き、店ならお客様がいます。事務職の説明会には、見せて分かる「動き」がありません。そのため話が会社の沿革や福利厚生に寄り、肝心の仕事は「営業の支えです」で終わりがちです。**事務職の説明会では、注文書が届いてから代金が入るまでを、参加者に伝票を触ってもらいながら追うのが近道です。** ここでは、サッシや床材を工務店へ納める建材メーカーの支店が、支店事務を採る説明会を例に組み立てます。

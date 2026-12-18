@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "子育てとの両立", "勤務時間"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-mama"
-related: ["ct-koyou-dai2", "ct-koyou-haken-kirikae", "ct-koyou-keiyaku", "ct-koyou-seishain"]
+related: ["ct-koyou-mama-mensetsu", "ct-koyou-mama-oubo", "ct-koyou-dai2", "ct-koyou-dai2-mensetsu"]
 ---
 
 朝、保育園から「熱があるので迎えに来てください」と電話が入る。子どもを育てながら働く人は、こういう日が来ることを前提に仕事を探しています。だから求人広告で見ているのは、笑顔の写真や「子育て世代も活躍中」という見出しではありません。**伝えるべきことの中心は、急に抜けた日の仕事を、会社が誰とどう回しているかです。** この記事では、食品の通信販売をしている会社が受注と在庫の担当を募る例を使い、原稿に書く中身と、掲載前に社内で決めておくことをまとめます。

@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "シニア採用", "ベテラン", "雇�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-shinia"
-related: ["ct-koyou-dai2", "ct-koyou-haken-kirikae", "ct-koyou-seishain", "ct-koyou-fukugyo"]
+related: ["ct-koyou-shinia-mensetsu", "ct-koyou-shinia-oubo", "ct-koyou-dai2", "ct-koyou-haken-kirikae"]
 ---
 
 長く働いてきた人に来てほしい。そう考えて「シニア活躍中」と書いた求人には、ひとつ足りないものがあります。来てもらって何を頼むのか、という中身です。年齢の呼び名で集めようとすると、経験の違う人がひとまとめになり、応募した側も自分が呼ばれているのか分かりません。**シニアの募集では、年齢ではなく、積み重ねた経験のどの部分をどの仕事に使ってほしいのかで呼びかけるのが基本です。** 年齢に関わる決まり、体への負担、雇用の形まで、求人広告に入れる材料を見ていきます。

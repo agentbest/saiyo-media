@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "第二新卒", "若手採用", "雇用�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-dai2"
-related: ["ct-koyou-haken-kirikae", "ct-koyou-seishain", "ct-koyou-shinia", "ct-koyou-fukugyo"]
+related: ["ct-koyou-dai2-mensetsu", "ct-koyou-dai2-oubo", "ct-koyou-haken-kirikae", "ct-koyou-seishain"]
 ---
 
 一度目の就職から間もないうちに、次の会社を探している人がいます。求人を読みながら気にしているのは、仕事の中身だけではありません。早く辞めることを、この会社はどう見るのだろう。また同じ思いをしないだろうか。**第二新卒の募集で応募を左右するのは、歓迎の言葉より、短い職歴をどう読むかと、入社前に見えにくいことをどれだけ見せているかです。** 新卒の原稿とも、経験者の原稿とも違う、この層ならではの書き方を整理します。

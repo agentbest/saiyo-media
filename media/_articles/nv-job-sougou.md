@@ -9,7 +9,7 @@ tags: ["新卒採用", "総合職", "就職サイト", "採用原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-sougou"
-related: ["nv-job-sougou-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-jimu"]
+related: ["nv-job-sougou-intern", "nv-job-sougou-media", "nv-job-sougou-mensetsu", "nv-job-sougou-naitei"]
 ---
 
 「総合職って、結局なにをする人ですか」。そう聞かれて、人事が「いろいろな仕事を経験してもらいます」と返す。学生はうなずきますが、ノートには何も書けません。総合職は雇い方の名前であって、仕事の名前ではないからです。**結論から言うと、総合職の新卒募集では、総合職という言葉を説明するのではなく、最初に就く仕事の内訳、動く範囲、その先の分かれ道を順に開いて見せます。** この記事では、キッチンや給湯器を扱う住宅設備の商社を例に、就職サイトの原稿での書き方を整理します。

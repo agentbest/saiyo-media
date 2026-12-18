@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "媒体選び", "マイナビ2028", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-kadai-media-mayou"
-related: ["nv-kadai-bunkei-dake", "nv-kadai-chiho", "nv-kadai-chimeido", "nv-kadai-daikou"]
+related: ["nv-job-jimu-media", "nv-job-kikaku-media", "nv-kadai-bunkei-dake", "nv-kadai-chiho"]
 ---
 
 眼鏡のレンズを作る会社に、就職サイトの営業担当から三件の案内が届きました。どの資料にも、学生の多さと使いやすさが並んでいます。比較表を作ってみても、丸が同じように付いて決まりません。**迷いが続くのは、サイトの違いが小さいからではなく、自社がサイトに何を任せたいのかを決めていないからです。** 任せる役目を一つ選ぶと、見るべき項目が絞れ、候補は自然に減ります。レンズ会社の例で、決めるまでの道筋をたどります。

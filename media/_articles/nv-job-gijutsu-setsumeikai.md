@@ -9,7 +9,7 @@ tags: ["新卒採用", "技術職", "会社説明会", "工場見学"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-gijutsu-setsumeikai"
-related: ["nv-job-gijutsu", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-gijutsu", "nv-job-gijutsu-intern", "nv-job-gijutsu-mensetsu", "nv-job-gijutsu-naitei"]
 ---
 
 樹脂の試作品が、力をかけた試験でぱきりと割れた。そのかけらを机に置いて「どこから割れ始めたと思いますか」と聞く。技術職の説明会で、参加者の身体が前に傾くのはこういう瞬間です。**メーカーの技術職の説明会では、スライドの枚数を増やすより、現物を囲んで技術者と一緒に考える時間を作るほうが、仕事の面白さと難しさが同時に伝わります。** ここでは、自動車や家電に使う樹脂部品のメーカーを例に、準備から当日の進め方までをまとめます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "営業職", "就職サイト", "採用原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-eigyo"
-related: ["nv-job-eigyo-setsumeikai", "nv-job-hr", "nv-job-jimu", "nv-job-kanri"]
+related: ["nv-job-eigyo-intern", "nv-job-eigyo-media", "nv-job-eigyo-mensetsu", "nv-job-eigyo-naitei"]
 ---
 
 「営業＝知らない家のチャイムを押す仕事」。学生がそう思っている横で、会社は「お客さまに寄り添う提案営業」と書いています。この二つの絵が重ならないまま、学生は営業職の募集を閉じてしまいます。**結論から言うと、営業職の新卒募集で伝えるのは、売る物の魅力よりも、誰のどんな困りごとを聞きに行くのか、そして一年目に何を任され、目標をどう扱うのかです。** この記事では、ホテルや老人ホームに業務用の洗剤を届ける会社を例に、就職サイトの原稿に何をどの順で書くかを説明します。

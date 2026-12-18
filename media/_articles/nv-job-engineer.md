@@ -9,7 +9,7 @@ tags: ["新卒採用", "エンジニア職", "就職サイト", "理系採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-engineer"
-related: ["nv-job-engineer-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-engineer-setsumeikai", "nv-job-engineer-intern", "nv-job-engineer-media", "nv-job-engineer-mensetsu"]
 ---
 
 機械工学科の学生は「プログラミングの会社だろう」と思って通り過ぎ、情報系の学生は「工場の仕事かな」と思って通り過ぎる。「エンジニア職」とだけ書いた募集では、こうして両方の学生を逃すことがあります。**結論から言うと、エンジニア職の新卒募集で最初に伝えるのは、エンジニアという言葉の中身です。製品のどの部分を、どの分野の知識で受け持つのかを分けて示します。** この記事では、自動販売機をつくる会社を例に、仕事の分け方、学科との結び方、技術名の書き方、勤務場所の説明を順に整理します。

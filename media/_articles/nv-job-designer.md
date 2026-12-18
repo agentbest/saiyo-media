@@ -9,7 +9,7 @@ tags: ["新卒採用", "デザイナー", "就職サイト", "ポートフォリ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-designer"
-related: ["nv-job-designer-setsumeikai", "nv-job-consul", "nv-job-eigyo", "nv-job-engineer"]
+related: ["nv-job-designer-setsumeikai", "nv-job-consul", "nv-job-eigyo", "nv-job-eigyo-intern"]
 ---
 
 「作品を提出してください」。たった一行の案内を前に、学生は何時間も迷います。授業の課題でもよいのか、何点必要なのか、共同で作ったものは入れてよいのか。デザイナー職の募集で応募が止まる理由は、仕事への関心の薄さより、こうした準備の迷いにあることがあります。**結論から言うと、デザイナー職の新卒募集では、「何をデザインするか」「新人がどの工程を担うか」「作品のどこを見るか」の三つを、就職サイトの原稿で先に明かします。** 菓子のパッケージを手がける会社を例に、書き方を見ていきます。

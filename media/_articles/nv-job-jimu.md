@@ -9,7 +9,7 @@ tags: ["新卒採用", "事務職", "就職サイト", "採用原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-jimu"
-related: ["nv-job-jimu-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-kanri"]
+related: ["nv-job-jimu-intern", "nv-job-jimu-media", "nv-job-jimu-mensetsu", "nv-job-jimu-naitei"]
 ---
 
 「営業担当のサポート業務全般です」。事務職の募集欄にこう書いてあっても、朝から夕方まで何をする人なのかは分かりません。**事務職の新卒募集では、性格の条件を並べる前に「誰から何を受け取り、整えて、誰へ渡す仕事か」を書くと、学生が自分に合うかを考えられるようになります。** この記事では、業務用の食品を飲食店へ届ける卸会社が、営業事務・経理・総務で新卒を採る例を使い、就職サイトの原稿を組み立てます。

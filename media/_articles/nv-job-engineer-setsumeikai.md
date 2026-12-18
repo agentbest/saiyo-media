@@ -9,7 +9,7 @@ tags: ["新卒採用", "エンジニア職", "会社説明会", "理系採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-engineer-setsumeikai"
-related: ["nv-job-engineer", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-engineer", "nv-job-engineer-intern", "nv-job-engineer-media", "nv-job-engineer-mensetsu"]
 ---
 
 エレベーターの扉は、なぜあの速さで閉まるのか。速ければ人を挟みやすく、遅ければ待つ人がいら立つ。速さを一つ決めるために、何人ものエンジニアが試し、言い合い、選んでいます。こういう話は、会社案内のどこにも載っていません。**結論から言うと、エンジニア職の新卒説明会で話すのは、使っている技術の一覧ではなく、何と何を比べて、なぜそちらを選んだのかという決め方の話です。** この記事では、エレベーターをつくり、点検もする会社を例に、話の選び方、深さの調整、登壇するエンジニアへの頼み方を整理します。

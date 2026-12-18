@@ -9,7 +9,7 @@ tags: ["新卒採用", "企画職", "就職サイト", "採用原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kikaku"
-related: ["nv-job-kikaku-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-jimu"]
+related: ["nv-job-kikaku-intern", "nv-job-kikaku-media", "nv-job-kikaku-mensetsu", "nv-job-kikaku-naitei"]
 ---
 
 企画職と書くだけで、学生の目は止まります。困るのはその先です。新しい商品を考える人を想像して応募してきた学生に、面接で「最初は売上の集計と、工場との日程調整です」と話すと、表情が曇る。**企画職の新卒募集では、思いつく仕事より「通す仕事・形にする仕事」を多めに書き、最初に就く仕事を隠さないことが、納得して入る人につながります。** 収納用品やキッチン小物を作る生活雑貨メーカーを例に、就職サイトの原稿で伝えることを順に見ていきます。

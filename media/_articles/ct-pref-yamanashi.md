@@ -9,7 +9,7 @@ tags: ["山梨県", "中途採用", "求人広告", "移住", "地域別採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-pref-yamanashi"
-related: ["ct-pref-chiba", "ct-pref-fukui", "ct-pref-ishikawa", "ct-pref-kanagawa"]
+related: ["ct-pref-shizuoka", "ct-pref-chiba", "ct-pref-fukui", "ct-pref-hyogo"]
 ---
 
 甲府の宝飾の会社が、指輪の石留めや研磨の経験者を探しているとします。この仕事の経験者は県内の工房や工場に多くいますが、都内の宝飾の会社で働きながら、甲府盆地に移り住むことを考えている人もいます。**山梨県の求人広告は、甲府盆地の国中と、富士五湖側の郡内で、仕事も人の行き来の向きも違うことを踏まえ、拠点の側の暮らしと仕事を具体的に書くことが基本です。** 都内から移る人への伝え方もあわせて見ていきます。

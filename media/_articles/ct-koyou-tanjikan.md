@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "短時間正社員", "働き方", "人�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-tanjikan"
-related: ["ct-koyou-dai2", "ct-koyou-haken-kirikae", "ct-koyou-keiyaku", "ct-koyou-mama"]
+related: ["ct-koyou-tanjikan-mensetsu", "ct-koyou-tanjikan-oubo", "ct-koyou-dai2", "ct-koyou-dai2-mensetsu"]
 ---
 
 短時間正社員という言葉を、求人広告で初めて見る人は少なくありません。パートの言い換えなのか、子育て中の社員が使う時短の仕組みなのか。読み手は自分の知っている働き方に当てはめて読み、少し違うと感じたところで手を止めます。**短時間正社員の募集では、働く時間の短さを売り込む前に、期間の定めのない社員として何が同じで、何が時間に応じて変わるのかを示すことが要になります。** 短い勤務の原稿の基本に、社員としての処遇をどう重ねるかを整理します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "総合職", "会社説明会", "配属"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-sougou-setsumeikai"
-related: ["nv-job-sougou", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-sougou-naitei", "nv-job-sougou", "nv-job-sougou-intern", "nv-job-sougou-media"]
 ---
 
 組織図を映し、商品部、店舗運営部、物流部、開発部、人事部と順に説明していく。三つ目の部署あたりで、学生の目は資料の端へ泳ぎ始めます。総合職の説明会が眠くなるのは、話し方のせいではなく、部署の数だけ同じ形の紹介が続くからです。**結論から言うと、総合職の新卒説明会では、部署を並べて説明する代わりに、一つの出来事を選び、いくつもの部署がどう関わったかを話します。** この記事では、地域でスーパーを営む会社を例に、題材の選び方、登壇者の組み合わせ、配属や転勤の質問への備えを整理します。

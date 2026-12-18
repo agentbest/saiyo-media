@@ -9,7 +9,7 @@ tags: ["新卒採用", "営業職", "会社説明会", "合同説明会"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-eigyo-setsumeikai"
-related: ["nv-job-eigyo", "nv-job-consul-setsumeikai", "nv-job-iryou-setsumeikai", "nv-job-jimu-setsumeikai"]
+related: ["nv-job-eigyo", "nv-job-eigyo-intern", "nv-job-eigyo-media", "nv-job-eigyo-mensetsu"]
 ---
 
 説明会で「弊社の強みは」と話し始めた営業社員は、お客さまの前ではまずしない話し方をしています。商談なら、相手の状況を聞くところから入るはずです。学生の前でだけ、会社の自慢を並べてしまうのです。**結論から言うと、営業職の新卒説明会で話すのは、会社の強みではなく、一件の商談が始まってから終わるまでの話です。** この記事では、オフィス用の家具を扱う会社を例に、話の組み立て、断られた話の入れ方、学生が聞きにくい疑問への備えを説明します。

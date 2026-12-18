@@ -9,7 +9,7 @@ tags: ["求人広告", "パート採用", "アルバイト採用", "シフト", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-part"
-related: ["ct-koyou-dai2", "ct-koyou-fukugyo", "ct-koyou-gyomu-itaku", "ct-koyou-haken-kirikae"]
+related: ["ct-koyou-part-mensetsu", "ct-koyou-part-oubo", "ct-koyou-dai2", "ct-koyou-fukugyo"]
 ---
 
 正社員の募集に慣れた会社がパートの求人を書くと、会社の沿革や事業の将来像から始まることがあります。読み手が知りたいのは、もっと近い話です。火曜の午前だけでも働けるか、子どもが熱を出した日はどうなるか、明日からでも覚えられる仕事か。**パート・アルバイトの募集では、会社の紹介より、自分の一週間の空いた所にその仕事がはまるかどうかを分かるように書くことが先です。** 正社員向けの原稿を短く縮めるのではなく、別の順番で組み立て直す方法を整理します。

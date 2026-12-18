@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "正社員", "雇用形態", "労働条�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-seishain"
-related: ["ct-koyou-dai2", "ct-koyou-haken-kirikae", "ct-koyou-shinia", "ct-koyou-fukugyo"]
+related: ["ct-koyou-seishain-mensetsu", "ct-koyou-seishain-oubo", "ct-koyou-dai2", "ct-koyou-haken-kirikae"]
 ---
 
 中途の求人広告で、正社員の募集はいちばん数が多い形です。そのため「正社員募集」と大きく書いても、ほかの求人との違いにはなりません。しかも読み手の多くは、いまも別の会社の正社員です。安定した身分が手に入ることより、今の席を離れてまで移る理由があるかを見ています。**正社員の募集で伝えるべきなのは、雇用形態の名前の中身、つまり何がずっと続き、何が変わる可能性があるのかです。** この記事では、その中身を求人広告の欄ごとにどう書くかを見ていきます。

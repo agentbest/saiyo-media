@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "派遣", "直接雇用", "雇用形態"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-haken-kirikae"
-related: ["ct-koyou-dai2", "ct-koyou-seishain", "ct-koyou-shinia", "ct-koyou-fukugyo"]
+related: ["ct-koyou-haken-kirikae-oubo", "ct-koyou-haken-kirikae-mensetsu", "ct-koyou-dai2", "ct-koyou-seishain"]
 ---
 
 派遣で来てもらっている席を、自社の社員の席に替えたい。仕事が会社に根づき、判断まで任せたくなったときに出てくる話です。ただ、この募集は普通の増員とは順番が違います。席にはすでに人がいて、派遣会社との契約も動いているからです。**派遣から直接雇用へ替える募集では、求人広告を作る前に、契約の確認と今いる方への説明を終えておくことが出発点になります。** そのうえで、派遣で働く人が求人のどこを見て迷うのかに合わせて原稿を書きます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "企画職", "会社説明会", "ワーク"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kikaku-setsumeikai"
-related: ["nv-job-kikaku", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-kikaku", "nv-job-kikaku-intern", "nv-job-kikaku-media", "nv-job-kikaku-mensetsu"]
 ---
 
 ヒットした焼き菓子の誕生秘話を語り、最後に新商品の案を考えてもらう。企画職の説明会でよくある構成で、会場は盛り上がります。ただ、参加者が持ち帰るのは「楽しそうだった」という感想で、自分がその仕事を続けられるかは分からないままです。**企画職の説明会は、通らなかった企画を一つ取り上げ、なぜ通らなかったのかを参加者と考えるところから始めると、仕事の中身が伝わります。** ここでは、土産物や贈答用の焼き菓子を作る菓子メーカーを例にします。

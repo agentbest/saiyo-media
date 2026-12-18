@@ -9,7 +9,7 @@ tags: ["中途採用", "求人広告", "契約社員", "契約更新", "正社�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-koyou-keiyaku"
-related: ["ct-koyou-dai2", "ct-koyou-haken-kirikae", "ct-koyou-mama", "ct-koyou-seishain"]
+related: ["ct-koyou-keiyaku-mensetsu", "ct-koyou-keiyaku-oubo", "ct-koyou-dai2", "ct-koyou-dai2-mensetsu"]
 ---
 
 契約社員の求人を読む人は、仕事内容より先に一つのことを探します。この契約が終わったら、自分はどうなるのか。そこが書かれていない原稿は、条件が良くても後回しにされます。**契約社員の募集では、期間を区切る理由と、期間が終わるときの扱いを最初に示すことが、応募を考えてもらう土台になります。** 正社員の原稿の雇用形態だけを書き換えた求人では、この疑問に触れられません。期間のある働き方だからこそ書ける材料を、順に組み立てます。

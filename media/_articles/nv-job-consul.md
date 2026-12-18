@@ -9,7 +9,7 @@ tags: ["新卒採用", "コンサルタント", "就職サイト", "職種別採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-consul"
-related: ["nv-job-consul-setsumeikai", "nv-job-designer", "nv-job-eigyo", "nv-job-engineer"]
+related: ["nv-job-consul-setsumeikai", "nv-job-designer", "nv-job-eigyo", "nv-job-eigyo-intern"]
 ---
 
 「企業の課題を解決する仕事です」。コンサルティング会社の原稿は、社名を隠すとどれも同じに読めることがあります。学生の側も、頭を使う仕事らしいとは感じながら、入社した翌月に自分が何をしているのかは思い描けません。**結論から言うと、コンサル職の新卒募集で先に伝えるのは、理念や成長の話ではなく、「どの会社の、どんな困りごとに、新人が何をして関わるか」です。** ここでは、工場や倉庫の業務改善を支援する中堅の会社を例に、就職サイトの原稿の組み立てを説明します。

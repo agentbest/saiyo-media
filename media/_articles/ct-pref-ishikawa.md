@@ -9,7 +9,7 @@ tags: ["石川県", "中途採用", "求人広告", "伝統工芸", "地域別�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-pref-ishikawa"
-related: ["ct-pref-chiba", "ct-pref-fukui", "ct-pref-kanagawa", "ct-pref-nagano"]
+related: ["ct-pref-chiba", "ct-pref-fukui", "ct-pref-kanagawa", "ct-pref-mie"]
 ---
 
 小松で建設機械の部品を削る会社が、機械加工の経験者を探しているとします。読み手は、県内の別の工場に勤める人や、金沢の大学を出て関西や名古屋で働いている人です。**石川県の求人広告は、金沢・加賀・能登で仕事の種類も通い方も違うことを前提に、拠点の地域で働く毎日を具体的に書くことが基本です。** 機械の協力会社、工芸の工房、温泉の旅館、能登の復旧に関わる仕事のそれぞれで、書き足したいことを見ていきます。

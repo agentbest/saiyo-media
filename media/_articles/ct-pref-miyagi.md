@@ -9,7 +9,7 @@ tags: ["宮城県", "中途採用", "求人広告", "仙台", "東北"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-pref-miyagi"
-related: ["ct-pref-yamagata", "ct-pref-akita", "ct-pref-aomori", "ct-pref-chiba"]
+related: ["ct-pref-yamagata", "ct-pref-aichi", "ct-pref-akita", "ct-pref-aomori"]
 ---
 
 仙台の会社に勤める人の中には、山形や福島、岩手、秋田から進学や就職で出てきた人が多くいます。**宮城県で中途の求人広告を出すなら、仙台の求人は東北のあちこちで育った人に読まれる前提で書き、仙台の外の拠点は、その町に通う人の目で別に書きます。** 東北を回る営業、北の工業団地、沿岸の水産、首都圏から戻る人への伝え方を順に見ていきます。東北の六県を並べた書き方は[東北の中途採用｜求人広告で伝えること](/media/ct-area-tohoku/)で扱っています。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "技術職", "メーカー", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-gijutsu"
-related: ["nv-job-gijutsu-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-gijutsu-intern", "nv-job-gijutsu-mensetsu", "nv-job-gijutsu-naitei", "nv-job-gijutsu-setsumeikai"]
 ---
 
 ビルの地下や工場の片隅で水を送り続ける産業用のポンプ。人の暮らしを支えていても、作っている会社の名前を知る学生はほとんどいません。部品や設備を作るメーカーの技術職募集は、ここから始まります。**結論を先に言うと、就職サイトでは「機械系歓迎」と条件を掲げる前に、製品がどこで使われ、その一生のどの部分を受け持つのかを書くことが先です。** 産業用ポンプのメーカーを例に、原稿に入れる内容を組み立てます。
