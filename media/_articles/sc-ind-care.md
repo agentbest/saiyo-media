@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "介護", "福祉", "管理者採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-care"
-related: ["sc-ind-care-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-care-tsumazuki", "sc-ind-care-daikou", "sc-ind-care-tsutaeru", "sc-ind-advertising"]
 ---
 
 管理者が一人辞めると、施設の運営そのものが揺らぐ。介護や福祉の法人がスカウトを考え始めるきっかけは、たいていこの種の欠員です。**先に結論を書くと、スカウトは現場の全職種に広げず、管理者候補・相談職・サービス管理責任者のように、数が限られる職へ絞って使うのが現実的です。** 現場の責任者は日中も夜間も利用者の前にいるため、全員分の文面を書く時間は取れません。この記事では、対象の絞り方から見学までの運び方を、事業所の動きに沿って説明します。

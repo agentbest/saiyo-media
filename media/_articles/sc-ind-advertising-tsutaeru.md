@@ -9,7 +9,7 @@ tags: ["スカウト文面", "広告", "マーケティング", "中途採用", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-advertising-tsutaeru"
-related: ["sc-ind-advertising", "sc-ind-care-tsutaeru", "sc-ind-hr-tsutaeru", "sc-ind-logistics-tsutaeru"]
+related: ["sc-ind-advertising", "sc-ind-advertising-daikou", "sc-ind-advertising-tsumazuki", "sc-ind-care-tsutaeru"]
 ---
 
 広告をつくる人に、広告のような文面を送ってしまう。広告・マーケティングの会社のスカウトで、いちばん惜しい失敗です。キャッチコピーの冴えは評価されても、「それで、自分は何をするのか」が残りません。**伝えたいのは華やかさではなく、どこまで提案でき、直しが誰の判断で決まり、結果の数字に触れられるかという三点です。** 経験者はこの三つで、今の職場との違いを測ります。ここでは三点の書き方を中心に、職ごとの重心、顧客名の扱い、例文の直し方をまとめます。

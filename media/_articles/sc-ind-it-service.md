@@ -9,7 +9,7 @@ tags: ["SIer", "ITサービス", "中途採用", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-it-service"
-related: ["sc-ind-it-service-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-it-service-tsumazuki", "sc-ind-it-service-daikou", "sc-ind-it-service-tsutaeru", "sc-ind-advertising"]
 ---
 
 受注が決まり、来月からプロジェクトマネージャーが要る。SIerの採用は、案件の都合で急に始まりがちです。けれども、在職中の候補者にも担当案件があり、区切りがつくまで動けない人は少なくありません。**結論から言うと、ITサービス・SIerの中途スカウトは、一つの案件の穴埋めではなく、受注が続く領域と任せたい工程を軸に、先回りして進めるのが現実的です。** この記事では、社内の情報のそろえ方から、候補の分け方、配属の伝え方、入社時期の調整までを説明します。

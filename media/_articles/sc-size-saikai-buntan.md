@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "採用の再開", "引き継ぎ"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-saikai-buntan"
-related: ["sc-size-saikai", "sc-size-1000nin", "sc-size-1000nin-buntan", "sc-size-10nin"]
+related: ["sc-size-saikai", "sc-size-saikai-daikou", "sc-size-saikai-kpi", "sc-size-1000nin"]
 ---
 
 前に採用を担当していた総務課長は、もう退職している。空調設備の保守を手がける会社で、技術者の採用を再開しようとしたら、媒体の管理画面に入れる人がいませんでした。**久しぶりの採用で分担を決めるときは、担当者の名前を埋める前に、社内に残っている知識と失われた知識を分けることから始めます。** 時間の見積もりも、毎週同じ量ではなく、最初に厚く取るのが現実的です。この保守会社を例に、止まっていた仕事を動かす組み方をまとめます。

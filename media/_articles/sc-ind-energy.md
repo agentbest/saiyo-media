@@ -9,7 +9,7 @@ tags: ["エネルギー業界", "中途採用", "スカウト", "再生可能エ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-energy"
-related: ["sc-ind-energy-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-energy-tsutaeru", "sc-ind-energy-tsumazuki", "sc-ind-energy-daikou", "sc-ind-advertising"]
 ---
 
 発電所は、人の多い街ではなく、風の強い海沿いや日当たりのよい山あい、港の一角に建っています。電気やガスに関わる会社の採用が難しいのは、資格を持つ人が少ないからだけではなく、仕事のある場所を選べないからでもあります。**そこでスカウトでは、「設備のどの段階を担う人か」「資格は入社時に要るのか」「どこに通うのか」の三つを先に固め、そのあとで検索に入ります。** この記事では、発電事業、都市ガスやLPガス、電力の小売、設備保守の会社を例に、探し方と面談までの準備を整理します。

@@ -9,7 +9,7 @@ tags: ["スカウト文面", "物流", "センター長", "中途採用", "例�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-logistics-tsutaeru"
-related: ["sc-ind-logistics", "sc-ind-advertising-tsutaeru", "sc-ind-care-tsutaeru", "sc-ind-hr-tsutaeru"]
+related: ["sc-ind-logistics", "sc-ind-logistics-tsumazuki", "sc-ind-logistics-daikou", "sc-ind-advertising-tsutaeru"]
 ---
 
 倉庫を任されてきた人は、求人を読みながら頭の中で庫内の図面を描いています。どんな荷物が、どれくらいの波で入り、誰が動かしているのか。図面が描けない文面は、「総合物流企業」という立派な言葉があっても素通りされます。**物流のスカウトで伝えるべきは、荷物・人・権限の三つと、いま詰まっている工程です。** 荷主名を明かせなくても、この四つは書けます。言い換え方と書き分けを、拠点の責任者から改善の担当まで見ていきましょう。

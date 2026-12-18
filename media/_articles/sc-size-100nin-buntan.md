@@ -9,7 +9,7 @@ tags: ["スカウト", "人事の体制", "役割分担", "部門との連携"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-100nin-buntan"
-related: ["sc-size-100nin", "sc-size-10nin-buntan", "sc-size-300nin-buntan", "sc-size-30nin-buntan"]
+related: ["sc-size-100nin", "sc-size-100nin-kpi", "sc-size-100nin-daikou", "sc-size-10nin-buntan"]
 ---
 
 人事は二人。一人は労務と新卒採用、もう一人は中途採用と研修。社員が百人前後の会社では、担当者ごとに仕事は分かれているのに、どちらも手いっぱいという形をよく目にします。スカウトを足すと、中途担当の一人に全部が乗りかかります。**この規模で効くのは、人事の中で仕事を細かく割ることではなく、部門の側に「採用の窓口役」を置き、人事と一対一の組を作ることです。** 組ができれば、人事は募集の数だけ動けるようになります。

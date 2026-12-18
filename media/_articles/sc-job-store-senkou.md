@@ -9,7 +9,7 @@ tags: ["選考設計", "店長", "店舗運営", "面接", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-store-senkou"
-related: ["sc-job-store-bunmen", "sc-job-store-target", "sc-job-call-senkou", "sc-job-is-senkou"]
+related: ["sc-job-store-bunmen", "sc-job-store-jitai", "sc-job-store-kyujin", "sc-job-store-casual"]
 ---
 
 「面接の日に、アルバイトの欠勤が出てしまいました」。店長の候補者からこんな連絡が来たとき、約束を守れない人だと受け取る会社があります。しかし、店を閉めずに済ませようと動いた結果なら、むしろ店長としての責任感の表れです。**結論から言うと、店長・店舗運営の選考は、店の都合で予定が動く前提で組み、任せる店の売場を一緒に見ながら話すと、力量も相性も確かめやすくなります。** この記事では、返信後の連絡から条件の話し合いまで、店舗の仕事に合わせた進め方を説明します。

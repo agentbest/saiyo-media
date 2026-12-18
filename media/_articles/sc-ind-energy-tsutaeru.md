@@ -9,7 +9,7 @@ tags: ["エネルギー業界", "スカウト文面", "中途採用", "再生可
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-energy-tsutaeru"
-related: ["sc-ind-energy", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-energy", "sc-ind-energy-daikou", "sc-ind-energy-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 電気もガスも、届いているときには誰も気に留めません。止まらないように支えている人の仕事は、外から見えにくいままです。だからこそ会社は「社会を支える」「脱炭素の未来をつくる」と大きな言葉で語りたくなります。**けれどもスカウトで先に伝えるべきは、担当する設備、その設備がいまどの段階にあるか、そして夜や休日に何が起こり得るかです。** 大きな意義は、その後ろに置いたほうが本当らしく響きます。この記事では、書く順番と、保守・開発・小売それぞれの例文、安全と将来性の伝え方を紹介します。

@@ -9,7 +9,7 @@ tags: ["小売業", "EC", "中途採用", "スカウト", "店舗運営"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-retail"
-related: ["sc-ind-retail-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-retail-daikou", "sc-ind-retail-tsumazuki", "sc-ind-retail-tsutaeru", "sc-ind-advertising"]
 ---
 
 「ECに詳しい人を一人」と頼まれて探し始めたら、広告の専門家、倉庫の責任者、サイトの制作者が同じ検索結果に並んだ。小売とECの募集では、こういうことがよく起きます。売るという目的は同じでも、担当してきた売り場も数字も違うからです。**結論から言うと、最初に決めるのは「どの売り場の、どの数字を預けるか」です。** この記事では、募集の分け方から経歴の読み方、売り出しの暦に合わせた送り方、店を使った選考までを説明します。

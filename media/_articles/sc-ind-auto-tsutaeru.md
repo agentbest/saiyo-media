@@ -9,7 +9,7 @@ tags: ["自動車業界", "モビリティ", "スカウト文面", "中途採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-auto-tsutaeru"
-related: ["sc-ind-auto", "sc-ind-advertising-tsutaeru", "sc-ind-care-tsutaeru", "sc-ind-consulting-tsutaeru"]
+related: ["sc-ind-auto", "sc-ind-auto-daikou", "sc-ind-auto-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「百年に一度の変革期」。クルマに関わる会社の文面で、この言い回しに何度も出会った技術者は少なくないはずです。変化が大きいのは事実でも、それだけでは、自分の机の上の仕事がどう変わるのかが分かりません。**技術者に届くのは、どの部位を、どの工程から、どの設備で試しながら担当するのかという、図面の近くにある情報です。** とはいえ守秘があり、書けないことも多い業界です。この記事では、変革の言葉の直し方、車種や納入先を伏せたままの伝え方、職種ごとの例文を紹介します。

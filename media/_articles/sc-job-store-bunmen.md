@@ -9,7 +9,7 @@ tags: ["スカウト文面", "店長", "店舗運営", "小売・飲食", "中�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-store-bunmen"
-related: ["sc-job-store-senkou", "sc-job-store-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-store-casual", "sc-job-store-jitai", "sc-job-store-kenmei", "sc-job-store-kyujin"]
 ---
 
 店長は、発注の締め切りと納品、レジの応援、翌週のシフト作りの合間に携帯を開きます。そこへ「裁量の大きい環境で店舗マネジメントをお任せします」と書かれたスカウトが届いても、今の店と何が違うのかは分かりません。**結論から言うと、店長に響く文面は、任せる店がいまどんな状態か、店長が自分で決められるのはどこまでか、休みをどう確保しているかの三つを具体的に書いたものです。** この記事では、経歴の読み取り方から、小売と飲食それぞれの例文、見直しの方法までを説明します。

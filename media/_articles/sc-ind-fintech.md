@@ -9,7 +9,7 @@ tags: ["フィンテック", "金融", "中途採用", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-fintech"
-related: ["sc-ind-fintech-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-fintech-tsumazuki", "sc-ind-fintech-daikou", "sc-ind-fintech-tsutaeru", "sc-ind-advertising"]
 ---
 
 新しい決済の機能を、早く出したい開発者がいる。その隣で、利用者の本人確認や不正への備えを確かめる担当者がいる。金融・フィンテックの会社は、この二つの仕事が並んで初めて前に進みます。ところが採用では、どちらかの経験者だけを追いがちです。**結論から言うと、金融・フィンテックの中途スカウトは、金融を知る人とITを知る人を別々の候補群として設計し、面談で両者をつなぐ進め方が向いています。** この記事では、採る順番、候補の見方、面談、確認事項の決め方を整理します。

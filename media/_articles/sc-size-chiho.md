@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "地方企業", "UIターン"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-chiho"
-related: ["sc-size-chiho-buntan", "sc-size-1000nin", "sc-size-10nin", "sc-size-30nin"]
+related: ["sc-size-chiho-buntan", "sc-size-chiho-daikou", "sc-size-chiho-kpi", "sc-size-1000nin"]
 ---
 
 最寄りの駅から車で二十分、周りは田んぼと工業団地。食品を包む機械を作る会社が、電気設計の経験者を探しています。技術には自信があるものの、「この場所まで来てくれる人がいるのか」と送る前から弱気になりがちです。**地方の会社がスカウトを始めるときは、勤務地を隠さず先に伝え、住まいとの関わりごとに声のかけ方を分けます。** 場所が理由で断る人は、早く分かったほうが互いに楽です。残った人に、仕事と暮らしの両方を具体的に伝えていきます。

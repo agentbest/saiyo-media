@@ -9,7 +9,7 @@ tags: ["スカウト", "農業", "食品メーカー", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-agri"
-related: ["sc-ind-agri-tsutaeru", "sc-ind-advertising", "sc-ind-auto", "sc-ind-care"]
+related: ["sc-ind-agri-tsumazuki", "sc-ind-agri-daikou", "sc-ind-agri-tsutaeru", "sc-ind-advertising"]
 ---
 
 収穫が始まれば、面談どころではない。年末の出荷が重なれば、工場長は電話にも出られない。農業法人や食品の会社では、人手が足りないと痛感する時期ほど、採用に手が回らないという巡り合わせが起こります。**だからスカウトは、忙しい時期の手前ではなく、ひと山越えた静かな時期に始め、次の繁忙期までに育つ段取りで組みます。** 探す相手も、農業や食品の経験者に限りません。葉物野菜を育て、カット野菜に加工して納める会社を例に、畑と工場と営業のそれぞれで考えます。

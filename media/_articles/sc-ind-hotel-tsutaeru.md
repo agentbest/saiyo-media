@@ -9,7 +9,7 @@ tags: ["ホテル業界", "観光業界", "スカウト文面", "中途採用", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-hotel-tsutaeru"
-related: ["sc-ind-hotel", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-hotel", "sc-ind-hotel-daikou", "sc-ind-hotel-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 全室から海が見える。源泉を引いた露天風呂がある。宿の魅力はいくらでも書けるのに、スカウトの返信は伸びない。よくあるすれ違いの原因は、その魅力が泊まる人に向けた言葉のままになっていることです。**働く人に伝えたいのは、一人でどこまで受け持つか、休みはどう取れるか、どこに住むか、その先に何を任されるかの四つです。** 館の美しさは、それらと結びついて初めて職場の情報になります。この記事では、宿泊客向けの言葉を直す方法と、施設の型ごとの例文、休みや住まいの書き方を紹介します。

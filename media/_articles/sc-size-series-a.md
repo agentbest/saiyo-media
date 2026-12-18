@@ -9,7 +9,7 @@ tags: ["スカウト", "シリーズA", "採用計画", "スタートアップ"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-series-a"
-related: ["sc-size-series-a-buntan", "sc-size-kyuzo", "sc-size-1000nin", "sc-size-1000nin-buntan"]
+related: ["sc-size-series-a-daikou", "sc-size-series-a-kpi", "sc-size-series-a-buntan", "sc-size-kyuzo"]
 ---
 
 投資家に見せた事業計画には、来期の組織図が描かれています。営業、開発、カスタマーサクセス、管理部門。空欄の箱がいくつも並び、資金は入った、あとは採るだけ。そう思って全職種のスカウトを一斉に始めると、どの職種も中途半端なまま月日が過ぎます。**結論から言うと、シリーズA前後のスカウトは、組織図の箱を全部埋めにいかず、一職種で送り方と選考の型を作り、それを次の職種に移していくのが近道です。** この記事では、最初の職種の選び方、調達や肩書きの書き方、面談する人が足りなくなる前の備えを順に説明します。

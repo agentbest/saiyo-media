@@ -9,7 +9,7 @@ tags: ["スカウト文面", "地方採用", "中小企業", "例文", "Uター�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-local-tsutaeru"
-related: ["sc-ind-local", "sc-ind-advertising-tsutaeru", "sc-ind-agri-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-local", "sc-ind-local-daikou", "sc-ind-local-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 町では誰もが知っている会社でも、県境を越えれば名前は通じません。創業から何十年、地域の雇用を支えてきた。その誇りをそのまま文面に書いても、遠くに住む人には「知らない会社」としか映らないのです。**地方の中小企業が最初に伝えるのは、歴史でも自然の豊かさでもなく、「何を作り、誰に納め、あなたに何を任せたいか」です。** 暮らしや土地の話は、その次に置きます。ここでは、Uターンを考える人と、車で通える人の二通りの例文を挙げながら、文面に入れる材料を整理していきます。

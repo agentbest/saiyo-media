@@ -9,7 +9,7 @@ tags: ["スカウト", "兼務", "採用担当", "中小企業"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-nigaku"
-related: ["sc-size-nigaku-buntan", "sc-size-30nin-buntan", "sc-size-1000nin", "sc-size-1000nin-buntan"]
+related: ["sc-size-nigaku-kpi", "sc-size-nigaku-buntan", "sc-size-nigaku-daikou", "sc-size-30nin-buntan"]
 ---
 
 名刺の肩書きは総務課。実際の仕事は、備品の発注、車両の管理、社員の入退社の手続き、そして採用。ある日「うちもスカウトというのをやってみよう」と言われ、担当に決まったのは自分だった。そんな始まり方をする会社は多いはずです。**結論から言うと、採用担当が兼務の会社では、媒体の使い方を覚える前に「いつ始めるか」を本業の暦から選ぶことが、続くかどうかの分かれ目になります。** 忙しい月に始めた運用は、操作に慣れる前に止まります。この記事では、始める月の選び方、上司と先に決めること、最初の四週間の進め方を説明します。

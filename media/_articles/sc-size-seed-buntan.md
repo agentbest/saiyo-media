@@ -9,7 +9,7 @@ tags: ["スカウト", "創業期", "役割分担", "代表の時間"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-seed-buntan"
-related: ["sc-size-seed", "sc-size-100nin-buntan", "sc-size-10nin-buntan", "sc-size-300nin-buntan"]
+related: ["sc-size-seed", "sc-size-seed-kpi", "sc-size-seed-daikou", "sc-size-100nin-buntan"]
 ---
 
 午前は投資家との面談、午後は顧客先、夜は不具合の修正。創業したばかりの会社で「採用は誰がやるのか」と聞けば、答えは決まって代表です。では、その時間はどこにあるのか。**結論から言うと、創業期のスカウトは、代表が「書くことと会うこと」だけを持ち、残りを共同創業者と手伝ってくれる人に渡すと続けられます。** 全部を代表が抱える形も、代表が手を離す形も、この時期には合いません。この記事では、数人の会社で無理なく回すための分け方と、時間の置き方を具体的に示します。

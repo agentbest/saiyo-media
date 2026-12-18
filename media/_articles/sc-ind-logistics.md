@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "物流", "センター長", "運行管�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-logistics"
-related: ["sc-ind-logistics-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-logistics-tsumazuki", "sc-ind-logistics-tsutaeru", "sc-ind-logistics-daikou", "sc-ind-advertising"]
 ---
 
 新しい倉庫の稼働日は決まっているのに、センター長が決まらない。荷主との契約が先に動く物流の会社では、採用がいつも後ろから追いかける形になります。**物流でスカウトを生かすなら、稼働や更改の日から逆に数えて、拠点を率いる人・運行を管理する人・荷主と改善を進める人へ早めに声をかけることです。** 庫内作業やドライバーの募集とは、相手も手段も分けて考えます。以下では、対象の決め方、経歴の読み方、時期の組み方、面談の場所を順に見ていきます。

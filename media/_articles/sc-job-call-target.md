@@ -9,7 +9,7 @@ tags: ["スカウト対象", "コールセンター", "スーパーバイザー"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-call-target"
-related: ["sc-job-call-bunmen", "sc-job-call-senkou", "sc-job-is-target", "sc-job-pm-target"]
+related: ["sc-job-call-bunmen", "sc-job-call-casual", "sc-job-call-jitai", "sc-job-call-kenmei"]
 ---
 
 電話がつながらないという声が増えると、多くの会社は電話を取る人を増やそうとします。ところが、人を増やしても待ち時間が縮まらないことがあります。一件ごとの調べものが長い、確認の相手が席にいない、同じ説明を二度している。詰まりの正体が別のところにあるからです。**結論から言うと、コールセンターのスカウト対象は、窓口のどの役割で仕事が止まっているかを見つけ、その役割を担ってきた人に絞ると決まりやすくなります。** この記事では、役割の分け方から、用件の近さ、他職種への広げ方、検索の言葉までを説明します。

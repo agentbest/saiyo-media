@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "多拠点", "役割分担"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-multi-buntan"
-related: ["sc-size-multi", "sc-size-chiho-buntan", "sc-size-first-buntan", "sc-size-kyuzo-buntan"]
+related: ["sc-size-multi", "sc-size-multi-daikou", "sc-size-multi-kpi", "sc-size-chiho-buntan"]
 ---
 
 本社の人事が候補者を見つけ、拠点長に「いい方がいます」と伝える。拠点長は「うちに合うかは会わないと分からない」と返し、会う日は決まらないまま。ビルの設備を管理する会社で、各地の営業所が技術者を求めているのに、こんなやり取りが続いていました。**拠点の多い会社の分担で大切なのは、本社と拠点のどちらが「決めてよいか」を仕事ごとにはっきりさせることです。** 権限の線が引ければ、かかる時間も見積もれます。この管理会社の例で、線の引き方と受け渡しの形を具体的に見ていきます。

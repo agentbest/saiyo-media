@@ -9,7 +9,7 @@ tags: ["医療", "介護", "看護師", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-medical-bunmen"
-related: ["sc-job-medical-target", "sc-job-medical-senkou", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-medical-target", "sc-job-medical-casual", "sc-job-medical-jitai", "sc-job-medical-kenmei"]
 ---
 
 夜勤明けに携帯電話を開くと、「看護師の資格をお持ちの方へ」という連絡がいくつも届いている。病院からも、介護施設からも、訪問の事業所からも、似た言葉で誘われる。医療や介護の資格を持つ人にとって、珍しくない光景でしょう。**資格があるから声をかけた、という文面では施設の違いが見えません。書くべきは、一日に何を受け持ち、夜は誰と働き、困ったときに誰へ聞けるかです。** この記事では、病院、診療所、介護施設、訪問の事業所で使える書き方を、職種別の着眼点と例文で示します。

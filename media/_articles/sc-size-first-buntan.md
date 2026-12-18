@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "役割分担", "初めての中途採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-first-buntan"
-related: ["sc-size-first", "sc-size-chiho-buntan", "sc-size-kyuzo-buntan", "sc-size-multi-buntan"]
+related: ["sc-size-first", "sc-size-first-kpi", "sc-size-first-daikou", "sc-size-chiho-buntan"]
 ---
 
 内装工事の会社が、施工管理の経験者を初めて外から迎える。スカウトを送る担当は総務の社員に決まったものの、給与の質問が来た時点で手が止まりました。社長は現場に出ていて、つかまりません。**初めての会社で先に決めたいのは作業の担当より、迷ったときに誰へ聞くかです。** 時間の見積もりも、他社の目安を借りるより、候補者一人分を自分たちで通してみるほうが当てになります。この内装工事の会社を例に、役割と時間の組み方を見ていきます。

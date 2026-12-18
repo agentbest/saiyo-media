@@ -9,7 +9,7 @@ tags: ["スカウト対象", "ドライバー", "物流", "ターゲット設計
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-logistics-target"
-related: ["sc-job-logistics-bunmen", "sc-job-logistics-senkou", "sc-job-bizdev-target", "sc-job-call-target"]
+related: ["sc-job-logistics-bunmen", "sc-job-logistics-casual", "sc-job-logistics-jitai", "sc-job-logistics-kenmei"]
 ---
 
 「大型免許を持っている人」という条件で検索すると、長距離の幹線輸送をしてきた人も、砂利を運ぶダンプの人も、観光バスの運転手も同じ一覧に並びます。持っている免許は同じでも、朝の始まり方も、体の使い方も、話す相手も違います。**結論から言うと、物流・ドライバーのスカウト対象は、免許で大枠を決めたあと、荷の扱い・運行の形・納品先での対応の三つで近さを測ると、的の外れた声かけを減らせます。** この記事では、現場への聞き取りから、検索の言葉、育てる前提で広げる範囲までを整理します。

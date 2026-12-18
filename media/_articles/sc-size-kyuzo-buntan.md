@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "急成長", "役割分担"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-kyuzo-buntan"
-related: ["sc-size-kyuzo", "sc-size-chiho-buntan", "sc-size-first-buntan", "sc-size-multi-buntan"]
+related: ["sc-size-kyuzo", "sc-size-kyuzo-daikou", "sc-size-kyuzo-kpi", "sc-size-chiho-buntan"]
 ---
 
 人が足りないから採りたい。ところが、人が足りないから採る時間もない。通販の荷物を預かる物流会社で、取引先が増え、倉庫の運営を任せられる管理者を探している。そんな会社の悩みはここに集まります。**伸びている会社の分担は、忙しい現場に「協力して」と頼むのではなく、現場にしかできない仕事だけを残して時間を先に押さえる形にします。** 誰が何を持ち、どこで滞りに気づくか。物流会社の例で、週の動かし方まで組み立てます。

@@ -9,7 +9,7 @@ tags: ["スカウト文面", "農業", "食品メーカー", "例文"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-agri-tsutaeru"
-related: ["sc-ind-agri", "sc-ind-advertising-tsutaeru", "sc-ind-care-tsutaeru", "sc-ind-game-tsutaeru"]
+related: ["sc-ind-agri", "sc-ind-agri-daikou", "sc-ind-agri-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 土づくりからこだわり、朝採れの野菜をその日のうちに食卓へ。商品の箱に印刷すれば、買う人の心をつかむ文章です。ところが、同じ文章をスカウトに使うと、働く人が知りたいことは何も書かれていないことに気づきます。**農業・食品のスカウト文面は、商品を選ぶお客様ではなく、その商品を作る側に立つ人へ向けて、任せる仕事と一日の動きを書くものです。** 朝が早い、冷える、服装の決まりがある。言いにくい点こそ、伝え方しだいで信頼につながります。

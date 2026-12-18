@@ -9,7 +9,7 @@ tags: ["小売業", "EC運営", "スカウト文面", "店長採用", "中途採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-retail-tsutaeru"
-related: ["sc-ind-retail", "sc-ind-food-tsutaeru", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru"]
+related: ["sc-ind-retail", "sc-ind-retail-tsumazuki", "sc-ind-retail-daikou", "sc-ind-food-tsutaeru"]
 ---
 
 店やブランドが好きな人に来てほしい。小売の会社がそう考えるのは自然ですが、その思いをそのままスカウトに書くと、商品の紹介文になってしまいます。受け取る側が知りたいのは、買う側の魅力ではなく、売る側の仕事です。**結論から言うと、小売・ECの文面で伝えるべきなのは「何を自分で決められるか」と「店とECがどうつながっているか」です。** この記事では、その示し方を役割別の例文とともに整理します。

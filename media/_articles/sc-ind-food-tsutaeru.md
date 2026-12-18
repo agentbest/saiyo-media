@@ -9,7 +9,7 @@ tags: ["飲食業", "スカウト文面", "店長採用", "料理人採用", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-food-tsutaeru"
-related: ["sc-ind-food", "sc-ind-retail-tsutaeru", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru"]
+related: ["sc-ind-food", "sc-ind-food-tsumazuki", "sc-ind-food-daikou", "sc-ind-retail-tsutaeru"]
 ---
 
 「食を通じて人を笑顔に」。気持ちのこもった言葉ですが、厨房や店長の経験がある人は、その先を読みます。仕込みは何時からか、忙しい日に何人で回すのか、休みは本当に取れるのか。**結論から言うと、飲食のスカウト文面でまず伝えるのは、理念ではなく「店の一日」です。** 一日の流れが見えれば、待遇の説明も、任せたい仕事も、ずっと伝わりやすくなります。この記事では、一日の書き方、役割別の例文、言いにくい条件の示し方を整理します。

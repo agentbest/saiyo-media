@@ -9,7 +9,7 @@ tags: ["商社", "スカウト文面", "中途採用", "専門商社", "法人�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-trading-tsutaeru"
-related: ["sc-ind-trading", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-trading", "sc-ind-trading-daikou", "sc-ind-trading-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「幅広い商材を、幅広いお客様に」。扱うものが多い会社ほど、自己紹介がこの形に落ち着きます。間違いではないのに、読んだ人の頭には何の絵も浮かびません。**伝えるべきは取扱いの広さではなく、一つの品物が仕入先から販売先へ渡るまでに、自社が何を引き受けているかです。** そこが見えると、知らない会社でも仕事の像が結びます。この記事では、品物の選び方、任される範囲の書き方、文面の直し方を、専門商社の例で見ていきます。

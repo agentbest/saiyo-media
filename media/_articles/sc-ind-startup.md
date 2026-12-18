@@ -9,7 +9,7 @@ tags: ["スカウト", "スタートアップ", "中途採用", "代表の採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-startup"
-related: ["sc-ind-startup-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-startup-tsumazuki", "sc-ind-startup-daikou", "sc-ind-startup-tsutaeru", "sc-ind-advertising"]
 ---
 
 資金の調達が終わり、投資家に示した計画には「営業責任者」「エンジニア」「カスタマーサクセス」の枠が並んでいる。採用の担当者はまだおらず、動けるのは代表だけ。スタートアップのスカウトは、こうした状態から始まることが多いものです。**この局面で効くのは、全部の枠に手をつけることではありません。事業の詰まりを解く次の一人を決め、代表が自分で会える人数だけに送ることです。** 十数名の法人向けソフトウェアの会社を思い浮かべながら、進め方を順に見ていきます。

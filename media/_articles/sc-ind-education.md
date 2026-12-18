@@ -9,7 +9,7 @@ tags: ["教育業界", "中途採用", "スカウト", "教室長", "ダイレ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-education"
-related: ["sc-ind-education-tsutaeru", "sc-ind-saas", "sc-ind-advertising", "sc-ind-agri"]
+related: ["sc-ind-education-tsumazuki", "sc-ind-education-tsutaeru", "sc-ind-education-daikou", "sc-ind-saas"]
 ---
 
 夏期講習の準備が始まる頃に教室長へ連絡しても、読んでもらえるのは講習が終わったあとです。学ぶ人の暦で動く業界では、良い相手に良い文面を送っても、時期を外すだけで話が進みません。**この業界の中途スカウトは、「どの事業の、どの職種か」を分けたうえで、授業と入試の暦から逆算して送る週を決めるのが近道です。** この記事では、探す相手の分け方、検索の言葉、送る時期、面談と選考の準備を、学習塾・学校法人・教材会社・研修会社の例で整理します。

@@ -9,7 +9,7 @@ tags: ["医療業界", "ヘルスケア", "スカウト文面", "医療機器営
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-medical-tsutaeru"
-related: ["sc-ind-medical", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-medical", "sc-ind-medical-daikou", "sc-ind-medical-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 医療の仕事をしてきた人に、「命と健康を支える使命ある仕事です」と書いても、心はあまり動きません。その重みは、本人が毎日感じてきたからです。知りたいのは、次の職場で自分が誰の何を助け、どんな体制で働くのかです。**結論から言うと、医療・ヘルスケアのスカウト文面は、使命を語るより「困っている人と、支える仕組み」を具体的に書くほうが伝わります。** この記事では、施設と企業の両方について、書く中身と控えるべき表現を整理します。

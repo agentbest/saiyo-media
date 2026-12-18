@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "多拠点", "勤務地"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-multi"
-related: ["sc-size-multi-buntan", "sc-size-1000nin", "sc-size-10nin", "sc-size-30nin"]
+related: ["sc-size-multi-buntan", "sc-size-multi-daikou", "sc-size-multi-kpi", "sc-size-1000nin"]
 ---
 
 駅前の店では整備士が足り、郊外の二つの工場では足りない。自動車の整備工場をいくつも持つ会社が「全店で整備士を募集します」と送ったら、最初の返信は「どこで働くのですか」でした。**拠点の多い会社のスカウトは、会社としてではなく、一つの拠点の仕事として書き始めるのが基本です。** 広げるのは、その型ができてからで遅くありません。始める拠点の選び方から、条件の差や異動の伝え方、拠点どうしの重なりの防ぎ方までを見ていきます。

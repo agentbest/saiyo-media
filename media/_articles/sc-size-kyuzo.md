@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "急成長", "採用計画"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-kyuzo"
-related: ["sc-size-kyuzo-buntan", "sc-size-1000nin", "sc-size-10nin", "sc-size-30nin"]
+related: ["sc-size-kyuzo-buntan", "sc-size-kyuzo-daikou", "sc-size-kyuzo-kpi", "sc-size-1000nin"]
 ---
 
 先月頼まれた募集が、今月には別の仕事になっている。受注が伸び続ける会社の採用担当者が、最初にぶつかる壁です。業務用ソフトを提供する会社が、導入の支援、営業、開発を同時に増やそうとすると、どの部署も「うちが先だ」と言います。**伸びている時期のスカウトは、送る数を増やすことより、どの募集から動かし、月に何人まで受け入れるかを決めることから始まります。** 募集の順番、変わる要件の扱い、候補者への伝え方を、この会社の例でたどります。

@@ -9,7 +9,7 @@ tags: ["商社", "中途採用", "スカウト", "専門商社", "貿易事務"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-trading"
-related: ["sc-ind-trading-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-trading-daikou", "sc-ind-trading-tsumazuki", "sc-ind-trading-tsutaeru", "sc-ind-advertising"]
 ---
 
 送りたい相手を検索で見つけたら、勤務先が自社の大事な仕入先だった。売り手と買い手の間に立つ会社がスカウトを始めると、早い段階でこの問題に行き当たります。**だから探し始める前に、「取引先の社員にどう向き合うか」と「商材の知識と商流の経験のどちらを優先するか」の二つを決めておくことが、スカウトを止めない条件になります。** この記事では、鋼材、化学品、食品、機械、電子部品などを扱う専門商社を主に思い浮かべながら、相手の決め方から面談までを順に見ていきます。

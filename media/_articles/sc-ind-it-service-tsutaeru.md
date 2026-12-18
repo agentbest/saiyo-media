@@ -9,7 +9,7 @@ tags: ["SIer", "ITサービス", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-it-service-tsutaeru"
-related: ["sc-ind-it-service", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-it-service", "sc-ind-it-service-daikou", "sc-ind-it-service-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「プライム案件多数」「上流から下流まで」「幅広い業界のお客様」。SIerのスカウト文面で見かける三つの言葉です。どれも誤りではないのに、読んだ人には疑問が残ります。多数とはどのくらいか。自分が入るのはどの工程か。配属は誰が決めるのか。**結論から言うと、ITサービス・SIerが文面で伝えたいのは、案件の立派さより「どの立場で、どの工程に入り、次の仕事がどう決まるか」です。** この記事では、その三つを守秘に配慮しながら書く方法を、文例とともに説明します。

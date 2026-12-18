@@ -9,7 +9,7 @@ tags: ["スカウト", "地方採用", "中小企業", "Uターン", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-local"
-related: ["sc-ind-local-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-local-tsumazuki", "sc-ind-local-daikou", "sc-ind-local-tsutaeru", "sc-ind-advertising"]
 ---
 
 求人を出しても、応募してくるのは同じ町の同じ顔ぶれ。工場長はあと数年で引退の年を迎え、生産の段取りを引き継ぐ人が見つからない。総務の担当者が、給与計算の合間に採用も見ている。地方の中小企業では、こうした状況でスカウトを検討し始めることがよくあります。**進め方の要は、相手を「通える人」「戻りたい人」「移ってもよい人」に分け、それぞれ別の段取りで会うことです。** 社員数十名の金属加工の会社が、生産管理の経験者を探す例で考えていきます。

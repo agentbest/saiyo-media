@@ -9,7 +9,7 @@ tags: ["スカウト", "兼務", "役割分担", "管理部門"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-30nin-buntan"
-related: ["sc-size-30nin", "sc-size-nigaku-buntan", "sc-size-100nin-buntan", "sc-size-10nin-buntan"]
+related: ["sc-size-30nin", "sc-size-30nin-kpi", "sc-size-30nin-daikou", "sc-size-nigaku-buntan"]
 ---
 
 給与の締め、入退社の手続き、備品の発注、来客の対応。社員30人前後の会社で採用を受け持つ人の机には、たいていこれだけの仕事が先に載っています。そこへ「来月からスカウトも」と頼めば、月末には手が止まります。**この規模の分担は、兼務の担当者が動けない週を先に外し、残りを社長と部門長に割り振る順で考えます。** 担当者の頑張りを前提にした時間割は、最初の締め日で崩れるからです。

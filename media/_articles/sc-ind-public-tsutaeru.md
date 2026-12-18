@@ -9,7 +9,7 @@ tags: ["スカウト文面", "公共・団体", "例文", "経験者採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-public-tsutaeru"
-related: ["sc-ind-public", "sc-ind-advertising-tsutaeru", "sc-ind-agri-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-public", "sc-ind-public-daikou", "sc-ind-public-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「当財団は、地域文化の振興に寄与することを目的として設立され……」。定款の一節をそのまま載せた案内は、正確ではあっても、民間で働く人には仕事の姿が見えません。何をする職場なのか、自分に何を期待しているのかが読み取れないからです。**公共・団体の文面では、使命を語るのは一行にとどめ、「担当する事業」「仕事の進め方」「雇用の決まり」の三つを日常の言葉で伝えます。** そのうえで、公募の案内であることをはっきり示します。言葉の直し方と例文を、順に見ていきましょう。

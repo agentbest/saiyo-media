@@ -9,7 +9,7 @@ tags: ["スカウト文面", "メディア", "出版", "編集者", "例文"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-media-tsutaeru"
-related: ["sc-ind-media", "sc-ind-advertising-tsutaeru", "sc-ind-agri-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-media", "sc-ind-media-daikou", "sc-ind-media-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 編集者は、受け取ったスカウトに赤を入れながら読みます。主語のずれ、言い古された表現、読み手を想像していない段落。職業の癖なので止められません。とはいえ、文章の巧さだけで会う気になるわけでもないのです。**メディア・出版の文面で伝えるべきは、誰に読まれている媒体か、企画がどう通るか、広告と編集の間にどんな線があるかの三つです。** 媒体名の知名度に頼らず、この三つをどう書くか。編集、記者、販売や広告の担当への書き分けも含めて説明します。

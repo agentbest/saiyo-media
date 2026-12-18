@@ -9,7 +9,7 @@ tags: ["スカウト文面", "スタートアップ", "例文", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-startup-tsutaeru"
-related: ["sc-ind-startup", "sc-ind-advertising-tsutaeru", "sc-ind-care-tsutaeru", "sc-ind-hr-tsutaeru"]
+related: ["sc-ind-startup", "sc-ind-startup-daikou", "sc-ind-startup-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 聞いたことのない社名から、代表を名乗る人のメッセージが届く。内容は「業界を変える」「第二創業期」「圧倒的な成長」。受け取った人がまず考えるのは、魅力よりも「この会社は大丈夫だろうか」でしょう。**スタートアップの文面は、大きな夢を語る前に、事業がいまどこにいて、何がまだ決まっていないのかを伝えるところから始めます。** 弱みをさらすようで勇気が要りますが、伏せても相手は検索して気づきます。どんな順番で、どんな言葉で書けばよいかを見ていきます。

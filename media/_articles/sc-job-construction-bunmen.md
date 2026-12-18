@@ -9,7 +9,7 @@ tags: ["施工管理", "建設業", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-construction-bunmen"
-related: ["sc-job-construction-senkou", "sc-job-construction-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-construction-casual", "sc-job-construction-jitai", "sc-job-construction-kenmei", "sc-job-construction-kyujin"]
 ---
 
 朝礼を終え、職人の配置を確かめ、写真を撮り、夕方に事務所へ戻って書類をまとめる。施工管理の人がスカウトを読むのは、そんな一日の合間か、帰りの電車の中です。「地図に残る仕事」という言葉に胸が動く人もいますが、いまの働き方に悩んでいる人が先に知りたいのは別のことです。**工事の種類、現場の場所、書類や写真を誰が受け持つか。この三つが書いてあれば、次の職場での一日を想像してもらえます。** この記事では、三つの書き方と、経歴の読み方、例文を紹介します。

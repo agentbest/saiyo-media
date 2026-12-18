@@ -9,7 +9,7 @@ tags: ["ホテル業界", "観光業界", "中途採用", "スカウト", "支�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-hotel"
-related: ["sc-ind-hotel-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-hotel-tsutaeru", "sc-ind-hotel-tsumazuki", "sc-ind-hotel-daikou", "sc-ind-advertising"]
 ---
 
 お客様が休む日に働き、お客様が眠っている間にも誰かが起きている。宿泊や観光の仕事をする人は、世の中の予定表と少しずれた暮らしをしています。平日の昼に届いた連絡を、夜勤明けに読むことも珍しくありません。**中途スカウトを進めるコツは、施設の型ごとに求める人を分けることと、連休や観光シーズンの谷に合わせて送り、返信の遅さを関心の薄さと取り違えないことです。** この記事では、ビジネスホテル、リゾート、旅館、観光施設、旅行会社を例に、職種ごとの探し方から館内を見せる面談までを整理します。

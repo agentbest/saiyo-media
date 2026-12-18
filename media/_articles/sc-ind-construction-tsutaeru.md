@@ -9,7 +9,7 @@ tags: ["建設業", "不動産業", "スカウト文面", "施工管理", "不�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-construction-tsutaeru"
-related: ["sc-ind-construction", "sc-ind-advertising-tsutaeru", "sc-ind-agri-tsutaeru", "sc-ind-auto-tsutaeru"]
+related: ["sc-ind-construction", "sc-ind-construction-tsumazuki", "sc-ind-construction-daikou", "sc-ind-advertising-tsutaeru"]
 ---
 
 「地図に残る仕事です」「頑張った分だけ稼げます」。建設と不動産のスカウトで、経験者が何度も目にしてきた言葉です。業界を知る人ほど、こうした決まり文句の先にある現場の数や休みの取り方を気にします。**結論から言うと、文面で先に伝えるのは、何を建て、何を扱い、一人がどこまで受け持つかという「持ち場」の説明です。** この記事では、工事と物件の示し方、職種別の例文、報酬や休みの書き方を整理します。

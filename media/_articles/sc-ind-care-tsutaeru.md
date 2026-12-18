@@ -9,7 +9,7 @@ tags: ["スカウト文面", "介護", "福祉", "中途採用", "例文"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-care-tsutaeru"
-related: ["sc-ind-care", "sc-ind-advertising-tsutaeru", "sc-ind-hr-tsutaeru", "sc-ind-logistics-tsutaeru"]
+related: ["sc-ind-care", "sc-ind-care-daikou", "sc-ind-care-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「寄り添うケア」「笑顔があふれる施設」。介護や福祉の経験者は、こうした言葉を何度も読んできました。嘘だと思うわけではなく、どこの法人も同じことを書くので、違いが分からないのです。**経験者に届くのは、夜の体制、意見が割れたときのケアの決め方、記録にかかる手間といった、働く人の一日が見える情報です。** ここでは、理念を具体に置き換える手順と、管理者候補・相談職・支援員それぞれに書く内容を、例文の直し方と合わせて示します。

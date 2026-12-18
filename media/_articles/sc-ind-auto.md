@@ -9,7 +9,7 @@ tags: ["自動車業界", "モビリティ", "中途採用", "スカウト", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-auto"
-related: ["sc-ind-auto-tsutaeru", "sc-ind-manufacturing", "sc-ind-advertising", "sc-ind-agri"]
+related: ["sc-ind-auto-tsumazuki", "sc-ind-auto-tsutaeru", "sc-ind-auto-daikou", "sc-ind-manufacturing"]
 ---
 
 「車両部品の設計を担当」。候補者の職務経歴が、この一行で終わっていることがあります。発売前の車の話は社外に書けないため、力のある技術者ほど説明が短くなるのです。**クルマづくりに関わる会社のスカウトは、どの部位の、どの工程の人を採るのかを自社側で細かく決め、短い経歴からその断片を読み取る準備をしてから始めます。** この記事では、完成車メーカー、部品メーカー、車載ソフトの会社、販売・整備の会社、移動サービスの会社を例に、探す相手の決め方と社内の分担を説明します。

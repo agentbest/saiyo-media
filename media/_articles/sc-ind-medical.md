@@ -9,7 +9,7 @@ tags: ["医療業界", "ヘルスケア", "中途採用", "スカウト", "医�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-medical"
-related: ["sc-ind-medical-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-medical-tsumazuki", "sc-ind-medical-tsutaeru", "sc-ind-medical-daikou", "sc-ind-advertising"]
 ---
 
 病院の事務長が探す「医療の経験者」と、健康アプリの会社が探す「医療の経験者」は、ほとんど別の人です。前者は診療報酬や施設の運営を知る人、後者は現場の困りごとを製品に翻訳できる人を思い浮かべています。**結論から言うと、医療・ヘルスケアの中途スカウトは、「患者の近くで働く仕事か、それを支える側か、製品やサービスを作る側か」を分けるところから始めます。** 分け方によって、使う手段も、面談に出る人も変わります。この記事では、資格、経歴、決裁、情報の扱いの順に進め方を整理します。

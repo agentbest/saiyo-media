@@ -9,7 +9,7 @@ tags: ["選考設計", "コールセンター", "スーパーバイザー", "面
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-call-senkou"
-related: ["sc-job-call-bunmen", "sc-job-call-target", "sc-job-is-senkou", "sc-job-it-consul-senkou"]
+related: ["sc-job-call-bunmen", "sc-job-call-casual", "sc-job-call-jitai", "sc-job-call-kenmei"]
 ---
 
 コールセンターの経験者は、電話でもオンラインでも、落ち着いた声で感じよく話します。面接官はつい「この人なら大丈夫」と思いますが、その話し方は毎日の仕事で磨かれたもので、経験者の多くに備わっています。そこだけを見ていると、候補者の違いが分かりません。**結論から言うと、コールセンターの選考は、話し方の良さを出発点と考え、困った電話をどう引き取り、隣の担当者をどう助けるかを題材で確かめると判断しやすくなります。** この記事では、返信のあとの面談から条件の説明まで、窓口の仕事に合わせた進め方を紹介します。

@@ -9,7 +9,7 @@ tags: ["施工管理", "建設業", "選考設計", "面接", "現場見学"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-construction-senkou"
-related: ["sc-job-construction-bunmen", "sc-job-construction-target", "sc-job-call-senkou", "sc-job-consultant-senkou"]
+related: ["sc-job-construction-bunmen", "sc-job-construction-casual", "sc-job-construction-jitai", "sc-job-construction-kenmei"]
 ---
 
 「話は聞いてみたいのですが、いまの現場が終わるまでは動けません」。施工管理の人からよく返ってくる言葉です。断りの返事にも読めますが、引き渡しまで責任を持ちたいという意思の表れでもあります。**選考につなぐには、工事の完成時期を起点に日程を引き、会う時間と場所を現場の都合に寄せ、最初に任せる現場まで早めに見せることです。** この記事では、返信をもらってから入社日が決まるまでを、建設の仕事の流れに沿って説明します。

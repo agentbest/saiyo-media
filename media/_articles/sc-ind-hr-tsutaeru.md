@@ -9,7 +9,7 @@ tags: ["スカウト文面", "人材サービス", "キャリアアドバイザ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-hr-tsutaeru"
-related: ["sc-ind-hr", "sc-ind-advertising-tsutaeru", "sc-ind-care-tsutaeru", "sc-ind-logistics-tsutaeru"]
+related: ["sc-ind-hr", "sc-ind-hr-tsumazuki", "sc-ind-hr-daikou", "sc-ind-advertising-tsutaeru"]
 ---
 
 「この文面、差し込みは会社名だけだな」。人材サービスで働く人は、スカウトを受け取ると作り手の目で読みます。自分も同じものを書いてきたからです。ほめ言葉の型も、返信を促す言い回しも、手の内はすべて知られています。**技巧で勝負せず、目標の立て方、求職者の集め方、企業と求職者の間でどう振る舞うかという、仕事の内側を明かすのが近道です。** この記事では、何をどの順で明かすか、職ごとに何が違うか、例文をどう直すかを扱います。

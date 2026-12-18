@@ -9,7 +9,7 @@ tags: ["スカウト文面", "ドライバー", "物流", "倉庫管理", "中�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-logistics-bunmen"
-related: ["sc-job-logistics-target", "sc-job-logistics-senkou", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-logistics-casual", "sc-job-logistics-jitai", "sc-job-logistics-kenmei", "sc-job-logistics-kyujin"]
 ---
 
 トラックの運転を仕事にする人がスカウトを読むのは、荷待ちの駐車場や、帰庫したあとの休憩室です。画面を開いて数行で、どんな車で何を運ぶ仕事かが分からなければ、そこで閉じられます。**結論から言うと、物流・ドライバーへの文面は、熱意を語る文章より、車両・荷物・積み下ろし・帰庫の時刻を先に並べるほうが響きます。** この記事では、ドライバーと倉庫や配車の担当者を分けて、経歴の拾い方、例文、書きにくい事情の伝え方を説明します。

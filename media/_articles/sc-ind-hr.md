@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "人材サービス", "キャリアアド
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-hr"
-related: ["sc-ind-hr-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-hr-tsumazuki", "sc-ind-hr-daikou", "sc-ind-hr-tsutaeru", "sc-ind-advertising"]
 ---
 
 毎日スカウトを送っている会社ほど、自分たちの社員を採るスカウトが後回しになる。紹介、派遣、求人広告、採用代行といった人材サービスの会社では、こうした逆転がよく起きます。しかも受け取る側の多くは、文面を見る目の肥えた同業者です。**要点は、求職者向けの連絡と自社の採用を、差出人・文面・記録のすべてで分けることです。** 混ざったままだと、相手は「仕事の紹介なのか、この会社への誘いなのか」で戸惑います。その分け方から、探す相手、送り手、振り返りまでを説明します。

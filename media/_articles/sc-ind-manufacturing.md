@@ -9,7 +9,7 @@ tags: ["製造業", "中途採用", "スカウト", "生産技術", "工場採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-manufacturing"
-related: ["sc-ind-manufacturing-tsutaeru", "sc-ind-auto", "sc-ind-advertising", "sc-ind-agri"]
+related: ["sc-ind-manufacturing-tsumazuki", "sc-ind-manufacturing-daikou", "sc-ind-manufacturing-tsutaeru", "sc-ind-auto"]
 ---
 
 プレスの金型が分かる人がほしいのに、「生産技術」で検索すると、組立ラインの自動化をしてきた人や半導体の装置担当まで並ぶ。製造業のスカウトは、職種名だけで探すと対象がぼやけます。**結論から言うと、先に決めるのは「どの工程の、どの困りごとを解いてもらうか」です。** 工程が決まれば、検索に使う言葉も、送り主も、見学で見せる設備も続けて決まります。この記事では、本社の人事と工場が一緒に進める流れを、募集の整理から選考まで順に説明します。

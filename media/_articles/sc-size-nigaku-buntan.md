@@ -9,7 +9,7 @@ tags: ["スカウト", "兼務", "役割分担", "時間管理"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-nigaku-buntan"
-related: ["sc-size-nigaku", "sc-size-30nin-buntan", "sc-size-100nin-buntan", "sc-size-10nin-buntan"]
+related: ["sc-size-nigaku", "sc-size-nigaku-kpi", "sc-size-nigaku-daikou", "sc-size-30nin-buntan"]
 ---
 
 分担表を作ったのに、うまくいかない。探すのは担当者、会うのは部署の課長、日程は担当者。採用の仕事はきれいに分けたはずなのに、担当者は今日も請求書の束を前にして、スカウトの画面を開けずにいます。**結論から言うと、採用担当が兼務の会社で分けるべきなのは、採用の仕事より先に「本業の仕事」です。** 本業を一つも手放さないまま採用の分担だけを決めても、担当者の一日は増えません。この記事では、本業の仕分け方、上司や同僚への頼み方、募集する部署の持ち分、週の時間割の作り方を説明します。

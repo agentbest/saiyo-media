@@ -9,7 +9,7 @@ tags: ["建設業", "不動産業", "施工管理", "中途採用", "スカウ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-construction"
-related: ["sc-ind-construction-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-construction-tsumazuki", "sc-ind-construction-tsutaeru", "sc-ind-construction-daikou", "sc-ind-advertising"]
 ---
 
 「興味はありますが、いまの現場が終わるまでは動けません」。施工管理の人にスカウトを送ると、こうした返事をもらうことがあります。断りに見えて、実は入社時期の相談です。**結論から言うと、建設・不動産の中途スカウトは、募集の期限で区切るより、候補者が抱える現場や契約の切れ目に合わせて長く付き合う形で組むのが現実的です。** この記事では、仕事の分け方、資格の見方、連絡の取り方、引き継ぎを見込んだ選考の順に説明します。

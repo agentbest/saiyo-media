@@ -9,7 +9,7 @@ tags: ["スカウト", "採用チーム", "役割分担", "工数管理"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-300nin-buntan"
-related: ["sc-size-300nin", "sc-size-100nin-buntan", "sc-size-10nin-buntan", "sc-size-30nin-buntan"]
+related: ["sc-size-300nin", "sc-size-300nin-kpi", "sc-size-300nin-daikou", "sc-size-100nin-buntan"]
 ---
 
 採用チームに三人から四人。事業部は五つ以上あり、開いている募集は季節によって増えたり減ったりする。社員が三百人前後の会社では、人手がまったくないわけではないのに、全員が忙しく、誰が何に時間を使っているかは見えにくくなります。**分担を考えるなら、募集を人数で割る前に、一つの募集を動かすのにかかる時間を工程ごとに見積もることです。** 見積もりがあれば、足りないのが人なのか、承認の速さなのか、面談に出る社員なのかを分けて話せます。

@@ -9,7 +9,7 @@ tags: ["スカウト", "小規模企業", "役割分担", "時間の使い方"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-10nin-buntan"
-related: ["sc-size-10nin", "sc-size-100nin-buntan", "sc-size-300nin-buntan", "sc-size-30nin-buntan"]
+related: ["sc-size-10nin", "sc-size-10nin-kpi", "sc-size-10nin-daikou", "sc-size-100nin-buntan"]
 ---
 
 返信が届いていたのに、気づいたのは三日後だった。社長が現場に出ずっぱりの会社では、悪気がなくてもこうなります。人事部どころか、事務を専門にする人もいない。そんな会社で分担と言われても、分ける相手がいないと感じるかもしれません。**それでも、社員10人までの会社のスカウトは、社長一人ではなく「社長ともう一人」の二人組で回すことを勧めます。** もう一人の役目は、候補者を探すことではなく、止まっていると知らせることです。

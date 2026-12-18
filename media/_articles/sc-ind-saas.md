@@ -9,7 +9,7 @@ tags: ["SaaS", "中途採用", "スカウト", "ダイレクトリクルーテ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-saas"
-related: ["sc-ind-saas-tsutaeru", "sc-ind-education", "sc-ind-advertising", "sc-ind-agri"]
+related: ["sc-ind-saas-daikou", "sc-ind-saas-tsumazuki", "sc-ind-saas-tsutaeru", "sc-ind-education"]
 ---
 
 契約は増えているのに、導入支援が追いつかず解約の相談が届く。SaaSの会社で採用が急ぎになるのは、こうした偏りが表に出たときです。営業も、カスタマーサクセスも、エンジニアも足りないように見えますが、全職種へ同時に声をかけると、どの面談も中途半端になります。**結論から言うと、SaaSの中途スカウトは、契約から継続までの流れで最も詰まっている工程を一つ選び、そこを担う職種から始めるのが進めやすい形です。** この記事では、職種の選び方、探す相手の広げ方、週の回し方、面談の中身を順に整理します。

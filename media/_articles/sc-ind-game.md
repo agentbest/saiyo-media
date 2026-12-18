@@ -9,7 +9,7 @@ tags: ["スカウト", "ゲーム業界", "エンタメ業界", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-game"
-related: ["sc-ind-game-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-game-tsumazuki", "sc-ind-game-tsutaeru", "sc-ind-game-daikou", "sc-ind-advertising"]
 ---
 
 試作が通り、いよいよ量産に入る。ところが背景を作る人も、サーバーを組む人も足りない。ゲームの開発現場でスカウトが始まるのは、たいていこの時点です。ライブや映像の制作でも、企画が決まってから人を探し始める流れは変わりません。**先に押さえたいのは、作品名やジャンルではなく「どの工程を担当してきたか」で相手を探し、制作の山が来る前に面談の枠を取っておくことです。** この記事では、運営中のスマートフォンゲームと新作を抱える会社を例に、募集の分け方から現場との分担までを整理します。

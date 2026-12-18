@@ -9,7 +9,7 @@ tags: ["スカウト", "シリーズA", "役割分担", "権限移譲"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-series-a-buntan"
-related: ["sc-size-series-a", "sc-size-100nin-buntan", "sc-size-10nin-buntan", "sc-size-300nin-buntan"]
+related: ["sc-size-series-a", "sc-size-series-a-kpi", "sc-size-series-a-daikou", "sc-size-100nin-buntan"]
 ---
 
 創業から今日まで、社員の面談には代表が全員分出てきた。その自負がある会社ほど、資金調達のあとで採用が滞ります。候補者は増えたのに、代表の予定表は投資家と顧客で埋まり、最終の判断だけが列を作るからです。**結論から言うと、シリーズA前後のスカウトの分担は、代表の仕事を部門の責任者へ、一つずつ順番に移す作業として考えます。** 一度に渡すと基準がばらつき、渡さなければ代表のところで止まります。この記事では、移す順番と、採用担当の一人目を迎えたときの役割、週の時間の置き方を説明します。

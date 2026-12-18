@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "地方企業", "役割分担"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-chiho-buntan"
-related: ["sc-size-chiho", "sc-size-first-buntan", "sc-size-kyuzo-buntan", "sc-size-multi-buntan"]
+related: ["sc-size-chiho", "sc-size-chiho-daikou", "sc-size-chiho-kpi", "sc-size-first-buntan"]
 ---
 
 「冬は道が凍りますか」「妻の仕事は見つかりそうですか」。木の家具を作る会社が、都市部で働く製品企画の経験者と話したとき、出てきたのは仕事以外の質問でした。人事の担当者は地元の生まれで、よそから来た人の苦労が分かりません。**離れた土地の会社の分担では、選考の役割に加えて「暮らしに答える人」と「来社の日を仕切る人」を置きます。** 時間の面では、夜の面談と来社の一日が大きな山です。家具の会社を例に、無理なく続く組み方を考えます。

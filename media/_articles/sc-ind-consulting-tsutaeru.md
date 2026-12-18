@@ -9,7 +9,7 @@ tags: ["コンサルティング", "スカウト文面", "コンサルタント"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-consulting-tsutaeru"
-related: ["sc-ind-consulting", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-consulting", "sc-ind-consulting-daikou", "sc-ind-consulting-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 コンサルティングの仕事は、外から見えにくいものです。製品の写真も、お店もありません。お客様の名前も出せないことが多い。その結果、文面は「経営課題の解決」「変革の伴走」といった言葉で埋まります。**結論から言うと、コンサルティングの会社が伝えたいのは、誰の、どんな困りごとに、どこまで関わるかという一つの案件の姿です。** そのうえで、案件の決まり方と働き方を添えます。この記事では、案件の見せ方、負担の伝え方、階層による違い、文例を順に紹介します。

@@ -9,7 +9,7 @@ tags: ["Web開発", "アプリ開発", "中途採用", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-web"
-related: ["sc-ind-web-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-web-tsumazuki", "sc-ind-web-daikou", "sc-ind-web-tsutaeru", "sc-ind-advertising"]
 ---
 
 Webサイトやアプリは、完成品を誰でも触れます。採る側は候補者の手がけたものを見られますし、候補者も会社の仕事を事前に確かめられます。この「お互いに見える」ことが、Web・アプリ開発のスカウトの特徴です。**結論から言うと、進め方の軸は、受託と自社開発のどちらの働き方かをはっきりさせ、公開物を見たうえで理由のある声かけをすることです。** この記事では、少人数の開発会社でも回せる形を前提に、探し方、実績の見方、会う順番を説明します。

@@ -9,7 +9,7 @@ tags: ["製造業", "スカウト文面", "中途採用", "部品メーカー", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-manufacturing-tsutaeru"
-related: ["sc-ind-manufacturing", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-manufacturing", "sc-ind-manufacturing-daikou", "sc-ind-manufacturing-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「創業以来培った高い技術力で、ものづくりを支えています」。製造業のスカウト文面でよく見る書き出しですが、これを受け取った技術者には、何を作る会社なのかも、自分が何をするのかも分かりません。**結論から言うと、先に書くのは「その製品がどこで働いているか」と「入社した人がどの工程をどこまで変えられるか」の二つです。** この記事では、名前を知られていない部品や素材の会社でも使える伝え方を、職種別の例とあわせて整理します。

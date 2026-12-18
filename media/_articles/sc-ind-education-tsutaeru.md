@@ -9,7 +9,7 @@ tags: ["教育業界", "スカウト文面", "中途採用", "学習塾", "学�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-education-tsutaeru"
-related: ["sc-ind-education", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-education", "sc-ind-education-daikou", "sc-ind-education-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「子どもたちの未来のために」。教育に関わる会社のスカウト文面は、書き出しがよく似ています。思いに嘘はなくても、受け取る側は同じ志の文章を何本も読んでいます。**差がつくのは志の強さではなく、その志が授業や面談のどの行動に表れているかを書けるかどうかです。** あわせて、授業以外の仕事と勤務の時間帯を先に明かすと、現場を知る人ほど安心して返事をくれます。この記事では、書く項目と順番、理念の言い換え方、事業ごとの文面例を紹介します。

@@ -9,7 +9,7 @@ tags: ["医療", "介護", "看護師", "スカウト対象", "採用要件"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-medical-target"
-related: ["sc-job-medical-bunmen", "sc-job-medical-senkou", "sc-job-construction-target", "sc-job-consultant-target"]
+related: ["sc-job-medical-bunmen", "sc-job-medical-casual", "sc-job-medical-jitai", "sc-job-medical-kenmei"]
 ---
 
 「看護師が一人辞めるので、看護師を一人採る」。病院でも介護施設でも、補充の採用はこう始まりがちです。しかし、辞める人の勤務表を広げてみると、足りなくなるのは早朝の採血だったり、夕方の送迎だったり、夜の見守りだったりします。**対象を決める前に、人ではなく時間帯と仕事で不足を書き出すと、資格の要る人を探すのか、別の職種で支えられるのかが見えてきます。** この記事では、病院、診療所、介護施設、訪問の事業所に共通する決め方を、順に説明します。

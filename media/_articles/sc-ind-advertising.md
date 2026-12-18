@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "広告", "マーケティング", "広�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-advertising"
-related: ["sc-ind-advertising-tsutaeru", "sc-ind-agri", "sc-ind-auto", "sc-ind-care"]
+related: ["sc-ind-advertising-tsumazuki", "sc-ind-advertising-daikou", "sc-ind-advertising-tsutaeru", "sc-ind-agri"]
 ---
 
 同じ「プランナー」でも、ある会社では調査と戦略を考える人、別の会社では進行を仕切る人を指します。広告・マーケティングの会社が肩書で検索すると、望んだ相手に届かないのはこのためです。**スカウトを進める鍵は、案件の流れのどこで手を動かしてきたかを見ること、そして相手の話せる範囲に配慮して実績を聞くことです。** 本記事は、代理店、制作会社、運用の専門会社など、広告を仕事にする会社の採用担当者に向けて、探し方から選考までを順に説明します。

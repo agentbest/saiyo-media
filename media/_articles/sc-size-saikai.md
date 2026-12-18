@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "採用の再開", "求人票の見直し
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-size-saikai"
-related: ["sc-size-saikai-buntan", "sc-size-1000nin", "sc-size-10nin", "sc-size-30nin"]
+related: ["sc-size-saikai-buntan", "sc-size-saikai-daikou", "sc-size-saikai-kpi", "sc-size-1000nin"]
 ---
 
 共有フォルダの奥から、前回の採用で使った求人票が出てきた。日付は何年も前で、書かれた部署はもうありません。印刷会社がデザインの担当者を久しぶりに募集するとき、ここから始まることがあります。**採用の間が空いた会社がスカウトを始めるときは、古い求人票を直すより、止まっていた間に何が変わったかを先に書き出すほうが早道です。** 変わったことは、そのまま候補者への説明になります。点検する順番から最初の送信までを、この印刷会社の例で見ていきます。

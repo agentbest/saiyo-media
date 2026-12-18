@@ -9,7 +9,7 @@ tags: ["スカウト対象", "店長", "店舗運営", "ターゲット設計", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-store-target"
-related: ["sc-job-store-bunmen", "sc-job-store-senkou", "sc-job-bizdev-target", "sc-job-call-target"]
+related: ["sc-job-store-bunmen", "sc-job-store-casual", "sc-job-store-kenmei", "sc-job-store-jitai"]
 ---
 
 売上の良い店の店長を探して声をかけたのに、自社の店では力を出せなかった。店舗を持つ会社では、こうした話がときどき聞かれます。繁盛店を守ることと、人の入れ替わりが激しい店を落ち着かせることは、別の仕事だからです。**結論から言うと、店長のスカウト対象は、業態の一致より先に「任せる店がいまどんな状態か」を決め、その状態を経験した人から探すのが近道です。** この記事では、店の状態の見分け方、業態をまたいで探すときの目の付けどころ、通える範囲の考え方を順に整理します。

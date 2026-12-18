@@ -9,7 +9,7 @@ tags: ["スカウト", "中途採用", "編集者", "出版", "メディア"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-media"
-related: ["sc-ind-media-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-media-tsumazuki", "sc-ind-media-daikou", "sc-ind-media-tsutaeru", "sc-ind-advertising"]
 ---
 
 編集者や記者の仕事は、本屋の棚にも画面の上にも残っています。署名記事、担当した本の奥付、連載の一覧。経歴書を読む前に、仕事そのものを読める珍しい業界です。**メディア・出版のスカウトは、公開された仕事を一つ読み込み、その裏で相手が何を決めたのかを尋ねる形で進めると、会う理由が生まれます。** 多くの人へ広く送るやり方とは時間の使い方が異なります。以下では、探す職の決め方、経験の見分け方、校了に合わせた動き方、選考の組み立てまでを取り上げます。

@@ -9,7 +9,7 @@ tags: ["フィンテック", "金融", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-fintech-tsutaeru"
-related: ["sc-ind-fintech", "sc-ind-advertising-tsutaeru", "sc-ind-auto-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-fintech", "sc-ind-fintech-daikou", "sc-ind-fintech-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「金融の常識を変える」。フィンテックの会社が使いたくなる言葉です。しかし、銀行や証券会社で働いてきた人には、これまでの仕事を否定されたように響くことがあります。ITの業界にいる人には、何を作る会社なのかが分かりません。**結論から言うと、金融・フィンテックの文面で伝えたいのは、壮大な変革より「誰のお金が、どこからどこへ動き、その途中で何を守っているか」です。** この記事では、事業、決まり、判断の進め方を、読み手に合わせて説明する方法を紹介します。

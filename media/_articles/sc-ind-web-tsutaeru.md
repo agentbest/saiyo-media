@@ -9,7 +9,7 @@ tags: ["Web開発", "アプリ開発", "スカウト文面", "受託開発"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-web-tsutaeru"
-related: ["sc-ind-web", "sc-ind-advertising-tsutaeru", "sc-ind-agri-tsutaeru", "sc-ind-auto-tsutaeru"]
+related: ["sc-ind-web", "sc-ind-web-daikou", "sc-ind-web-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 React、TypeScript、Flutter、AWS。技術の名前を並べれば、Webやアプリの開発者には伝わる。そう考えて作られた文面は多いものの、並びが似ているほど会社の違いは消えていきます。**結論から言うと、Web・アプリ開発の会社が伝えたいのは、技術の一覧ではなく「何を作るかが誰とどう決まり、公開した後にどこまで関われるか」です。** 技術はその説明の中に置くと意味を持ちます。この記事では、決まり方、触れるもの、負担、文例の順に書き方を見ていきます。

@@ -9,7 +9,7 @@ tags: ["施工管理", "建設業", "スカウト対象", "採用要件"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-construction-target"
-related: ["sc-job-construction-bunmen", "sc-job-construction-senkou", "sc-job-consultant-target", "sc-job-it-consul-target"]
+related: ["sc-job-construction-bunmen", "sc-job-construction-casual", "sc-job-construction-jitai", "sc-job-construction-kenmei"]
 ---
 
 受注の話は来ているのに、現場を預けられる人がいないので断っている。施工管理の採用は、こうした切実な事情から始まることが多いものです。急ぐあまり「一級の資格を持つ経験者」とだけ決めて探すと、同じ条件の会社が並ぶ中で、声をかけられる人が限られてしまいます。**先に見るべきは、これから始まる工事の一覧です。どの工事に、どの立場の人が足りないのかが分かれば、所長を探すのか、主任や担当でよいのかが決まります。** この記事では、工事の予定から対象を決める順番を説明します。

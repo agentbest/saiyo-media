@@ -9,7 +9,7 @@ tags: ["コンサルティング", "コンサルタント", "中途採用", "ス
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-consulting"
-related: ["sc-ind-consulting-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-consulting-tsumazuki", "sc-ind-consulting-tsutaeru", "sc-ind-consulting-daikou", "sc-ind-advertising"]
 ---
 
 提案が通ったのに、率いるマネージャーがいない。コンサルティングの会社では、人の不足がそのまま受けられる仕事の上限になります。とはいえ、優秀な人を階層を問わず集めようとすると、入社後の役割が重なります。**結論から言うと、コンサルティングの中途スカウトは、どの階層が詰まっているかを決め、ファームの経験者と事業会社の出身者で会い方を変えるのが要点です。** この記事では、パートナーやマネージャーの限られた時間を前提に、探す相手、面談、選考の進め方を説明します。

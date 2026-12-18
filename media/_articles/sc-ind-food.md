@@ -9,7 +9,7 @@ tags: ["飲食業", "中途採用", "スカウト", "店長採用", "料理長�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-food"
-related: ["sc-ind-food-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-food-tsumazuki", "sc-ind-food-tsutaeru", "sc-ind-food-daikou", "sc-ind-retail-tsumazuki"]
 ---
 
 ランチの片づけが終わり、夜の仕込みが始まるまでのわずかな間。店で働く人がスカウトを開くのは、そんな時間かもしれません。長い会社説明を読む余裕も、昼間の電話に出る余裕もない相手に、どう声をかけて会うところまで進めるか。**結論から言うと、飲食の中途スカウトは、店長や料理長など「一人で店の形が変わる役割」に絞り、店の営業時間を軸に手順を組むのが基本です。** この記事では、使う役割の決め方から、店で会う選考までを説明します。

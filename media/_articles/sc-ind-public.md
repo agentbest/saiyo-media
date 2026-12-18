@@ -9,7 +9,7 @@ tags: ["スカウト", "公共・団体", "財団法人", "経験者採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-public"
-related: ["sc-ind-public-tsutaeru", "sc-ind-advertising", "sc-ind-agri", "sc-ind-auto"]
+related: ["sc-ind-public-tsumazuki", "sc-ind-public-tsutaeru", "sc-ind-public-daikou", "sc-ind-advertising"]
 ---
 
 募集要項を公式サイトに載せ、期限まで待つ。集まるのは、もともと団体の名前を知っていた人が中心で、情報システムや広報の経験者からの応募は少ない。財団法人や協同組合、自治体の関連団体で経験者採用に携わる方なら、思い当たる流れかもしれません。**スカウトは、公募に代わるものではなく、募集があることを知らせる案内として組み込むと無理なく始められます。** 選考の手続きと公平さは、いままでどおり守ります。この記事では、規程の確認から、年度の予定への落とし込み、問い合わせへの対応の決まりまでを扱います。

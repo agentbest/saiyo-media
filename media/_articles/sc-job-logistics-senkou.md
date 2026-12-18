@@ -9,7 +9,7 @@ tags: ["選考設計", "ドライバー", "物流", "面接", "安全"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-logistics-senkou"
-related: ["sc-job-logistics-bunmen", "sc-job-logistics-target", "sc-job-call-senkou", "sc-job-construction-senkou"]
+related: ["sc-job-logistics-bunmen", "sc-job-logistics-casual", "sc-job-logistics-jitai", "sc-job-logistics-kenmei"]
 ---
 
 ドライバーの候補者に「履歴書と職務経歴書をデータで送ってください」と返したところ、そこで連絡が途絶えた。物流の会社では身に覚えのある話かもしれません。車で一日を過ごす人にとって、書類を作って送る作業は、面接に行くことより重い場合があります。**結論から言うと、物流・ドライバーの選考は、書類を待たずに短い電話から始め、車庫や倉庫を見る一日に面接と確認をまとめると、途中で切れにくくなります。** この記事では、電話、現地での面接、運転の記録の確認、条件の説明までを、実際の仕事の流れに沿って整理します。

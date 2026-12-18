@@ -9,7 +9,7 @@ tags: ["スカウト文面", "ゲーム業界", "エンタメ業界", "例文"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ind-game-tsutaeru"
-related: ["sc-ind-game", "sc-ind-advertising-tsutaeru", "sc-ind-agri-tsutaeru", "sc-ind-care-tsutaeru"]
+related: ["sc-ind-game", "sc-ind-game-daikou", "sc-ind-game-tsumazuki", "sc-ind-advertising-tsutaeru"]
 ---
 
 「一緒に最高の作品を作りませんか」。作品づくりに関わる人なら、一度は目にした誘い文句です。熱意はあるのに、読み終えても自分が何をするのかは分かりません。**ゲーム・エンタメの文面で伝えるべきなのは、作品の魅力より「あなたに任せるパート」と「いま制作のどの段階にいるか」です。** 好きで入った業界だからこそ、仕事としての中身が見えない誘いには慎重になります。ここでは、発表前の企画を抱えたままでも書ける伝え方を、3Dモデラーとライブ制作の例文とともに紹介します。
