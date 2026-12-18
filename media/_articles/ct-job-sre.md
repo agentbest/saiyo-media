@@ -9,7 +9,7 @@ tags: ["SRE", "インフラエンジニア", "求人広告", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-sre"
-related: ["ct-job-sre-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-sre-kyuyo", "ct-job-sre-media", "ct-job-sre-oubo", "ct-job-sre-renraku"]
 ---
 
 何も起きない日が、いちばんよい仕事をした日。システムの土台を支える人の成果は、外からは見えにくいものです。そのため求人広告でも「サーバーの構築・運用・保守」の一行で済まされ、夜中に呼ばれるのか、改善に手を付けられるのかが分からないまま公開されます。**結論から言うと、SRE・インフラエンジニアの原稿で伝えることは、何を守るのか、当番をどう回しているのか、どこまで自分の判断で変えてよいのかの三つです。** この三つを聞き出す方法と、載せ方を順に説明します。

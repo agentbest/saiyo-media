@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "求人票", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-kyujin"
-related: ["sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-kenmei", "sc-bizreach-kensaku"]
+related: ["sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-hozon", "sc-bizreach-kenmei"]
 ---
 
 ビズリーチで声をかける相手は、すでに別の会社やヘッドハンターからも連絡を受けている可能性があります。管理職や専門職ほど、届いた案内を並べて見比べる読み方になりやすいです。**結論から言うと、求人票は「見比べるための資料」、スカウト文は「なぜあなたに送ったかの説明」と割り切ると、どちらも短く強くなります。** この記事では、経理部門の責任者と生産技術の専門職を例に、何をどちらへ書くかを決める手順をまとめます。

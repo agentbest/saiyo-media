@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "スカウト代行", "運用代行", "管理職採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-daikou"
-related: ["sc-bizreach-casual", "sc-bizreach-jitai", "sc-bizreach-bunmen", "sc-bizreach-buntan"]
+related: ["sc-bizreach-casual", "sc-bizreach-jitai", "sc-bizreach-manager", "sc-bizreach-bunmen"]
 ---
 
 部門長の交代、新事業の立ち上げ、専門部署の増強。ビズリーチで募る役割には、社内でもまだ一部の人しか知らない話が含まれることがあります。だから、代行に出す範囲は「検索は任せる、面接は任せない」といった作業の線だけでは決まりません。**結論から言うと、まず社外に渡せる情報を決め、その情報だけで進められる作業を代行に出すのが、ビズリーチでの安全な切り分け方です。** この記事では、情報を三つに分け、そこから作業の範囲と名義、返信の受け方を決めるまでを説明します。

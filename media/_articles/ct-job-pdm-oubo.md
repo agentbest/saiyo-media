@@ -9,7 +9,7 @@ tags: ["プロダクトマネージャー", "PdM", "応募を増やす", "中途
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-pdm-oubo"
-related: ["ct-job-pdm", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-pdm", "ct-job-pdm-kyuyo", "ct-job-pdm-media", "ct-job-pdm-renraku"]
 ---
 
 企画、開発の進行、データの分析、営業の支援、採用、チームづくり。プロダクトマネージャーの求人を開くと、仕事の欄に会社の困りごとが全部並んでいることがあります。読んだ経験者は、期待の大きさより「優先順位を決められない会社なのだろう」と感じます。順番を決める専門家だからです。**結論から言うと、応募を増やすには、仕事の欄を増やすのではなく、この一人に解いてほしい課題を一つに絞って見せることが先です。** 絞り方と、届け先の広げ方、見切りの付け方を順に書きます。

@@ -9,7 +9,7 @@ tags: ["広報", "求人広告", "中途採用", "求人原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-pr"
-related: ["ct-job-pr-oubo", "ct-job-consultant", "ct-job-designer", "ct-job-is"]
+related: ["ct-job-pr-kyuyo", "ct-job-pr-oubo", "ct-job-pr-renraku", "ct-job-pr-media"]
 ---
 
 広報の仕事は、外から見える部分と中の仕事が大きく違います。取材に立ち会い、会社の顔として話す姿は目に入ります。一方で、発表文の言い回しを部署ごとに確かめ、数字の根拠を取り、公開の時刻を合わせる仕事は見えません。**広報の求人広告では、誰に向けた広報なのかと、表に出ない仕事の中身を先に書くことが、合う人に届く条件になります。** 原稿に載せる項目を、順番に整理します。

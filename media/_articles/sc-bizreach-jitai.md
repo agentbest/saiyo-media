@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "選考辞退", "管理職採用", "選考設計"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-jitai"
-related: ["sc-bizreach-casual", "sc-bizreach-daikou", "sc-bizreach-bunmen", "sc-bizreach-buntan"]
+related: ["sc-bizreach-casual", "sc-bizreach-daikou", "sc-bizreach-manager", "sc-bizreach-bunmen"]
 ---
 
 面接は好感触だったのに、最終の前に「今回は辞退します」と連絡が来る。管理職や専門職の選考でこれが続くと、候補者の熱意を疑いたくなります。**しかし、ビズリーチ経由の辞退でまず見直したいのは、役割と権限を会社がいつ確定させているかです。** 経験を積んだ人は、任される範囲が定まらない話には踏み切れません。辞退の原因を分け、選考のどこで何を決めるかを整理します。

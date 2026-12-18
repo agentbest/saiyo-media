@@ -9,7 +9,7 @@ tags: ["情シス", "社内SE", "応募を増やす", "求人広告", "中途採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-corp-it-oubo"
-related: ["ct-job-corp-it", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-corp-it", "ct-job-corp-it-kyuyo", "ct-job-corp-it-media", "ct-job-corp-it-renraku"]
 ---
 
 社内SEは、ITの仕事をしている人に関心を持たれやすい職種です。そのため「応募が来ない」だけでなく、「来るのに、頼みたい仕事と合わない」という悩みもよく起きます。**結論から言うと、応募者がどんな現場から来ているかを先に調べ、その人たちが何を期待して応募したのかに合わせて原稿を直します。** 数を増やす工夫は、ずれを直したあとに行います。この記事では、出身の見分け方、技術欄の減らし方、何でも屋への警戒の解き方、社内に詳しい人がいないときの選考までを説明します。

@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "KPI", "スカウト", "採用管理"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-kpi"
-related: ["sc-bizreach-buntan", "sc-bizreach-henshin", "sc-bizreach-kensaku", "sc-bizreach-timing"]
+related: ["sc-bizreach-buntan", "sc-bizreach-chiho", "sc-bizreach-eigyo", "sc-bizreach-engineer"]
 ---
 
 法務の責任者を一人採る。そのために今週スカウトを送った相手が、仮に八人だったとします。返信が一人なら良い週で、誰からも返事がなければ悪い週なのでしょうか。八人のうちの一人は、偶然で簡単に動きます。**ビズリーチで専門職や管理職を採るときは、率の上下を追うより、数を四つに絞り、一人ずつの理由を添えて読むほうが、次の一手が決まります。** 毎週の記録の付け方と、短い会議の回し方を説明します。

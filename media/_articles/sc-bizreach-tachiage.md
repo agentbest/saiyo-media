@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "立ち上げ", "スカウト運用", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-tachiage"
-related: ["sc-bizreach-saisou", "sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-kenmei"]
+related: ["sc-bizreach-hozon", "sc-bizreach-saisou", "sc-bizreach-shoki", "sc-bizreach-bunmen"]
 ---
 
 ビズリーチの利用が決まり、管理画面に入れるようになった日。最初に気になるのは検索画面ですが、ここで候補者を探し始めると、二週目あたりで手が止まりやすくなります。経験豊富な人から返信が来たのに、会う人も話す内容も決まっていない、という状態になるからです。**結論から言うと、最初の1か月は募集を一つに絞り、「返信が来たら誰が会うか」を決めてから送り始めるのが、結果として早道です。** 第1週から第4週まで、することと、しないことを分けて説明します。

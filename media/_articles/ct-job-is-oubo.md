@@ -9,7 +9,7 @@ tags: ["インサイドセールス", "応募を増やす", "中途採用", "求
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-is-oubo"
-related: ["ct-job-is", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-is", "ct-job-is-kyuyo", "ct-job-is-renraku", "ct-job-is-media"]
 ---
 
 インサイドセールスに向いている人の中には、この職種名を知らない人がいます。予約の受付で相手の事情を聞き出してきた人や、店頭で買う時期を見極めてきた人です。求人サイトでこの言葉を検索しないので、原稿がどれほど良くても出会えません。**応募を増やす見直しは、探されている言葉を足すことと、電話営業への不安を消すことの二本立てで進めます。** どちらから手をつけるかは、今どこで止まっているかで決まります。

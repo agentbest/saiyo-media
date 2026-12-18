@@ -9,7 +9,7 @@ tags: ["AMBI", "スカウト", "現場協力", "採用体制"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-buntan"
-related: ["sc-ambi-heiyou", "sc-ambi-henshin", "sc-ambi-kensaku", "sc-ambi-kpi"]
+related: ["sc-ambi-chiho", "sc-ambi-eigyo", "sc-ambi-engineer", "sc-ambi-furikaeri"]
 ---
 
 スカウトで「早い段階から仕事を任せます」と伝え、面談では人事が会社の概要を説明する。候補者が聞きたいのは、任された人が実際に何をしているかなのに、それを語れる人が席にいません。**結論から言うと、AMBIの運用は、任せる仕事を決める「上司」、日々の様子を語る「先輩社員」、連絡と進行を担う「人事」の三者で分けると組みやすくなります。** この記事では、三者の受け持ち、忙しい現場への頼み方、話し手と評価する人の分け方、入社後の育成につなぐ渡し方を紹介します。

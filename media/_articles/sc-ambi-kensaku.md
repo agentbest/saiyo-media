@@ -9,7 +9,7 @@ tags: ["AMBI", "検索条件", "スカウト", "若手採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-kensaku"
-related: ["sc-ambi-henshin", "sc-ambi-kpi", "sc-ambi-bunmen", "sc-ambi-buntan"]
+related: ["sc-ambi-engineer", "sc-ambi-henshin", "sc-ambi-hozon", "sc-ambi-kpi"]
 ---
 
 リーダー候補を採りたいのに、検索条件には「リーダー経験」と書いてある。AMBIを使い始めた会社で起きやすい矛盾です。次の役割を考えている人が集まる転職サイトで、すでにその役割を終えた人を探してしまっています。**AMBIの検索条件は、これまでの肩書きではなく、入社後に任せる範囲から一段手前の経験を割り出して作るのが基本です。** SaaS企業のカスタマーサクセスを例に、順番を追って整理します。

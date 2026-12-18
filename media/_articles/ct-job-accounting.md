@@ -9,7 +9,7 @@ tags: ["経理", "求人広告", "原稿", "決算", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-accounting"
-related: ["ct-job-accounting-oubo", "ct-job-corp-it", "ct-job-finance", "ct-job-hr"]
+related: ["ct-job-accounting-oubo", "ct-job-accounting-kyuyo", "ct-job-accounting-renraku", "ct-job-accounting-media"]
 ---
 
 月次の締めは何営業日か。決算は何人で行うのか。経理の経験者が求人広告で探しているのは、この二つの手がかりです。ところが実際の原稿には「経理業務全般」「決算補助」としか書かれていないことが多く、読む人は自分の一か月を思い描けません。**結論から言うと、経理の原稿は、締めの日程と人数、会計の道具、忙しい時期の働き方、税理士との分担を数えられる形で書けば、応募の判断材料になります。** この記事では、その並べ方と、簿記などの応募条件の扱い、原稿の例を説明します。

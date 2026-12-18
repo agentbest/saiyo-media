@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "スカウト返信", "日程調整", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-mendan"
-related: ["sc-doda-bunmen", "sc-doda-casual", "sc-doda-jitai", "sc-doda-kenmei"]
+related: ["sc-doda-bunmen", "sc-doda-casual", "sc-doda-eigyo", "sc-doda-hozon"]
 ---
 
 dodaダイレクトで返信をくれる人のなかには、自分でも求人を探し、ほかの会社に応募している人が多くいます。こちらが社内で相談している間に、別の会社との面接が決まっていきます。**そのため、返信への最初の返答は文章を練ることより、重複を確かめ、次の進み方を相手に選んでもらい、日程まで一度に運ぶことを優先します。** この記事では、返信が届いてから面談が決まるまでを四つの区切りに分け、それぞれの作業を整理します。

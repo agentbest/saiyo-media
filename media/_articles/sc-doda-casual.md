@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "カジュアル面談", "求人票", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-casual"
-related: ["sc-doda-bunmen", "sc-doda-henshin", "sc-doda-kenmei", "sc-doda-kensaku"]
+related: ["sc-doda-bunmen", "sc-doda-eigyo", "sc-doda-henshin", "sc-doda-hozon"]
 ---
 
 同じ「カジュアル面談」でも、来る人の事情はそろっていません。来月には次の職場を決めたい人もいれば、会員登録のついでに話を聞きに来た人もいます。**dodaダイレクト経由の面談は、最初の数分で相手の目的を確かめ、そこから進め方を分けるのが要になります。** 全員に同じ説明をすると、急ぐ人には物足りず、様子見の人には重くなります。冒頭の聞き方、三つの進め方、求人票の使い方、終わりの確認の順に見ていきます。

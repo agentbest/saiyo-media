@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "スカウト", "送信時期", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-timing"
-related: ["sc-bizreach-kensaku", "sc-bizreach-bunmen", "sc-bizreach-buntan", "sc-bizreach-heiyou"]
+related: ["sc-bizreach-kensaku", "sc-bizreach-profile", "sc-bizreach-bunmen", "sc-bizreach-buntan"]
 ---
 
 事業部長の候補になる人へ、ようやく納得のいくスカウトを書き上げた。ところが反応が来たころには、面談に出る役員が出張続きで、会えるのは何週間も先になる。**結論から言うと、ビズリーチで送る時期は「何曜日の何時か」ではなく、「返事が来たときに、誰がいつ会えるか」から逆算して決めます。** 経験を積んだ在職者は、動き出すと他社やヘッドハンターとの話も並行して進みます。この記事では、送る日の決め方、二度目までの間隔、送信を止める条件を、一枚の予定表に落とすところまで整理します。

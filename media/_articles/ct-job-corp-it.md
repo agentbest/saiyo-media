@@ -9,7 +9,7 @@ tags: ["情シス", "社内SE", "求人広告", "原稿", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-corp-it"
-related: ["ct-job-corp-it-oubo", "ct-job-accounting", "ct-job-finance", "ct-job-hr"]
+related: ["ct-job-corp-it-kyuyo", "ct-job-corp-it-oubo", "ct-job-corp-it-media", "ct-job-corp-it-renraku"]
 ---
 
 「社内SE」と書かれた求人を開くと、ある会社ではプログラムを書き、別の会社ではパソコンの設定と電話対応をしています。同じ名前で中身がここまで違う職種は多くありません。だから候補者は、名前ではなく環境と割合を見て判断します。**結論から言うと、原稿に書くのは「何を、誰のために、どれだけの人数で支えているか」と「日々の対応と入れ替え計画の割合」、そして「呼び出しの決まり」です。** この記事では、環境の見せ方、外部の会社との分担、正直に書きたい負担、原稿の例を説明します。

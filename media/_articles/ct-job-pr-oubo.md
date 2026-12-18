@@ -9,7 +9,7 @@ tags: ["広報", "応募を増やす", "中途採用", "求人広告"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-pr-oubo"
-related: ["ct-job-pr", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-pr", "ct-job-pr-kyuyo", "ct-job-pr-renraku", "ct-job-pr-media"]
 ---
 
 広報の募集を見直したいという会社には、二つの違う悩みがあります。一つは、応募は届くのに仕事の実際を知らない人が多いこと。もう一つは、経験者の目に触れているはずなのに応募がないことです。**広報の応募を増やすときは、全体の数ではなく「会いたい人の応募」がどこで減っているかを見て、原稿の言葉と役割の書き方を直します。** 数を増やす工夫が、かえって選考の手間を増やすこともあるからです。

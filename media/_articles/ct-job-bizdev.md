@@ -9,7 +9,7 @@ tags: ["求人広告", "事業開発", "新規事業", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-bizdev"
-related: ["ct-job-bizdev-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-call"]
+related: ["ct-job-bizdev-oubo", "ct-job-accounting", "ct-job-accounting-kyuyo", "ct-job-accounting-oubo"]
 ---
 
 「事業開発」と書かれた求人を並べてみると、提携先を探す仕事、海外に販路を作る仕事、実態は新規の営業という仕事が混ざっています。候補者もそれを知っているので、言葉だけでは期待を持ちません。**結論から言うと、事業開発の求人広告は「営業や企画とどこが違うのか」と「会社がすでに決めたこと、まだ決めていないこと」を分けて書くと、読み手が仕事の形を思い描けます。** 守りたい情報の扱いも含め、原稿の作り方を整理します。

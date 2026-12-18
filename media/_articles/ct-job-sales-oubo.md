@@ -9,7 +9,7 @@ tags: ["法人営業", "応募を増やす", "中途採用", "求人広告"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-sales-oubo"
-related: ["ct-job-sales", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-sales", "ct-job-sales-kyuyo", "ct-job-sales-renraku", "ct-job-sales-media"]
 ---
 
 営業の求人を載せたのに、応募の通知が鳴らない。来ても、店頭販売や個人宅への訪問をしてきた人が中心で、法人を相手にした経験者がいない。そんなときに給与の上限だけを引き上げても、流れは変わりにくいものです。**法人営業の応募を増やす近道は、「開かれていない」「読まれて離れている」「合わない人に届いている」のどれかを見分けてから直すことです。** 直す場所は、この三つでまったく違います。順番に見ていきます。

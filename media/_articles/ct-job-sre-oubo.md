@@ -9,7 +9,7 @@ tags: ["SRE", "インフラエンジニア", "応募を増やす", "中途採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-sre-oubo"
-related: ["ct-job-sre", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-sre", "ct-job-sre-media", "ct-job-sre-renraku", "ct-job-sre-kyuyo"]
 ---
 
 「24時間365日の安定稼働を支える仕事です」。誇りを込めて書いた一行が、応募をためらわせている。SRE・インフラエンジニアの求人では、こうしたすれ違いが起きます。書いた側は責任の大きさを伝えたつもりでも、読んだ側は「ずっと呼び出される職場」と受け取るからです。**結論から言うと、この職種の応募を増やす見直しは、原稿がどう誤読されているかを突き止め、実際の体制で打ち消すことから始めます。** 体制のほうに無理があるなら、原稿より先にそちらを動かします。

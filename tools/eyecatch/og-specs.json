@@ -68,7 +68,7 @@
   "pill": "記事一覧",
   "title": "中途スカウトの記事",
   "chips": [
-   "500本"
+   "540本"
   ]
  },
  {
@@ -77,7 +77,7 @@
   "pill": "記事一覧",
   "title": "中途の求人広告の記事",
   "chips": [
-   "335本"
+   "395本"
   ]
  },
  {
@@ -117,7 +117,7 @@
   "pill": "タグ",
   "title": "「中途採用」の記事",
   "chips": [
-   "1027本"
+   "1104本"
   ]
  },
  {
@@ -139,21 +139,21 @@
   ]
  },
  {
+  "name": "tag-694ecdeaf9",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「求人広告」の記事",
+  "chips": [
+   "307本"
+  ]
+ },
+ {
   "name": "tag-b882192df3",
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「運用代行」の記事",
   "chips": [
    "302本"
-  ]
- },
- {
-  "name": "tag-694ecdeaf9",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「求人広告」の記事",
-  "chips": [
-   "280本"
   ]
  },
  {
@@ -180,7 +180,7 @@
   "pill": "タグ",
   "title": "「媒体選び」の記事",
   "chips": [
-   "176本"
+   "196本"
   ]
  },
  {
@@ -229,6 +229,15 @@
   ]
  },
  {
+  "name": "tag-69bc7e0c9e",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「面接」の記事",
+  "chips": [
+   "86本"
+  ]
+ },
+ {
   "name": "tag-618fff8cc1",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -256,15 +265,6 @@
   ]
  },
  {
-  "name": "tag-69bc7e0c9e",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「面接」の記事",
-  "chips": [
-   "77本"
-  ]
- },
- {
   "name": "tag-e70acef7a6",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -279,7 +279,7 @@
   "pill": "タグ",
   "title": "「カジュアル面談」の記事",
   "chips": [
-   "73本"
+   "74本"
   ]
  },
  {
@@ -301,6 +301,24 @@
   ]
  },
  {
+  "name": "tag-240a2c88f7",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「エンジニア採用」の記事",
+  "chips": [
+   "56本"
+  ]
+ },
+ {
+  "name": "tag-75a05c44df",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「企業ページ」の記事",
+  "chips": [
+   "53本"
+  ]
+ },
+ {
   "name": "tag-38f076a693",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -310,30 +328,12 @@
   ]
  },
  {
-  "name": "tag-240a2c88f7",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「エンジニア採用」の記事",
-  "chips": [
-   "52本"
-  ]
- },
- {
   "name": "tag-4a2933d384",
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「育成」の記事",
   "chips": [
    "51本"
-  ]
- },
- {
-  "name": "tag-75a05c44df",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「企業ページ」の記事",
-  "chips": [
-   "49本"
   ]
  },
  {
@@ -427,6 +427,15 @@
   ]
  },
  {
+  "name": "tag-572d330eae",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「面談」の記事",
+  "chips": [
+   "40本"
+  ]
+ },
+ {
   "name": "tag-68e7c1c0c9",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -440,15 +449,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「選考辞退」の記事",
-  "chips": [
-   "38本"
-  ]
- },
- {
-  "name": "tag-572d330eae",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「面談」の記事",
   "chips": [
    "38本"
   ]
@@ -481,21 +481,21 @@
   ]
  },
  {
+  "name": "tag-c492a5d8af",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「採用担当」の記事",
+  "chips": [
+   "36本"
+  ]
+ },
+ {
   "name": "tag-c16ae1506e",
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「オファー文面」の記事",
   "chips": [
    "35本"
-  ]
- },
- {
-  "name": "tag-c492a5d8af",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「採用担当」の記事",
-  "chips": [
-   "33本"
   ]
  },
  {
@@ -535,6 +535,15 @@
   ]
  },
  {
+  "name": "tag-ab370abaa2",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「振り返り」の記事",
+  "chips": [
+   "30本"
+  ]
+ },
+ {
   "name": "tag-95593bf47f",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -553,12 +562,57 @@
   ]
  },
  {
+  "name": "tag-5c278c2e4b",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「SaaS」の記事",
+  "chips": [
+   "28本"
+  ]
+ },
+ {
+  "name": "tag-ea6354ee14",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「運用設計」の記事",
+  "chips": [
+   "28本"
+  ]
+ },
+ {
   "name": "tag-547f350f6b",
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「選考」の記事",
   "chips": [
    "28本"
+  ]
+ },
+ {
+  "name": "tag-b29c10d294",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「インサイドセールス」の記事",
+  "chips": [
+   "27本"
+  ]
+ },
+ {
+  "name": "tag-b4898c45e3",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「ビズリーチ」の記事",
+  "chips": [
+   "27本"
+  ]
+ },
+ {
+  "name": "tag-0412e46126",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「求人媒体」の記事",
+  "chips": [
+   "27本"
   ]
  },
  {
@@ -580,10 +634,19 @@
   ]
  },
  {
-  "name": "tag-5c278c2e4b",
+  "name": "tag-4c0e4e7a72",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「SaaS」の記事",
+  "title": "「OpenWork」の記事",
+  "chips": [
+   "26本"
+  ]
+ },
+ {
+  "name": "tag-10e3e4304a",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「カスタマーサクセス」の記事",
   "chips": [
    "26本"
   ]
@@ -593,6 +656,15 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「ダイレクトスカウト」の記事",
+  "chips": [
+   "26本"
+  ]
+ },
+ {
+  "name": "tag-7f4f265685",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「応募対応」の記事",
   "chips": [
    "26本"
   ]
@@ -616,19 +688,28 @@
   ]
  },
  {
-  "name": "tag-ab370abaa2",
+  "name": "tag-348b40592e",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「振り返り」の記事",
+  "title": "「地方採用」の記事",
   "chips": [
    "26本"
   ]
  },
  {
-  "name": "tag-ea6354ee14",
+  "name": "tag-6f8ffe203e",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「運用設計」の記事",
+  "title": "「AMBI」の記事",
+  "chips": [
+   "25本"
+  ]
+ },
+ {
+  "name": "tag-8960eb352d",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「dodaダイレクト」の記事",
   "chips": [
    "25本"
   ]
@@ -643,10 +724,10 @@
   ]
  },
  {
-  "name": "tag-b29c10d294",
+  "name": "tag-03681de249",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「インサイドセールス」の記事",
+  "title": "「Uターン」の記事",
   "chips": [
    "24本"
   ]
@@ -661,6 +742,15 @@
   ]
  },
  {
+  "name": "tag-2815dd2b60",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「管理職採用」の記事",
+  "chips": [
+   "24本"
+  ]
+ },
+ {
   "name": "tag-86474503ec",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -670,10 +760,28 @@
   ]
  },
  {
-  "name": "tag-10e3e4304a",
+  "name": "tag-ffae7ececa",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「カスタマーサクセス」の記事",
+  "title": "「マーケター」の記事",
+  "chips": [
+   "23本"
+  ]
+ },
+ {
+  "name": "tag-00e7e17271",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「個人情報」の記事",
+  "chips": [
+   "23本"
+  ]
+ },
+ {
+  "name": "tag-053d9e537e",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「候補者連絡」の記事",
   "chips": [
    "23本"
   ]
@@ -697,19 +805,19 @@
   ]
  },
  {
-  "name": "tag-00e7e17271",
+  "name": "tag-4c542544c4",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「個人情報」の記事",
+  "title": "「経理」の記事",
   "chips": [
    "22本"
   ]
  },
  {
-  "name": "tag-348b40592e",
+  "name": "tag-5530eb4076",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「地方採用」の記事",
+  "title": "「人事」の記事",
   "chips": [
    "22本"
   ]
@@ -724,10 +832,19 @@
   ]
  },
  {
-  "name": "tag-053d9e537e",
+  "name": "tag-5aea0f35b9",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「候補者連絡」の記事",
+  "title": "「経営企画」の記事",
+  "chips": [
+   "21本"
+  ]
+ },
+ {
+  "name": "tag-6746eee8d6",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「広報」の記事",
   "chips": [
    "21本"
   ]
@@ -742,28 +859,82 @@
   ]
  },
  {
-  "name": "tag-03681de249",
+  "name": "tag-e268a44255",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「Uターン」の記事",
+  "title": "「面接官」の記事",
+  "chips": [
+   "21本"
+  ]
+ },
+ {
+  "name": "tag-bdecf9f979",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「UI/UXデザイナー」の記事",
   "chips": [
    "20本"
   ]
  },
  {
-  "name": "tag-ffae7ececa",
+  "name": "tag-fdb6cee6fe",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「マーケター」の記事",
+  "title": "「インフラエンジニア」の記事",
   "chips": [
    "20本"
   ]
  },
  {
-  "name": "tag-2815dd2b60",
+  "name": "tag-8814f580d4",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「管理職採用」の記事",
+  "title": "「データエンジニア」の記事",
+  "chips": [
+   "20本"
+  ]
+ },
+ {
+  "name": "tag-038a4b99ff",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「バックエンドエンジニア」の記事",
+  "chips": [
+   "20本"
+  ]
+ },
+ {
+  "name": "tag-b083154cd1",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「プロジェクトマネージャー」の記事",
+  "chips": [
+   "20本"
+  ]
+ },
+ {
+  "name": "tag-95c2aa6ff9",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「プロダクトマネージャー」の記事",
+  "chips": [
+   "20本"
+  ]
+ },
+ {
+  "name": "tag-71d31ee21c",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「フロントエンドエンジニア」の記事",
+  "chips": [
+   "20本"
+  ]
+ },
+ {
+  "name": "tag-0ba1bc2b4b",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「営業職」の記事",
   "chips": [
    "20本"
   ]
@@ -814,15 +985,6 @@
   ]
  },
  {
-  "name": "tag-e268a44255",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「面接官」の記事",
-  "chips": [
-   "20本"
-  ]
- },
- {
   "name": "tag-92b3a58b93",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -841,19 +1003,19 @@
   ]
  },
  {
-  "name": "tag-4c542544c4",
+  "name": "tag-0c17716fea",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「経理」の記事",
+  "title": "「給与」の記事",
   "chips": [
    "19本"
   ]
  },
  {
-  "name": "tag-5530eb4076",
+  "name": "tag-f77b2ef37f",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「人事」の記事",
+  "title": "「口コミ」の記事",
   "chips": [
    "19本"
   ]
@@ -865,33 +1027,6 @@
   "title": "「物流」の記事",
   "chips": [
    "19本"
-  ]
- },
- {
-  "name": "tag-5aea0f35b9",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「経営企画」の記事",
-  "chips": [
-   "18本"
-  ]
- },
- {
-  "name": "tag-f77b2ef37f",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「口コミ」の記事",
-  "chips": [
-   "18本"
-  ]
- },
- {
-  "name": "tag-6746eee8d6",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「広報」の記事",
-  "chips": [
-   "18本"
   ]
  },
  {
@@ -913,19 +1048,28 @@
   ]
  },
  {
-  "name": "tag-bdecf9f979",
+  "name": "tag-900d5b2851",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「UI/UXデザイナー」の記事",
+  "title": "「法人営業」の記事",
+  "chips": [
+   "18本"
+  ]
+ },
+ {
+  "name": "tag-5a982b46ff",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「ITコンサルタント」の記事",
   "chips": [
    "17本"
   ]
  },
  {
-  "name": "tag-fdb6cee6fe",
+  "name": "tag-a1659538a5",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「インフラエンジニア」の記事",
+  "title": "「SRE」の記事",
   "chips": [
    "17本"
   ]
@@ -940,55 +1084,10 @@
   ]
  },
  {
-  "name": "tag-8814f580d4",
+  "name": "tag-1039524fb1",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「データエンジニア」の記事",
-  "chips": [
-   "17本"
-  ]
- },
- {
-  "name": "tag-038a4b99ff",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「バックエンドエンジニア」の記事",
-  "chips": [
-   "17本"
-  ]
- },
- {
-  "name": "tag-b4898c45e3",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「ビズリーチ」の記事",
-  "chips": [
-   "17本"
-  ]
- },
- {
-  "name": "tag-b083154cd1",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「プロジェクトマネージャー」の記事",
-  "chips": [
-   "17本"
-  ]
- },
- {
-  "name": "tag-95c2aa6ff9",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「プロダクトマネージャー」の記事",
-  "chips": [
-   "17本"
-  ]
- },
- {
-  "name": "tag-71d31ee21c",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「フロントエンドエンジニア」の記事",
+  "title": "「マーケティング」の記事",
   "chips": [
    "17本"
   ]
@@ -1030,6 +1129,15 @@
   ]
  },
  {
+  "name": "tag-438645f616",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「社内SE」の記事",
+  "chips": [
+   "17本"
+  ]
+ },
+ {
   "name": "tag-a9ef3e6efa",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1039,28 +1147,19 @@
   ]
  },
  {
-  "name": "tag-4c0e4e7a72",
+  "name": "tag-a7441b041f",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「OpenWork」の記事",
+  "title": "「QAエンジニア」の記事",
   "chips": [
    "16本"
   ]
  },
  {
-  "name": "tag-1039524fb1",
+  "name": "tag-894175652b",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「マーケティング」の記事",
-  "chips": [
-   "16本"
-  ]
- },
- {
-  "name": "tag-0ba1bc2b4b",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「営業職」の記事",
+  "title": "「セキュリティエンジニア」の記事",
   "chips": [
    "16本"
   ]
@@ -1084,6 +1183,15 @@
   ]
  },
  {
+  "name": "tag-53f4269a4c",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「若手採用」の記事",
+  "chips": [
+   "16本"
+  ]
+ },
+ {
   "name": "tag-003c0b6eb1",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1102,19 +1210,10 @@
   ]
  },
  {
-  "name": "tag-6f8ffe203e",
+  "name": "tag-ce9b7f0f9a",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「AMBI」の記事",
-  "chips": [
-   "15本"
-  ]
- },
- {
-  "name": "tag-8960eb352d",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「dodaダイレクト」の記事",
+  "title": "「データサイエンティスト」の記事",
   "chips": [
    "15本"
   ]
@@ -1138,6 +1237,15 @@
   ]
  },
  {
+  "name": "tag-84269a3a41",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「給与欄」の記事",
+  "chips": [
+   "15本"
+  ]
+ },
+ {
   "name": "tag-175a648ad4",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1151,6 +1259,15 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「採用担当者」の記事",
+  "chips": [
+   "15本"
+  ]
+ },
+ {
+  "name": "tag-5c1d94169e",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「財務」の記事",
   "chips": [
    "15本"
   ]
@@ -1183,6 +1300,24 @@
   ]
  },
  {
+  "name": "tag-4939d7b484",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「法務」の記事",
+  "chips": [
+   "15本"
+  ]
+ },
+ {
+  "name": "tag-55e0ccd210",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「面接日程」の記事",
+  "chips": [
+   "15本"
+  ]
+ },
+ {
   "name": "tag-cfd289980c",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1192,28 +1327,10 @@
   ]
  },
  {
-  "name": "tag-5a982b46ff",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「ITコンサルタント」の記事",
-  "chips": [
-   "14本"
-  ]
- },
- {
   "name": "tag-e0301a7e53",
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「SIer」の記事",
-  "chips": [
-   "14本"
-  ]
- },
- {
-  "name": "tag-a1659538a5",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「SRE」の記事",
   "chips": [
    "14本"
   ]
@@ -1237,21 +1354,21 @@
   ]
  },
  {
+  "name": "tag-58b9b722e2",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「待遇」の記事",
+  "chips": [
+   "14本"
+  ]
+ },
+ {
   "name": "tag-73316fb5f5",
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「料金プラン」の記事",
   "chips": [
    "14本"
-  ]
- },
- {
-  "name": "tag-a7441b041f",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「QAエンジニア」の記事",
-  "chips": [
-   "13本"
   ]
  },
  {
@@ -1268,15 +1385,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「エンジニア」の記事",
-  "chips": [
-   "13本"
-  ]
- },
- {
-  "name": "tag-894175652b",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「セキュリティエンジニア」の記事",
   "chips": [
    "13本"
   ]
@@ -1300,10 +1408,28 @@
   ]
  },
  {
-  "name": "tag-0c17716fea",
+  "name": "tag-40a23b30fe",
   "pillar": "hikaku",
   "pill": "タグ",
-  "title": "「給与」の記事",
+  "title": "「ポートフォリオ」の記事",
+  "chips": [
+   "13本"
+  ]
+ },
+ {
+  "name": "tag-cce0444fe5",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「運用改善」の記事",
+  "chips": [
+   "13本"
+  ]
+ },
+ {
+  "name": "tag-f59bd9e46e",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「改善」の記事",
   "chips": [
    "13本"
   ]
@@ -1336,28 +1462,19 @@
   ]
  },
  {
-  "name": "tag-438645f616",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「社内SE」の記事",
-  "chips": [
-   "13本"
-  ]
- },
- {
-  "name": "tag-53f4269a4c",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「若手採用」の記事",
-  "chips": [
-   "13本"
-  ]
- },
- {
   "name": "tag-72a4b486ad",
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「小売」の記事",
+  "chips": [
+   "13本"
+  ]
+ },
+ {
+  "name": "tag-3306219095",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「情シス」の記事",
   "chips": [
    "13本"
   ]
@@ -1399,15 +1516,6 @@
   ]
  },
  {
-  "name": "tag-900d5b2851",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「法人営業」の記事",
-  "chips": [
-   "13本"
-  ]
- },
- {
   "name": "tag-176f656223",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1435,24 +1543,6 @@
   ]
  },
  {
-  "name": "tag-ce9b7f0f9a",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「データサイエンティスト」の記事",
-  "chips": [
-   "12本"
-  ]
- },
- {
-  "name": "tag-40a23b30fe",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「ポートフォリオ」の記事",
-  "chips": [
-   "12本"
-  ]
- },
- {
   "name": "tag-7faa885c85",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1466,15 +1556,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「運用体制」の記事",
-  "chips": [
-   "12本"
-  ]
- },
- {
-  "name": "tag-f59bd9e46e",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「改善」の記事",
   "chips": [
    "12本"
   ]
@@ -1520,15 +1601,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「採用費用」の記事",
-  "chips": [
-   "12本"
-  ]
- },
- {
-  "name": "tag-5c1d94169e",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「財務」の記事",
   "chips": [
    "12本"
   ]
@@ -1592,15 +1664,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「比較」の記事",
-  "chips": [
-   "12本"
-  ]
- },
- {
-  "name": "tag-4939d7b484",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「法務」の記事",
   "chips": [
    "12本"
   ]
@@ -1966,15 +2029,6 @@
   ]
  },
  {
-  "name": "tag-cce0444fe5",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「運用改善」の記事",
-  "chips": [
-   "10本"
-  ]
- },
- {
   "name": "tag-8e2d07faa2",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -2123,15 +2177,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「商品撮影の進行」の記事",
-  "chips": [
-   "10本"
-  ]
- },
- {
-  "name": "tag-3306219095",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「情シス」の記事",
   "chips": [
    "10本"
   ]
@@ -2326,15 +2371,6 @@
   ]
  },
  {
-  "name": "tag-7f4f265685",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「応募対応」の記事",
-  "chips": [
-   "9本"
-  ]
- },
- {
   "name": "tag-05a40041c0",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -2402,6 +2438,15 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「原稿の見直し」の記事",
+  "chips": [
+   "9本"
+  ]
+ },
+ {
+  "name": "tag-af46012cc9",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「候補者管理」の記事",
   "chips": [
    "9本"
   ]
@@ -2713,15 +2758,6 @@
   ]
  },
  {
-  "name": "tag-55e0ccd210",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「面接日程」の記事",
-  "chips": [
-   "8本"
-  ]
- },
- {
   "name": "tag-7dcbb2d9b2",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -2762,6 +2798,15 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「ナビサイト」の記事",
+  "chips": [
+   "7本"
+  ]
+ },
+ {
+  "name": "tag-0190762129",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「プロフィール」の記事",
   "chips": [
    "7本"
   ]
@@ -2816,15 +2861,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「求人掲載」の記事",
-  "chips": [
-   "7本"
-  ]
- },
- {
-  "name": "tag-0412e46126",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「求人媒体」の記事",
   "chips": [
    "7本"
   ]
@@ -3122,6 +3158,15 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「KPI設計」の記事",
+  "chips": [
+   "6本"
+  ]
+ },
+ {
+  "name": "tag-55af20415e",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「PR」の記事",
   "chips": [
    "6本"
   ]
@@ -3487,15 +3532,6 @@
   ]
  },
  {
-  "name": "tag-55af20415e",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「PR」の記事",
-  "chips": [
-   "5本"
-  ]
- },
- {
   "name": "tag-6c425502ab",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -3757,15 +3793,6 @@
   ]
  },
  {
-  "name": "tag-af46012cc9",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「候補者管理」の記事",
-  "chips": [
-   "5本"
-  ]
- },
- {
   "name": "tag-5dc1740498",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -3910,6 +3937,15 @@
   ]
  },
  {
+  "name": "tag-1e36592b25",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「選考連絡」の記事",
+  "chips": [
+   "5本"
+  ]
+ },
+ {
   "name": "tag-12d9e6de2a",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -3923,15 +3959,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「卒年」の記事",
-  "chips": [
-   "5本"
-  ]
- },
- {
-  "name": "tag-58b9b722e2",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「待遇」の記事",
   "chips": [
    "5本"
   ]

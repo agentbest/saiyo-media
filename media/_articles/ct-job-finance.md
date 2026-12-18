@@ -9,7 +9,7 @@ tags: ["財務", "経営企画", "求人広告", "原稿", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-finance"
-related: ["ct-job-finance-oubo", "ct-job-accounting", "ct-job-corp-it", "ct-job-hr"]
+related: ["ct-job-finance-kyuyo", "ct-job-finance-oubo", "ct-job-finance-media", "ct-job-finance-renraku"]
 ---
 
 「経営の中枢で、会社の未来を描く仕事です」。財務・経営企画の求人広告には、こうした大きな言葉が並びがちです。しかし、この職種の人は、言葉の大きさより根拠を探して読みます。**結論から言うと、原稿に書くのは「誰に報告し、誰と議論するか」「どの数字を扱うか」「資金と計画のどちらに時間を使うか」の三つです。** 公開できない話が多い職種だからこそ、書ける範囲を先に決めることも欠かせません。この記事では、書く順番と伏せ方、条件の示し方、原稿の例を説明します。

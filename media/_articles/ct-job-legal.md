@@ -9,7 +9,7 @@ tags: ["法務", "求人広告", "原稿", "契約審査", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-legal"
-related: ["ct-job-legal-oubo", "ct-job-accounting", "ct-job-corp-it", "ct-job-finance"]
+related: ["ct-job-legal-kyuyo", "ct-job-legal-oubo", "ct-job-legal-media", "ct-job-legal-renraku"]
 ---
 
 「契約書の審査等、法務業務全般」。この一行を読んだ法務の経験者は、「等」と「全般」の中身を考え始めます。ふだんの仕事で、あいまいな言葉が後のもめごとになる様子を見ているからです。**結論から言うと、法務の求人広告は、扱う契約の種類、相談が届く流れ、外の弁護士との分担を、範囲の分かる言葉で書くことが要になります。** 立派な表現は要りません。この記事では、言葉の絞り方から、一人目と増員の書き分け、条件欄の表記、原稿の例までを説明します。

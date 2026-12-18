@@ -9,7 +9,7 @@ tags: ["カスタマーサクセス", "応募を増やす", "中途採用", "求
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-cs-oubo"
-related: ["ct-job-cs", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-cs", "ct-job-cs-renraku", "ct-job-cs-kyuyo", "ct-job-cs-media"]
 ---
 
 カスタマーサクセスの募集では、応募の数より先に「誰が応募してきたか」を見ると、直す場所が早く分かります。電話対応の経験者ばかりなら、原稿が受け身の仕事に見えています。営業の経験者ばかりなら、販売の仕事に見えています。**応募を増やす見直しは、届いた応募の顔ぶれを手がかりに、原稿が何の仕事に見えているかを直すことから始めます。** 応募が一件もない場合の見方も含めて、順に説明します。

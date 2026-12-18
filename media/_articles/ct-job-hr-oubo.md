@@ -9,7 +9,7 @@ tags: ["人事", "採用担当", "応募を増やす", "求人広告", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-hr-oubo"
-related: ["ct-job-hr", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-hr", "ct-job-hr-kyuyo", "ct-job-hr-media", "ct-job-hr-renraku"]
 ---
 
 「人と関わる仕事がしたい」という応募は続くのに、採用や労務を任せられる人が来ない。人事・採用担当の募集では、応募の数と、会いたい人の数が離れやすくなります。**結論から言うと、最初にするのは原稿の書き直しではなく、届いた応募を経歴で分け、足りないのが「見る人」なのか「経験者」なのかを確かめることです。** どちらが足りないかで、直す場所は職種名、書き出し、応募条件と変わります。この記事では、見分け方と、人事の募集に特有の直しどころを順に見ていきます。

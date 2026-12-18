@@ -9,7 +9,7 @@ tags: ["プロダクトマネージャー", "PdM", "求人広告", "中途採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-pdm"
-related: ["ct-job-pdm-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-pdm-kyuyo", "ct-job-pdm-oubo", "ct-job-pdm-media", "ct-job-pdm-renraku"]
 ---
 
 ある会社では開発の進み具合を管理する人、別の会社では事業の損益まで背負う人。プロダクトマネージャーほど、同じ名前で仕事の中身が変わる職種はあまりありません。求人広告に「プロダクトの企画・推進」とだけ書けば、読み手は前の職場の意味で受け取ります。**結論から言うと、原稿で最初に伝えるべきなのは、この人が何を自分で決め、何を提案し、何を調整するのかという線です。** 理念や将来像は、その線が見えてから読まれます。書く前の社内の確認から、原稿の見本までをまとめます。

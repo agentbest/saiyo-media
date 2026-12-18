@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "検索条件", "スカウト", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-kensaku"
-related: ["sc-doda-bunmen", "sc-doda-buntan", "sc-doda-casual", "sc-doda-heiyou"]
+related: ["sc-doda-eigyo", "sc-doda-hozon", "sc-doda-manager", "sc-doda-profile"]
 ---
 
 「ルート営業」「ラウンダー」「既存顧客担当」。会社が違えば、ほぼ同じ仕事がこれだけ別の名前で呼ばれます。dodaダイレクトは転職サイトdodaの会員に企業が直接声をかける仕組みで、会員の職種も業界も幅があります。**幅が広い場所では、条件をきつくするより、呼び名の違いを拾うことを先に考えるほうが、会いたい人に届きます。** この記事では、検索を三本に分けて作る方法を、施工管理や営業事務の例で説明します。

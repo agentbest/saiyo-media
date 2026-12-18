@@ -9,7 +9,7 @@ tags: ["OpenWork", "媒体の併用", "口コミ", "採用広報"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-openwork-heiyou"
-related: ["sc-openwork-bunmen", "sc-openwork-buntan", "sc-openwork-casual", "sc-openwork-daikou"]
+related: ["sc-openwork-kigyou-page", "sc-openwork-bunmen", "sc-openwork-buntan", "sc-openwork-casual"]
 ---
 
 求人広告で会社を知った人が、応募の前にOpenWorkで口コミを読む。紹介会社から勧められた人も、面接の前に読む。ほかの媒体で採用していても、候補者の動きの途中にOpenWorkが現れることがあります。**OpenWorkを併用するなら、「声をかける場」と「確かめられる場」の二つの役割を分けて考え、後者はすべての媒体に関わるものとして扱うのが出発点です。** 飲食チェーンの本部採用を例に、分担の決め方を見ていきます。

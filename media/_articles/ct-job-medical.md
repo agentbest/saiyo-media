@@ -9,7 +9,7 @@ tags: ["医療・介護", "求人広告", "中途採用", "看護師", "介護�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-medical"
-related: ["ct-job-medical-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-medical-oubo", "ct-job-accounting", "ct-job-accounting-kyuyo", "ct-job-accounting-oubo"]
 ---
 
 看護師や介護職の求人を並べて読むと、「笑顔」「寄り添い」「チームワーク」という言葉が続きます。どの施設も本心から書いているはずですが、読み手にはほとんど区別がつきません。**結論から言うと、医療・介護職の原稿で差が出るのは、どの部署で、何人を、誰と受け持つのかという働く側の事実です。** 理念はその後に置いて構いません。この記事では、病院、クリニック、介護施設、訪問系の事業所で採用を担当する方に向けて、原稿に入れる内容を整理します。

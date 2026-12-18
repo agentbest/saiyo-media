@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "スカウト", "業務分担", "採用体制"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-buntan"
-related: ["sc-doda-heiyou", "sc-doda-henshin", "sc-doda-kensaku", "sc-doda-kpi"]
+related: ["sc-doda-chiho", "sc-doda-eigyo", "sc-doda-engineer", "sc-doda-furikaeri"]
 ---
 
 営業、経理、倉庫の管理、カスタマーサポート。幅広い職種を探せる媒体では、一社でいくつもの採用を同時に動かすことになります。二人で進めていても、二人とも同じ候補者を見ていたり、どちらも返信を見ていなかったりします。**結論から言うと、dodaダイレクトの分担では、「職種で分ける」か「工程で分ける」かを先に選び、そのうえで候補者の台帳を一つにします。** この記事では、二つの分け方の選び方、求人広告や紹介と重ならない台帳の作り方、休みの日の決めごとまでを説明します。

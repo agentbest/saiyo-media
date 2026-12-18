@@ -9,7 +9,7 @@ tags: ["ITコンサルタント", "応募を増やす", "求人広告", "転職�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-it-consul-oubo"
-related: ["ct-job-it-consul", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-it-consul", "ct-job-it-consul-kyuyo", "ct-job-it-consul-media", "ct-job-it-consul-renraku"]
 ---
 
 自社の原稿から会社名を消し、同業他社の原稿と並べてみてください。どちらが自社か、社員が言い当てられないことがあります。ITコンサルタントの募集では、この見分けのつかなさが応募の少なさに直結します。**結論から言うと、応募を増やすには、候補者がいまの職場を離れたい理由を一つ選び、それに自社の事実で答える原稿へ直すのが近道です。** 誰にでも当てはまる魅力を足しても、比べる材料は増えません。見分けの確かめ方から、対象の広げ方、声を返す時期まで順に整理します。

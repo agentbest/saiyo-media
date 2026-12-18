@@ -9,7 +9,7 @@ tags: ["カスタマーサクセス", "求人広告", "中途採用", "SaaS"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-cs"
-related: ["ct-job-cs-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-cs-kyuyo", "ct-job-cs-media", "ct-job-cs-oubo", "ct-job-cs-renraku"]
 ---
 
 カスタマーサクセスという職種名は、会社によって指す仕事が違います。使い方の質問に返事をする仕事もあれば、契約の更新に責任を持つ仕事もあります。導入の計画を顧客と一緒に立てる仕事もあります。職種名だけで中身を伝えられない以上、原稿が補うしかありません。**カスタマーサクセスの求人広告では、契約の後に顧客とどう関わり、何に責任を持つかを、時間の流れに沿って書くと伝わります。** 迷いやすい項目を一つずつ見ていきます。

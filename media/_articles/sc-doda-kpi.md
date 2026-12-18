@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "KPI", "スカウト", "採用管理"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-kpi"
-related: ["sc-doda-buntan", "sc-doda-heiyou", "sc-doda-henshin", "sc-doda-kensaku"]
+related: ["sc-doda-buntan", "sc-doda-chiho", "sc-doda-eigyo", "sc-doda-engineer"]
 ---
 
 配送ドライバー、営業事務、経理、倉庫の管理者。物流会社の人事が四つの求人を同時に動かし、dodaダイレクトの結果を「今週の返信は合計でこれだけ」と報告する。その合計は、どの求人の役にも立ちません。**幅広い職種を一つの媒体で募集するときは、数を求人ごとに分け、他の手段と重なった人を別に数え、来週どの求人に時間を使うかを決めるために読みます。** 表の作り方から、毎週の見る順番までを説明します。

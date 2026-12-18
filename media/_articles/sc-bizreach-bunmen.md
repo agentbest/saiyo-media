@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "スカウト文面", "ダイレクトリクルーテ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-bunmen"
-related: ["sc-bizreach-kenmei", "sc-bizreach-kyujin", "sc-bizreach-heiyou", "sc-bizreach-kensaku"]
+related: ["sc-bizreach-kenmei", "sc-bizreach-kyujin", "sc-bizreach-heiyou", "sc-bizreach-hozon"]
 ---
 
 ビズリーチで声をかける相手は、すでに職場で責任のある仕事を持っている人が中心です。その人の手元には、ほかの企業やヘッドハンターからの連絡も並びます。**結論から言うと、ビズリーチのスカウト文面は、会社の紹介ではなく「自社がいま解けていない課題」から始めるのが基本の型です。** 経験のある人ほど、会社の魅力よりも「自分が呼ばれた理由」で読むかどうかを決めるからです。この記事では、課題から始める四段の型と、相手の立場によって順番を崩す方法を整理します。

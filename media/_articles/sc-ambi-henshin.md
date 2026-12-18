@@ -9,7 +9,7 @@ tags: ["AMBI", "スカウト", "文面改善", "若手採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-henshin"
-related: ["sc-ambi-kensaku", "sc-ambi-kpi", "sc-ambi-bunmen", "sc-ambi-buntan"]
+related: ["sc-ambi-engineer", "sc-ambi-hozon", "sc-ambi-kensaku", "sc-ambi-kpi"]
 ---
 
 「若手が活躍中」「成長できる環境」。AMBIで送ったスカウトにこの二つが並んでいたら、返信が来ない理由はそこにあるかもしれません。次の役割を考えている人が知りたいのは、成長できるという宣言ではなく、何を任されて何ができるようになるのかです。**結論から言うと、見直しは、任せる範囲、今の仕事との差、育つ道筋、返信の負担の順に進めます。** この記事では、架空のスカウト文を一つ用意し、四回に分けて書き直しながら、どこをなぜ変えるのかを見ていきます。

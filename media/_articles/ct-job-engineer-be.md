@@ -9,7 +9,7 @@ tags: ["バックエンドエンジニア", "求人広告", "中途採用", "原
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-engineer-be"
-related: ["ct-job-engineer-be-oubo", "ct-job-construction", "ct-job-engineer-fe", "ct-job-accounting"]
+related: ["ct-job-engineer-be-kyuyo", "ct-job-engineer-be-oubo", "ct-job-engineer-be-renraku", "ct-job-engineer-be-media"]
 ---
 
 注文ボタンを押したあと、在庫が引き当てられ、請求が立ち、出荷の指示が飛ぶ。バックエンドエンジニアが作っているのは、利用者の目に触れないこの部分です。画面の写真を載せても仕事は伝わらず、原稿は「API開発」「DB設計」といった単語の列になりがちです。**結論から言うと、求人広告では、担当する処理の流れを業務の言葉で書き、新規開発・改修・保守のどれにどのくらい時間を使うのかを示すのが先です。** doda、マイナビ転職、typeのような求人媒体に原稿を出す採用担当者に向けて、現場から何を聞き、どの欄に書くかを整理します。

@@ -9,7 +9,7 @@ tags: ["ITコンサルタント", "求人広告", "求人原稿", "コンサル�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-it-consul"
-related: ["ct-job-it-consul-oubo", "ct-job-consultant", "ct-job-designer", "ct-job-is"]
+related: ["ct-job-it-consul-kyuyo", "ct-job-it-consul-oubo", "ct-job-it-consul-media", "ct-job-it-consul-renraku"]
 ---
 
 「DX推進を上流から支援」。会社名を隠すと、どの会社の募集か区別がつかない原稿が、ITコンサルタントには少なくありません。顧客名を出せない事情が、文章を抽象的にしているためです。**結論から言うと、顧客名がなくても、「案件のどの段階を担い、何を作り、誰に説明する仕事か」を書けば、原稿は具体的になります。** 加えて、案件の決まり方と評価の仕組みまで示せると、経験者が比べやすい募集になります。この記事では、コンサル会社と事業会社の両方を想定して、伝える中身を整理します。

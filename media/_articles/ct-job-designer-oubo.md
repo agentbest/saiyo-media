@@ -9,7 +9,7 @@ tags: ["UI/UXデザイナー", "応募を増やす", "求人広告", "原稿の�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-designer-oubo"
-related: ["ct-job-designer", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-designer", "ct-job-designer-kyuyo", "ct-job-designer-media", "ct-job-designer-renraku"]
 ---
 
 デザイナーの求人は、読まれているのに応募が入らないことがあります。ほかの職種なら職務経歴書があれば送れますが、この職種には作品集の準備という一手間が挟まるためです。**結論から言うと、応募を増やす見直しは、待遇や会社紹介より先に「応募までの手間」と「任せる範囲の分かりやすさ」から始めます。** 文章を全面的に書き直す前に、候補者がどこで止まっているかを確かめましょう。この記事では、止まる場所ごとの直し方と、手を付ける順番をまとめます。

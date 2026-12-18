@@ -9,7 +9,7 @@ tags: ["AMBI", "スカウト文面", "若手採用", "ダイレクトリクル�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-bunmen"
-related: ["sc-ambi-kenmei", "sc-ambi-casual", "sc-ambi-heiyou", "sc-ambi-henshin"]
+related: ["sc-ambi-kenmei", "sc-ambi-casual", "sc-ambi-engineer", "sc-ambi-heiyou"]
 ---
 
 AMBIは、若手のうちから次の役割を考えている人に向けた転職サイトです。登録している人は、いまの職場に不満があるとは限らず、「この先、何を任されるようになるか」を見に来ています。**結論から言うと、AMBIのスカウト文面は、入社直後の仕事に加えて「その次に広がる範囲」を書くことで、募集案内ではなく将来の相談として読まれます。** この記事では、三段の型と、経歴がまだ短い人の読み取り方、ありがちな言葉の言い換え、型の崩し方を順に見ていきます。

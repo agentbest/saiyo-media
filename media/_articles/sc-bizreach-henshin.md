@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "スカウト", "返信率", "見直し"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-henshin"
-related: ["sc-bizreach-buntan", "sc-bizreach-kensaku", "sc-bizreach-kpi", "sc-bizreach-timing"]
+related: ["sc-bizreach-buntan", "sc-bizreach-chiho", "sc-bizreach-eigyo", "sc-bizreach-engineer"]
 ---
 
 「ご経歴を拝見し、ぜひお話ししたく」。この一行を何度書き直しても、経験者からの返信が増えない。そういうとき、手を入れる場所が違っていることがあります。**結論から言うと、ビズリーチで返信が来ないときは、対象、職責の見せ方、差出人、書き出しの順に見直します。文面の表現は最後です。** 経験を積んだ人は、他社やヘッドハンターからの連絡と並べて、読む価値があるかを短い時間で選びます。この記事では、送信済みの相手を三つの束に分けるところから、原因を絞っていく進め方を説明します。

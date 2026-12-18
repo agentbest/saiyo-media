@@ -9,7 +9,7 @@ tags: ["AMBI", "スカウト件名", "若手採用", "ダイレクトリクル�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-kenmei"
-related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-heiyou", "sc-ambi-henshin"]
+related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-engineer", "sc-ambi-heiyou"]
 ---
 
 若いうちに次の役割へ進みたいと考える人に送る件名は、どうしても似た言葉に集まります。「成長」「挑戦」「裁量」「幹部候補」。送る側は熱意を込めていても、受け取る側にはどれも同じに見えます。**結論から言うと、AMBIの件名は、形容する言葉を減らし、入社後に任せる動きを動詞で書くと見分けてもらいやすくなります。** この記事では、動詞で書く件名の作り方、案を絞り込む手順、肩書きを盛らない線引き、送ったあとの見方を説明します。

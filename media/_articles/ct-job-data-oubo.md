@@ -9,7 +9,7 @@ tags: ["データエンジニア", "データサイエンティスト", "応募�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-data-oubo"
-related: ["ct-job-data", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-data", "ct-job-data-kyuyo", "ct-job-data-media", "ct-job-data-renraku"]
 ---
 
 データ職の募集では、応募の数と手応えが釣り合わないことがあります。予測や機械学習をやりたい人は集まるのに、データを整える仕事には誰も手を挙げない。講座で学んだばかりの人は来るのに、業務で扱ってきた人は来ない。**結論から言うと、応募の偏りは原稿が約束しているものの偏りです。足りない層に向けて、仕事の順番と「業務での経験」の意味を書き直すことで、応募の中身を変えていきます。** 偏りの型ごとに、直す箇所を示します。

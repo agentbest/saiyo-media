@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "スカウト返信", "面談設定", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-mendan"
-related: ["sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-kenmei", "sc-bizreach-kensaku"]
+related: ["sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-hozon", "sc-bizreach-kenmei"]
 ---
 
 ビズリーチのスカウトに「一度お話を伺えれば」と返信が届いた。ここで日程の候補だけを並べて返すと、やり取りはしばしば止まります。**返信への最初の返答では、日程より先に「誰と、何について話すのか」を示します。** 経験を積んだ人ほど、会う時間に見合う話かどうかを見ているからです。この記事では、届いた返信を四つに分け、それぞれに何を返すかを例文つきで整理します。

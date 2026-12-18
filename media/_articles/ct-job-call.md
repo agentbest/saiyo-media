@@ -9,7 +9,7 @@ tags: ["コールセンター", "求人広告", "中途採用", "オペレータ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-call"
-related: ["ct-job-call-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-call-oubo", "ct-job-accounting", "ct-job-accounting-kyuyo", "ct-job-accounting-oubo"]
 ---
 
 「お客様からのお問い合わせ対応。マニュアル完備で安心です」。この説明を読んだ人は、電話の向こうから何を言われるのかを想像できません。分からないまま応募を見送る人も、想像と違って早く辞める人も、同じ説明から生まれます。**結論から言うと、コールセンターの原稿では、誰から、どんな用件で、何を解決するための電話なのかを最初に書きます。** そのうえで、困ったときに誰が助けるのかを示します。自社で窓口を持つ会社と、受託して運営する会社の両方に向けて、書き方をまとめました。

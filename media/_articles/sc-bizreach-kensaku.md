@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "検索条件", "スカウト", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-kensaku"
-related: ["sc-bizreach-timing", "sc-bizreach-bunmen", "sc-bizreach-buntan", "sc-bizreach-heiyou"]
+related: ["sc-bizreach-profile", "sc-bizreach-timing", "sc-bizreach-bunmen", "sc-bizreach-buntan"]
 ---
 
 管理職や専門職の採用でビズリーチを使うと、求める経験が多いぶん、検索条件も増えがちです。部門の責任者から渡された要件を端から入力し、候補が数えるほどしか残らない。そこで手が止まる会社は珍しくありません。**結論は、職務経歴の事実として書かれる項目だけを検索に使い、残りは経歴を読んで判断する、という分け方にすることです。** この記事では、経理の管理職を採る場合を例に、条件を入れる順番と外す順番を説明します。

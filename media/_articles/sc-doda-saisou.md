@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "再送", "スカウト運用", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-saisou"
-related: ["sc-doda-bunmen", "sc-doda-casual", "sc-doda-kenmei", "sc-doda-kensaku"]
+related: ["sc-doda-bunmen", "sc-doda-casual", "sc-doda-eigyo", "sc-doda-hozon"]
 ---
 
 dodaダイレクトで前に送った人は、その後、別の経路で自社の求人に応募しているかもしれません。求人広告を見たり、紹介会社から案内されたりする機会があるからです。**結論から言うと、dodaダイレクトの再送は文面を考える前に、送ってよい人を仕分けることから始めます。** そのうえで、相手が転職活動のどの段階にいるかを見立て、求人・条件・職種のどれかが変わったときに送ります。この記事では、仕分けの手順、変える内容の選び方、送り直すときの文面を整理します。

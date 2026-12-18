@@ -9,7 +9,7 @@ tags: ["AMBI", "カジュアル面談", "若手採用", "上長の面談"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-casual"
-related: ["sc-ambi-bunmen", "sc-ambi-heiyou", "sc-ambi-henshin", "sc-ambi-jitai"]
+related: ["sc-ambi-bunmen", "sc-ambi-engineer", "sc-ambi-heiyou", "sc-ambi-henshin"]
 ---
 
 いまの仕事は一通り覚えた。次に何を任されるのかが見えない。AMBIでスカウトに応じる人のなかには、そんな思いで面談に来る人がいます。**ですからこの面談は、会社の説明でも経歴の確認でもなく、入社後に任せる仕事がどう広がるかを一緒に描く時間として設計します。** 描くための道具、問いかけ、避けたい振る舞い、終わったあとに返すものを順に紹介します。

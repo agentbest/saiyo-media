@@ -9,7 +9,7 @@ tags: ["OpenWork", "スカウト件名", "口コミ", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-openwork-kenmei"
-related: ["sc-openwork-bunmen", "sc-openwork-buntan", "sc-openwork-casual", "sc-openwork-daikou"]
+related: ["sc-openwork-bunmen", "sc-openwork-buntan", "sc-openwork-casual", "sc-openwork-chiho"]
 ---
 
 OpenWorkの件名には、少し変わった役目があります。受け取った人が開く前の案内であると同時に、会社の口コミを読み終えたあとで、もう一度思い出される言葉でもあるからです。**結論から言うと、OpenWorkの件名は「良い会社です」と約束せず、仕事と部署の事実だけで組み立てるのが基本です。** 約束を含む件名は、口コミとの違いが見えた時点で裏目に出ます。この記事では、約束になってしまう言葉の見分け方と、件名の点検の手順、書き換えの例を紹介します。

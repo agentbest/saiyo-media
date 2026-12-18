@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "媒体の併用", "人材紹介", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-heiyou"
-related: ["sc-bizreach-bunmen", "sc-bizreach-kenmei", "sc-bizreach-kensaku", "sc-bizreach-kyujin"]
+related: ["sc-bizreach-bunmen", "sc-bizreach-hozon", "sc-bizreach-kenmei", "sc-bizreach-kensaku"]
 ---
 
 工場長も、生産技術の担当者も、製造ラインのスタッフも採りたい。製造業の人事が抱える募集は、職責の幅がとても広いものです。すべてをビズリーチで探そうとすると手が足りず、すべてを求人広告に載せると工場長の候補に会えません。**分担は「この媒体は何が得意か」ではなく、「このポジションは、待って会えるか、探しに行くべきか」で決めると迷いが減ります。** 中堅の製造業を想定して、割り当て表の作り方と、紹介会社との重なりの扱い方を説明します。

@@ -9,7 +9,7 @@ tags: ["UI/UXデザイナー", "求人広告", "求人原稿", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-designer"
-related: ["ct-job-designer-oubo", "ct-job-consultant", "ct-job-is", "ct-job-it-consul"]
+related: ["ct-job-designer-kyuyo", "ct-job-designer-oubo", "ct-job-designer-media", "ct-job-designer-renraku"]
 ---
 
 求人サイトで「デザイナー」と検索すると、バナー制作、店舗の販促物、アプリの画面設計が同じ一覧に並びます。UI/UXデザイナーを探している候補者は、その中から自分の仕事に当たる募集を見分けなければなりません。**結論から言うと、原稿で最初に伝えるのは「どの製品の、どの画面を、どの工程から担当するか」です。** 会社の理念や待遇は、そのあとで読まれます。この記事では、募集名から作品提出の案内まで、原稿の各欄に書く中身を順に整理します。

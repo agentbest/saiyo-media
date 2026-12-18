@@ -9,7 +9,7 @@ tags: ["AMBI", "スカウト", "キャリア", "送信時期"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-timing"
-related: ["sc-ambi-buntan", "sc-ambi-henshin", "sc-ambi-kensaku", "sc-ambi-kpi"]
+related: ["sc-ambi-buntan", "sc-ambi-chiho", "sc-ambi-eigyo", "sc-ambi-engineer"]
 ---
 
 「今の仕事は一通りできるようになった。次は何を任されるのだろう」。若手のうちから次の役割を考える人は、こうした区切りの時期に、外の会社にも目を向けます。**結論から言うと、AMBIで送る時期は、候補者が次の役割を考える節目と、自社でそれが本当に空く時期の重なったところに置きます。** 間隔は日数ではなく、新しく伝えられる材料ができたかで決めます。この記事では、節目の見つけ方、任せる仕事の棚卸し、材料を絶やさない年間の組み方を順に説明します。

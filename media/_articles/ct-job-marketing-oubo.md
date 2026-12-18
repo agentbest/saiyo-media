@@ -9,7 +9,7 @@ tags: ["マーケター", "応募を増やす", "中途採用", "求人広告"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-marketing-oubo"
-related: ["ct-job-marketing", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-marketing", "ct-job-marketing-kyuyo", "ct-job-marketing-renraku", "ct-job-marketing-media"]
 ---
 
 広告も記事も分析もSNSも動画も分かり、戦略を描けて、部下も育てられる人。マーケターの募集要件を社内で集めると、こうした一覧になりがちです。当てはまる人はまれで、いても自社を選ぶ理由が要ります。**マーケターの応募を増やす最初の一手は、露出を増やすことではなく、要件を一人分の仕事に戻すことです。** そのうえで、見つかる言葉と、経験者が気にする空欄を直していきます。

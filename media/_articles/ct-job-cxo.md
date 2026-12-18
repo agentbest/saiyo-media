@@ -9,7 +9,7 @@ tags: ["求人広告", "CxO採用", "役員候補", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-cxo"
-related: ["ct-job-cxo-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-cxo-oubo", "ct-job-accounting", "ct-job-accounting-kyuyo", "ct-job-accounting-oubo"]
 ---
 
 役員を迎える求人広告には、ほかの職種にない特徴があります。候補者より先に、自社の社員や取引先が見つけて読むことがあるのです。**結論から言うと、CxO・役員候補の原稿は「なぜこの席を外から迎えるのか」「いつ、どんな形で役員になるのか」の二点を、だれに読まれても困らない言葉で書くことから始めます。** この記事では、公に出すかどうかの判断から、就任の形、人間関係、報酬の書き方、見本までを順に整理します。

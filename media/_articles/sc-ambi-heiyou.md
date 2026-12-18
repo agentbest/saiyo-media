@@ -9,7 +9,7 @@ tags: ["AMBI", "媒体の併用", "若手採用", "採用体制"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-heiyou"
-related: ["sc-ambi-bunmen", "sc-ambi-buntan", "sc-ambi-casual", "sc-ambi-henshin"]
+related: ["sc-ambi-bunmen", "sc-ambi-buntan", "sc-ambi-casual", "sc-ambi-engineer"]
 ---
 
 人事は自分一人、ほかに総務の仕事もある。そんな会社がAMBIと別の媒体を並べて使うと、たいていは片方が眠ります。管理画面を開く曜日がないまま、数か月が過ぎていくのです。**AMBIを併用するなら、媒体の数を決める前に、「すぐに任せたい仕事」と「これから育てて任せたい仕事」に募集を分け、それぞれに使う時間を先に配っておくことを勧めます。** 広告運用を手がける小さな会社を例に、分担とやめどきの決め方を説明します。

@@ -9,7 +9,7 @@ tags: ["AMBI", "スカウト代行", "運用代行", "候補者選定"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-daikou"
-related: ["sc-ambi-bunmen", "sc-ambi-buntan", "sc-ambi-casual", "sc-ambi-heiyou"]
+related: ["sc-ambi-bunmen", "sc-ambi-buntan", "sc-ambi-casual", "sc-ambi-chiho"]
 ---
 
 次の役割を考えている人に声をかけるAMBIでは、「経験三年以上」のような条件だけで候補を選ぶと、会いたかった人を取りこぼします。かといって「伸びそうな人をお願いします」と代行に頼んでも、相手は何を見ればよいか分かりません。**結論から言うと、AMBIの運用は最初から範囲を固定せず、見立ての基準が合ったところから順に渡していくのが適しています。** この記事では、基準を合わせるための例題の作り方と、四つの段階での渡し方を紹介します。

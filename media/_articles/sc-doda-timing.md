@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "スカウト", "送信時期", "求人広告"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-timing"
-related: ["sc-doda-heiyou", "sc-doda-buntan", "sc-doda-henshin", "sc-doda-kensaku"]
+related: ["sc-doda-heiyou", "sc-doda-buntan", "sc-doda-chiho", "sc-doda-eigyo"]
 ---
 
 昨日は求人広告で見かけ、今日は紹介会社から勧められ、明日は企業からスカウトが届く。転職サイトdodaを使って求人を探している人には、同じ会社の同じ求人がこうして重なることがあります。**結論から言うと、dodaダイレクトの送信時期は単独で決めず、求人の公開や更新、広告と紹介の動きを一枚に並べ、その中で空いているところに置きます。** 活動中の人が多い前提なら、早さも大切です。この記事では、求人に合わせた送り始め、週の流れ、経路をまたいだ間隔の数え方を説明します。

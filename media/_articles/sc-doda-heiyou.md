@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "媒体の併用", "求人広告", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-heiyou"
-related: ["sc-doda-timing", "sc-doda-buntan", "sc-doda-henshin", "sc-doda-kensaku"]
+related: ["sc-doda-timing", "sc-doda-buntan", "sc-doda-chiho", "sc-doda-eigyo"]
 ---
 
 月曜に求人広告へ応募した人に、火曜に同じ会社からスカウトが届く。水曜には紹介会社から同じ求人を勧められる。dodaダイレクトは転職サイトdodaの会員に直接声をかける仕組みなので、広告や紹介と同じ人に連絡が重なることがあります。**重なりをゼロにしようとするより、「どの順番で動かすか」と「重なったら誰が返すか」を先に決めるほうが、少ない手間で候補者を戸惑わせずに済みます。** 住宅設備の販売会社が営業職を数名採る場面で、分担の組み方を説明します。

@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "スカウト文面", "中途採用", "テンプ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-bunmen"
-related: ["sc-doda-casual", "sc-doda-kenmei", "sc-doda-kensaku", "sc-doda-kyujin"]
+related: ["sc-doda-casual", "sc-doda-eigyo", "sc-doda-hozon", "sc-doda-kenmei"]
 ---
 
 dodaダイレクトのスカウトは、転職サイトdodaの会員に届きます。営業も事務も、工場の技術職も販売職もいて、求人を自分で検索している最中の人も少なくありません。**結論から言うと、dodaダイレクトの文面は、求人を比べている人が「自分に関係があるか」を上から数行で判断できる並びにするのが基本です。** 思いを長く語るより、仕事と条件の要点を先に見せたほうが、忙しく求人を見ている人には親切です。この記事では、判断しやすい並びの型と、職種ごとに差し替える欄の作り方を整理します。

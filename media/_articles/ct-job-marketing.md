@@ -9,7 +9,7 @@ tags: ["マーケター", "求人広告", "中途採用", "求人原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-marketing"
-related: ["ct-job-marketing-oubo", "ct-job-consultant", "ct-job-designer", "ct-job-is"]
+related: ["ct-job-marketing-kyuyo", "ct-job-marketing-oubo", "ct-job-marketing-renraku", "ct-job-marketing-media"]
 ---
 
 検索広告を運用してきた人と、展示会を企画してきた人と、商品のブランドを育ててきた人。三人とも職務経歴書には「マーケティング」と書きます。しかし、任せられる仕事はほとんど重なりません。**マーケターの求人広告では、「マーケティング全般」と書く前に、担当する施策・動かせる予算・制作の体制の三つを明かすことが先です。** この三つで、応募してほしい人が自分の経験と結び付けられます。原稿の書き方を具体的に見ていきます。

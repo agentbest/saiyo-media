@@ -9,7 +9,7 @@ tags: ["AMBI", "若手採用", "スカウト返信", "文面添削"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-mendan"
-related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-heiyou", "sc-ambi-henshin"]
+related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-engineer", "sc-ambi-heiyou"]
 ---
 
 AMBIは、若手のうちから次の役割を考える層に向けた転職サイトです。スカウトに返信した人が知りたいのは、会社の概要よりも「自分に何を任せようとしているのか」です。**面談につなぐ最初の返答は、任せたい範囲を一つだけ具体的に見せ、それについて話そうと誘う形にします。** ここでは、よくある返答を一つ取り上げ、どこをどう直すかを段落ごとに見ていきます。

@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "再送", "スカウト運用", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-saisou"
-related: ["sc-bizreach-tachiage", "sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-kenmei"]
+related: ["sc-bizreach-hozon", "sc-bizreach-shoki", "sc-bizreach-tachiage", "sc-bizreach-bunmen"]
 ---
 
 管理職や専門職に送ったスカウトに返事がないとき、それは断りとは限りません。期の締めや大きな案件の最中で、読む余裕がなかっただけかもしれません。**結論から言うと、ビズリーチの再送は日数で機械的に決めず、「自社の役割に動きがあったとき」か「相手の仕事に区切りが来たとき」に送ります。** どちらの理由もない再送は、前の連絡を忘れた会社からの繰り返しに見えます。この記事では、再送の理由の作り方、履歴の確かめ方、変えるべき箇所、断りの返事をくれた人への接し方を整理します。

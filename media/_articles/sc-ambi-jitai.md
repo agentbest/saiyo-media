@@ -9,7 +9,7 @@ tags: ["AMBI", "選考辞退", "若手採用", "面接フィードバック"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-jitai"
-related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-heiyou", "sc-ambi-henshin"]
+related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-engineer", "sc-ambi-heiyou"]
 ---
 
 「もう少しいまの会社で頑張ってみようと思います」。AMBIで出会った候補者から、選考の途中でこう告げられることがあります。他社に負けたのではなく、動かないことを選ばれたわけです。**この辞退を減らすには、条件を足すより、面接のたびに本人の力をどう見たかを返し、迷いが育つ前に話せるようにします。** 迷いの正体を分け、選考の各回で何を返すかを具体的に見ていきます。

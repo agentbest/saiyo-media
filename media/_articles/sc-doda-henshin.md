@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "スカウト", "求人票", "返信率"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-henshin"
-related: ["sc-doda-buntan", "sc-doda-casual", "sc-doda-heiyou", "sc-doda-kensaku"]
+related: ["sc-doda-buntan", "sc-doda-casual", "sc-doda-chiho", "sc-doda-eigyo"]
 ---
 
 転職を考えて自分から求人を探している人にも届くはずなのに、反応がない。dodaダイレクトの担当者がこの状況で最初に開くべきなのは、送った文面ではなく、ひもづく求人のほうです。**結論から言うと、見直しの順番は、求人の条件、対象の選び方、他の経路との重なり、文面です。** 動いている人ほど、スカウトを読んだその手で別の求人と見比べます。そこで外れていれば、書き出しを工夫しても届きません。この記事では、症状から疑う場所を絞る表と、四つの見直しの進め方を紹介します。

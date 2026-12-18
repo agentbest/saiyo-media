@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "スカウト件名", "ダイレクトリクルーテ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-kenmei"
-related: ["sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-kensaku", "sc-bizreach-kyujin"]
+related: ["sc-bizreach-bunmen", "sc-bizreach-heiyou", "sc-bizreach-hozon", "sc-bizreach-kensaku"]
 ---
 
 ビズリーチの候補者の受信欄には、企業の採用担当者とヘッドハンターの連絡が並びます。件名はその中で、自社が何者で、何の用件なのかを名乗る場所です。**結論から言うと、開かれる件名は派手な件名ではなく、「誰が・どの役割のことで連絡したか」が読み取れる件名です。** 経験を積んだ人は、件名の勢いではなく用件で開くかどうかを決めます。この記事では、本文から件名を削り出す手順と、載せる要素の選び方、避けたい型を説明します。

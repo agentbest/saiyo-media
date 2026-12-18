@@ -9,7 +9,7 @@ tags: ["dodaダイレクト", "スカウト件名", "職種名", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-doda-kenmei"
-related: ["sc-doda-bunmen", "sc-doda-casual", "sc-doda-kensaku", "sc-doda-mendan"]
+related: ["sc-doda-bunmen", "sc-doda-casual", "sc-doda-eigyo", "sc-doda-hozon"]
 ---
 
 dodaダイレクトでは、求人を検索しながら、届いたスカウトにも目を通している人がいます。頭の中にはすでに「経理」「自宅から通える」「土日休み」といった探し方の言葉があります。**結論から言うと、dodaダイレクトの件名は、社内での呼び方をやめ、候補者が求人を探すときに使う言葉に直すことから始めます。** 言葉が合っていないと、条件が合う人にも素通りされるからです。この記事では、職種名の言い換え、添える条件の選び方、職種別の例、件名の管理方法を整理します。

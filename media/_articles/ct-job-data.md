@@ -9,7 +9,7 @@ tags: ["データエンジニア", "データサイエンティスト", "求人�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-data"
-related: ["ct-job-data-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-data-kyuyo", "ct-job-data-media", "ct-job-data-oubo", "ct-job-data-renraku"]
 ---
 
 「社内のデータを活用して、事業の成長に貢献してください」。経営者の期待がこもった文ですが、読み手には何をする仕事なのか分かりません。売上の表をきれいに集めるのか、来月の需要を予測するのか、店長が見る画面を作るのか。**結論から言うと、データ職の求人広告では、集めて整える仕事と、読み解いて使う仕事のどちらを任せるのかを決め、データの現状と結果を使う相手を書きます。** 両方を一人に求めたくなる会社ほど、この整理が効きます。二つの職種を並べて、原稿の作り方を見ていきます。

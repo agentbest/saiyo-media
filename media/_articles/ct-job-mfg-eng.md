@@ -9,7 +9,7 @@ tags: ["求人広告", "製造業", "技術職", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-mfg-eng"
-related: ["ct-job-mfg-eng-oubo", "ct-job-accounting", "ct-job-accounting-oubo", "ct-job-bizdev"]
+related: ["ct-job-mfg-eng-oubo", "ct-job-accounting", "ct-job-accounting-kyuyo", "ct-job-accounting-oubo"]
 ---
 
 設計、生産技術、品質保証、設備保全。製造業の技術者は、求人を読むときに会社の理念より先に、材料と寸法と設備を探します。手で触れてきた物が違えば、仕事の勘どころも変わるからです。**結論から言うと、製造業の技術職の原稿は「何を」「どの設備で」「どの工程まで」の三つを、現場の言葉のまま書くのが近道です。** 本社の人事が書くと抜けやすい点を、工場での聞き取りの仕方から順に整理します。

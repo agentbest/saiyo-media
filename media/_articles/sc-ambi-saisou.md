@@ -9,7 +9,7 @@ tags: ["AMBI", "再送", "若手採用", "スカウト運用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-saisou"
-related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-heiyou", "sc-ambi-henshin"]
+related: ["sc-ambi-bunmen", "sc-ambi-casual", "sc-ambi-engineer", "sc-ambi-heiyou"]
 ---
 
 次の役割を考えている人の経歴は、しばらく見ない間に書き替わります。前に送ったときは担当者だった人が、後輩を教える立場になっていることもあります。**結論から言うと、AMBIの再送は、相手の担う仕事か、自社が任せたい役割の「段」が変わったときに送ります。** 前回と同じ段の話を繰り返しても、相手にとっての意味は増えません。この記事では、前回の見立てを振り返る方法、段の動かし方、短い再送文の例、見送る基準を紹介します。

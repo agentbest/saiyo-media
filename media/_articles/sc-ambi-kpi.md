@@ -9,7 +9,7 @@ tags: ["AMBI", "KPI", "スカウト", "若手採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-ambi-kpi"
-related: ["sc-ambi-henshin", "sc-ambi-kensaku", "sc-ambi-bunmen", "sc-ambi-buntan"]
+related: ["sc-ambi-engineer", "sc-ambi-henshin", "sc-ambi-hozon", "sc-ambi-kensaku"]
 ---
 
 AMBIで送ったスカウトの返信を、金曜の夕方にまとめて確かめる。数は少なく、理由は分からず、来週も同じように送ることにする。この繰り返しから抜けるには、見る数を変えるのが近道です。**結果である返信だけでなく、その前の「読んだ人数」と、その後の「任せる範囲の話ができた面談の数」を並べると、自分たちで直せる場所が見えてきます。** 食品メーカーのマーケティング担当を採る例で、週の過ごし方に沿って説明します。

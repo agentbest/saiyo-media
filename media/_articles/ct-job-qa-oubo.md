@@ -9,7 +9,7 @@ tags: ["QAエンジニア", "応募を増やす", "応募条件", "求人広告"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-qa-oubo"
-related: ["ct-job-qa", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-qa", "ct-job-qa-kyuyo", "ct-job-qa-media", "ct-job-qa-renraku"]
 ---
 
 テスト設計ができて、自動化も書けて、開発者とも対等に話せる人。QAの募集条件を開発チームに聞くと、こうした人物像が返ってくることがあります。そのまま原稿にすると、条件に届く人は少なく、届く人にも他社から声がかかっています。**結論から言うと、QAエンジニアの応募を増やす近道は、条件を一つほどき、「自分も対象だ」と気づける人の層を増やすことです。** 広告費を足す前にできる直しは、原稿の中に残っています。届いた応募の読み方から、順に整理します。

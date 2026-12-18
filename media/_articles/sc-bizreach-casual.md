@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "カジュアル面談", "管理職採用", "専門職
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-casual"
-related: ["sc-bizreach-daikou", "sc-bizreach-jitai", "sc-bizreach-bunmen", "sc-bizreach-buntan"]
+related: ["sc-bizreach-daikou", "sc-bizreach-jitai", "sc-bizreach-manager", "sc-bizreach-bunmen"]
 ---
 
 部長職の経験者や、一つの分野を長く担ってきた専門職と会えることになった。そこで会社案内を頭から説明すると、相手は礼儀正しく聞いてくれますが、次の約束にはつながりにくいものです。**ビズリーチ経由の面談は、会社説明の場ではなく、自社の課題を机の上に出し、相手の見立てを聞く場にします。** 経験を積んだ人は、課題の中身と向き合う相手を見て、関わるかどうかを考えるからです。準備から終わり方までを順に説明します。

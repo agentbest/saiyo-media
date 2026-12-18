@@ -9,7 +9,7 @@ tags: ["ビズリーチ", "スカウト", "役割分担", "採用体制"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-bizreach-buntan"
-related: ["sc-bizreach-henshin", "sc-bizreach-kensaku", "sc-bizreach-kpi", "sc-bizreach-timing"]
+related: ["sc-bizreach-chiho", "sc-bizreach-eigyo", "sc-bizreach-engineer", "sc-bizreach-henshin"]
 ---
 
 人事が候補者を探し、事業部長の確認を待ち、役員に報酬の相談をして、戻ってきたころには相手の話が他社で進んでいる。管理職や専門職の採用では、手を動かす人が足りないことより、決める人を待つ時間が運用を重くします。**結論から言うと、ビズリーチの分担は「誰が作業するか」ではなく、「誰が、どこまでを一人で決めてよいか」から決めます。** この記事では、人事、事業の責任者、役員の三者で判断を分ける方法と、渡すときの型、詰まったときのほどき方を説明します。
