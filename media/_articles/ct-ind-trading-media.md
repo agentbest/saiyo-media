@@ -9,7 +9,7 @@ tags: ["商社", "求人広告", "媒体選び", "中途採用", "営業所採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-trading-media"
-related: ["ct-ind-trading", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-trading", "ct-ind-trading-oubo", "ct-ind-trading-shokuba", "ct-ind-advertising-media"]
 ---
 
 営業所から「担当が一人辞めた、早く補充してほしい」と連絡が入り、本社の人事が前回と同じ求人サイトに申し込む。商社の中途採用は、この流れで始まりがちです。しかし、前回の募集と今回の募集では、探している人が違うかもしれません。**結論から言うと、商社の求人広告は、「取引先を引き継ぐ人」を採るのか「新しい商いを始める人」を採るのかを決めてから選びます。** 前者は地域での見つかりやすさ、後者は経験の幅が、選ぶ基準になるためです。

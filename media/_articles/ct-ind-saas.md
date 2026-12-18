@@ -9,7 +9,7 @@ tags: ["SaaS", "求人広告", "原稿の作り方", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-saas"
-related: ["ct-ind-saas-media", "ct-ind-consulting", "ct-ind-advertising", "ct-ind-advertising-media"]
+related: ["ct-ind-saas-oubo", "ct-ind-saas-shokuba", "ct-ind-saas-media", "ct-ind-consulting"]
 ---
 
 「CS、IS、FSを募集しています」。SaaSの社内なら通じるこの一行が、転職サイトの読み手には暗号に見えます。店舗の販売員や法人営業から移ってくる人は、その三つの違いを知らないまま次の求人へ進みます。**結論から言うと、SaaSの求人広告は、業界の略語を仕事の言葉に直し、契約の前と後のどこを任せるかを書くことから作ります。** 製品の魅力は、その仕事を説明するための材料として使います。この記事では、職種名、製品の説明、目標、社内の変化の順に、原稿の組み立て方を説明します。

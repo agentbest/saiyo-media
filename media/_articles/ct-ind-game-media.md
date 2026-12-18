@@ -9,7 +9,7 @@ tags: ["求人広告", "ゲーム業界", "エンタメ業界", "媒体選び", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-game-media"
-related: ["ct-ind-game", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-game", "ct-ind-game-oubo", "ct-ind-game-shokuba", "ct-ind-advertising-media"]
 ---
 
 キャラクターのモデラーと、チケット販売の担当者と、経理。ゲームやエンタメの会社が同じ月に出す三つの募集は、読んでほしい人が普段見ている場所がまったく違います。**求人広告は「ゲーム業界向けかどうか」で選ぶのではなく、募集している仕事が業界の外にもあるかどうかで選び分けます。** 外にもある仕事なら幅広い転職サイトが働き、業界の中にしかない仕事なら専門の場やスカウトが先に来ます。この考え方をもとに、掲載先を決める順番を説明します。

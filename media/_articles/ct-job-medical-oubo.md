@@ -9,7 +9,7 @@ tags: ["医療・介護", "応募を増やす", "求人広告", "中途採用", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-medical-oubo"
-related: ["ct-job-medical", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-medical", "ct-job-medical-kyuyo", "ct-job-medical-media", "ct-job-medical-renraku"]
 ---
 
 求人を出し続けているのに、問い合わせは紹介会社からの電話ばかり。そんな状態が続くと、「この地域にはもう働き手がいない」と思いたくなります。**結論から言うと、見直しの出発点は広告の文章ではなく、勤務表です。** 本当に足りない時間帯と、募集している働き方が食い違っていると、合う人がいても応募に至りません。この記事では、病院、診療所、介護施設、訪問系の事業所が、募集条件、原稿、応募の受け方をどの順で直すかを説明します。

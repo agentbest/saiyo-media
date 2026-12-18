@@ -9,7 +9,7 @@ tags: ["広告・マーケティング", "求人広告", "媒体選び", "中途
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-advertising-media"
-related: ["ct-ind-advertising", "ct-ind-agri-media", "ct-ind-auto-media", "ct-ind-care-media"]
+related: ["ct-ind-advertising", "ct-ind-advertising-oubo", "ct-ind-advertising-shokuba", "ct-ind-agri-media"]
 ---
 
 広告を出す先を選ぶのは、この業界の本業です。相手を決め、接点を並べ、予算を割り振り、結果を見て組み替える。**結論から言うと、広告・マーケティングの会社が自社の求人広告を選ぶときも、同じ計画書を作れば迷いは減ります。ただし、商品を売る広告と違い、欲しいのは大勢の反応ではなく、条件の合う数人の応募です。** この違いを忘れると、得意のやり方がかえって邪魔をします。この記事では、計画の立て方、職ごとの出し分け、数字の見方と時期の決め方を説明します。

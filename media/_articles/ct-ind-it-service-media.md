@@ -9,7 +9,7 @@ tags: ["SIer", "ITサービス", "求人媒体", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-it-service-media"
-related: ["ct-ind-it-service", "ct-ind-consulting-media", "ct-ind-fintech-media", "ct-ind-saas-media"]
+related: ["ct-ind-it-service", "ct-ind-it-service-oubo", "ct-ind-it-service-shokuba", "ct-ind-consulting-media"]
 ---
 
 転職サイトで「システムエンジニア」と検索し、出てきた求人の社名を手で隠してみてください。自社の求人を言い当てられるでしょうか。SIerの求人は仕事の言葉が似るため、どの媒体に載せても同業と隣り合わせになります。**結論から言うと、ITサービス・SIerの求人広告は、経験者を補う募集と若手を育てる募集に分け、それぞれの求人が同業と並んだときに埋もれない場所を選びます。** この記事では、募集の分け方、媒体の見比べ方、拠点と時期、応募後の受け皿までを整理します。

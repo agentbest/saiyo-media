@@ -9,7 +9,7 @@ tags: ["メディア・出版", "求人広告", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-media-media"
-related: ["ct-ind-media", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-media", "ct-ind-media-oubo", "ct-ind-media-shokuba", "ct-ind-advertising-media"]
 ---
 
 巻末の小さな囲みに「編集部員募集」と載せる。公式サイトの下のほうに採用の案内を置く。メディア・出版の会社には、費用をかけずに人を募れる自前の場所があります。**結論から言うと、自社の媒体で届くのは主に読者であり、読者ではない実務者に会うために求人広告を使う、と受け持ちを分けるのが出発点です。** どちらか一方に頼ると、愛読者ばかりが集まるか、媒体を知らない人ばかりが集まるかに偏ります。この記事では、分け方と、職ごとの出し先、公開の順番を整理します。

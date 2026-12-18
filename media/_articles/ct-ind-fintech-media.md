@@ -9,7 +9,7 @@ tags: ["フィンテック", "金融", "求人媒体", "媒体選び", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-fintech-media"
-related: ["ct-ind-fintech", "ct-ind-consulting-media", "ct-ind-it-service-media", "ct-ind-saas-media"]
+related: ["ct-ind-fintech", "ct-ind-fintech-oubo", "ct-ind-fintech-shokuba", "ct-ind-consulting-media"]
 ---
 
 求人広告は、求職者だけが読むものではありません。競合も、提携先も、利用者も見ます。「新規事業の責任者、保険領域」という募集を出せば、まだ発表していない計画を知らせることになりかねません。**結論から言うと、金融・フィンテックの求人広告選びは、媒体を比べる前に「公開してよい募集」と「個別に探す募集」を分けることから始めます。** 公開する募集が決まれば、金融の人に届けたいのか、ITの人に届けたいのかで媒体を絞れます。この記事では、仕分けの方法と、媒体の見方、時期、応募者の情報の扱いを説明します。

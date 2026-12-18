@@ -9,7 +9,7 @@ tags: ["介護・福祉", "求人広告", "中途採用", "原稿作成"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-care"
-related: ["ct-ind-care-media", "ct-ind-advertising", "ct-ind-construction", "ct-ind-manufacturing"]
+related: ["ct-ind-care-media", "ct-ind-care-oubo", "ct-ind-care-shokuba", "ct-ind-advertising"]
 ---
 
 法人の中に特別養護老人ホームとデイサービスと就労支援の事業所があるのに、求人の文章は全部同じ。採用の窓口が本部にある法人で、よく見かける状態です。**結論から言うと、介護・福祉の求人広告は、法人で一つの文章を使い回すのをやめ、事業の種別ごとに「何から書くか」を替えるところから始めると形になります。** 材料は、現場にある勤務表や送迎表の中にそろっています。この記事では、骨組みの替え方、材料の集め方、資格のない人への書き方、公開前の確認を順に説明します。

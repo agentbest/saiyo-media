@@ -9,7 +9,7 @@ tags: ["求人広告", "公共団体", "財団法人", "媒体選び", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-public-media"
-related: ["ct-ind-public", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-public", "ct-ind-public-oubo", "ct-ind-public-shokuba", "ct-ind-advertising-media"]
 ---
 
 公式サイトに募集を載せ、掲示板に紙を貼り、関係団体に案内を送った。それでも応募してくるのは、もともと団体を知っている人ばかり。公共・団体の採用担当者から見ると、外へ知らせる方法はあと一歩足りない状態です。**求人広告を足すなら、どの媒体がよいかを考える前に、契約にかかる日数と、公募の締め切りが両立するかを確かめます。** 手続きの都合で選べる形が絞られるため、そこから入るほうが早く決まります。

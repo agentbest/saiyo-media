@@ -9,7 +9,7 @@ tags: ["自動車業界", "モビリティ", "求人広告", "媒体選び", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-auto-media"
-related: ["ct-ind-auto", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-care-media"]
+related: ["ct-ind-auto", "ct-ind-auto-oubo", "ct-ind-auto-shokuba", "ct-ind-advertising-media"]
 ---
 
 整備士、工場の保全担当、車載ソフトの技術者、販売店の営業。自動車に関わる会社の人事には、種類の違う募集が同時に届きます。全部を同じ転職サイトに並べると管理は楽ですが、どの席も中途半端な反応に終わることがあります。**自動車・モビリティの求人広告は、職種名より先に、「工場で働く席」「店舗で働く席」「開発拠点で働く席」に分けると選びやすくなります。** 働く場所が決まると、候補になる人の住む範囲と、仕事の探し方が見えてくるためです。

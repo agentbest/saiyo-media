@@ -9,7 +9,7 @@ tags: ["商社", "求人広告", "中途採用", "法人営業", "営業事務"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-trading"
-related: ["ct-ind-trading-media", "ct-ind-advertising", "ct-ind-advertising-media", "ct-ind-agri"]
+related: ["ct-ind-trading-media", "ct-ind-trading-oubo", "ct-ind-trading-shokuba", "ct-ind-advertising"]
 ---
 
 鋼材、電子部品、包装資材、食品原料。専門商社の求人広告では、仕事内容の欄が品目の一覧で埋まっていることがよくあります。社内の人には事業の幅が伝わる並びですが、転職を考える人には、毎日何をするのかが見えません。**結論から言うと、商社の原稿は、品目を代表の三つまで減らし、「誰から仕入れ、誰に届け、その間で何を引き受けるか」を書くところから作ります。** 専門商社、卸売の会社、メーカー系の販売会社で中途採用をする方に向けた手順です。

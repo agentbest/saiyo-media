@@ -9,7 +9,7 @@ tags: ["店長", "店舗運営", "求人広告", "中途採用", "小売・飲�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-store"
-related: ["ct-job-store-oubo", "ct-job-accounting", "ct-job-accounting-kyuyo", "ct-job-accounting-oubo"]
+related: ["ct-job-store-oubo", "ct-job-store-kyuyo", "ct-job-store-media", "ct-job-store-renraku"]
 ---
 
 「店舗の運営全般をお任せします」。店長の求人でよく見る説明ですが、経験者が読むと、かえって身構えます。全般とは、欠勤の穴埋めから本部への報告まで、何もかもという意味に取れるからです。**結論から言うと、店長の原稿では、任せる店の姿と、店長が自分の判断で決められることを最初に示します。** 責任の重さだけが伝わり、裁量が見えない広告では、力のある人ほど応募をためらいます。小売、飲食、サービスの店を持つ会社に向けて、原稿の書き方を順に説明します。

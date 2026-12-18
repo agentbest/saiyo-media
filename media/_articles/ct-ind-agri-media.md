@@ -9,7 +9,7 @@ tags: ["求人広告", "農業", "食品業界", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-agri-media"
-related: ["ct-ind-agri", "ct-ind-advertising-media", "ct-ind-auto-media", "ct-ind-care-media"]
+related: ["ct-ind-agri", "ct-ind-agri-oubo", "ct-ind-agri-shokuba", "ct-ind-advertising-media"]
 ---
 
 収穫の手が足りない。工場の品質管理が一人辞める。新しい商品の開発を任せる人が要る。農業・食品の会社では、性質の違う人手の悩みが同じ時期に重なります。**求人広告は、まず「一年を通して働く人」と「忙しい時期だけの人」の募集を切り離し、残った中途の募集を職種で分けて選びます。** 混ぜて載せると、どちらの読み手にも中途半端に見えるからです。農業法人、食品工場、原料のメーカーがそれぞれ何から考えればよいかを説明します。

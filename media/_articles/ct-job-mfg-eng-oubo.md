@@ -9,7 +9,7 @@ tags: ["求人広告", "製造業", "技術職", "応募改善"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-mfg-eng-oubo"
-related: ["ct-job-mfg-eng", "ct-job-bizdev-oubo", "ct-job-consultant-oubo", "ct-job-cxo-oubo"]
+related: ["ct-job-mfg-eng", "ct-job-mfg-eng-kyuyo", "ct-job-mfg-eng-media", "ct-job-mfg-eng-renraku"]
 ---
 
 「製造技術課 技術員」という募集に応募が来ない。会社の中では意味の通る名前でも、外にいる技術者は「生産技術」や「設備保全」と入力して仕事を探しています。**結論から言うと、製造業の技術職の応募を増やすには、職種名、経験の条件、工場で働く暮らしの情報という三つを、この順で直すのが効率的です。** 給与や媒体に手を付けるのは、その後でも間に合います。工場の事情に沿って、一つずつ見ていきます。

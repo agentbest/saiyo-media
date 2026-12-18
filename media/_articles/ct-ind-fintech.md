@@ -9,7 +9,7 @@ tags: ["フィンテック", "金融", "求人広告", "コンプライアンス
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-fintech"
-related: ["ct-ind-fintech-media", "ct-ind-advertising", "ct-ind-advertising-media", "ct-ind-agri"]
+related: ["ct-ind-fintech-oubo", "ct-ind-fintech-shokuba", "ct-ind-fintech-media", "ct-ind-advertising"]
 ---
 
 公開の前日、法務から赤字の入った求人原稿が戻ってくる。「この書き方だと、まだ提供していない商品があるように読めます」。金融・フィンテックの会社で起きやすい、公開の遅れです。広告の表現に気を配る業界では、求人も例外ではありません。**結論から言うと、金融・フィンテックの求人広告は、書く前に確認する人と観点を決め、規則の多い働き方を理由と一緒に説明する作り方が向いています。** この記事では、確認の段取り、仕事内容、入社に伴う決まり、条件の示し方、原稿の見本を順に紹介します。

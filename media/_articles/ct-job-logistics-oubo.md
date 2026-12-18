@@ -9,7 +9,7 @@ tags: ["ドライバー", "応募を増やす", "物流", "求人広告", "中�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-logistics-oubo"
-related: ["ct-job-logistics", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-logistics", "ct-job-logistics-kyuyo", "ct-job-logistics-media", "ct-job-logistics-renraku"]
 ---
 
 車はあるのに、乗る人がいない。荷主からの依頼を断るたびに、求人の文句を考え直している。物流の会社で採用を担当していると、こうした焦りを抱えがちです。**結論から言うと、応募を増やす見直しは「ドライバー募集」という大きな看板を下ろし、空いている運行を一つずつ売り込むことから始めます。** 早朝の市内便と、夜に走る幹線便では、働きたい人がまったく違うためです。広告、条件、応募後の対応の順に、直し方を説明します。

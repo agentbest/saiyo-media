@@ -9,7 +9,7 @@ tags: ["施工管理", "応募を増やす", "求人広告", "中途採用", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-construction-oubo"
-related: ["ct-job-construction", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-corp-it-oubo"]
+related: ["ct-job-construction", "ct-job-construction-kyuyo", "ct-job-construction-media", "ct-job-construction-renraku"]
 ---
 
 工期が決まっているのに、現場を見る人が決まらない。施工管理の募集では、焦りから給与だけを上げ直し、それでも反応が変わらないことがあります。**結論から言うと、応募を増やす見直しは、どこで候補者が離れているかを確かめ、直す箇所を一つずつ変えることから始めます。** 見つけてもらえていない広告と、読まれて見送られている広告では、打つ手が違うためです。掲載中の原稿を手に、上から順に点検できる形でまとめました。

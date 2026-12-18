@@ -9,7 +9,7 @@ tags: ["求人広告", "CxO採用", "応募改善", "役員候補"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-cxo-oubo"
-related: ["ct-job-cxo", "ct-job-bizdev-oubo", "ct-job-consultant-oubo", "ct-job-manager-oubo"]
+related: ["ct-job-cxo", "ct-job-cxo-kyuyo", "ct-job-cxo-media", "ct-job-cxo-renraku"]
 ---
 
 いま別の会社で経営に携わる人にとって、求人への応募は気軽な行為ではありません。転職を考えていると知られただけで、社内や取引先に波紋が広がるおそれがあるからです。**結論から言うと、CxO・役員候補の応募を増やすには、広告の露出を増やすより先に「応募の手前で話せる窓口」を作り、次に題名と条件を直すのが近道です。** この記事では、応募しない理由の読み解き方と、直していく順番を説明します。

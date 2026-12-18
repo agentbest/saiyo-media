@@ -9,7 +9,7 @@ tags: ["Web制作", "アプリ開発", "求人媒体", "媒体選び", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-web-media"
-related: ["ct-ind-web", "ct-ind-consulting-media", "ct-ind-fintech-media", "ct-ind-it-service-media"]
+related: ["ct-ind-web", "ct-ind-web-oubo", "ct-ind-web-shokuba", "ct-ind-consulting-media"]
 ---
 
 気になる会社の名前を見つけたら、求人を閉じて、その会社のサイトを開く。Webを仕事にしている人の多くは、応募の前にこの寄り道をします。表示の速さも、文字の大きさも、最後の更新がいつかも見られます。**結論から言うと、Web・アプリ開発の求人広告は、媒体の中だけで比べず、広告から自社サイト、作品の確認までが一続きになる選び方が向いています。** この記事では、募集する相手の分け方、媒体の見方、応募を受け止める量の決め方を順に説明します。

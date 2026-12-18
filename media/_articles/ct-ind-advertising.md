@@ -9,7 +9,7 @@ tags: ["広告・マーケティング", "求人広告", "中途採用", "原稿
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-advertising"
-related: ["ct-ind-advertising-media", "ct-ind-care", "ct-ind-construction", "ct-ind-manufacturing"]
+related: ["ct-ind-advertising-media", "ct-ind-advertising-oubo", "ct-ind-advertising-shokuba", "ct-ind-care"]
 ---
 
 顧客の商品なら、誰に何を伝えるかを何日もかけて詰める。なのに自社の求人となると、締め切りの前夜に誰かが書き上げる。広告会社では起こりやすい逆転です。**結論から言うと、広告・マーケティングの会社の求人広告は、かっこいい言葉を探す前に、顧客の案件と同じ「依頼書」を自社の募集について一枚作ることで、質がそろいます。** 伝える相手も、約束できることも、そこで決まるからです。以下では、依頼書の作り方から、仕事内容、実績の載せ方まで、公開の手前までを順番に見ていきます。

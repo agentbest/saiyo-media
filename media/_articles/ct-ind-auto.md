@@ -9,7 +9,7 @@ tags: ["自動車業界", "モビリティ", "求人広告", "中途採用", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-auto"
-related: ["ct-ind-auto-media", "ct-ind-advertising", "ct-ind-advertising-media", "ct-ind-agri"]
+related: ["ct-ind-auto-media", "ct-ind-auto-oubo", "ct-ind-auto-shokuba", "ct-ind-advertising"]
 ---
 
 「クルマが好きな方、大歓迎」。販売店でも部品工場でも移動サービスの会社でも、この呼びかけはよく使われます。悪い言葉ではありませんが、好きという気持ちと、毎日の作業が合うかどうかは別の話です。**自動車・モビリティの求人広告では、完成したクルマの魅力ではなく、応募者が受け持つ工程と、その仕事場の様子を主役にします。** 運転が好きな人が、朝から晩まで部品の検査をする仕事に就けば、思っていたものと違うと感じるでしょう。工場、整備、販売、開発の順に、原稿で見せるところを説明します。

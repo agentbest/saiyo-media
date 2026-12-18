@@ -9,7 +9,7 @@ tags: ["求人広告", "管理職採用", "応募改善", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-manager-oubo"
-related: ["ct-job-manager", "ct-job-bizdev-oubo", "ct-job-consultant-oubo", "ct-job-accounting"]
+related: ["ct-job-manager", "ct-job-manager-kyuyo", "ct-job-manager-media", "ct-job-manager-renraku"]
 ---
 
 管理職の求人では、「だれも来ない」と「来るけれど率いた経験がない」という、正反対の悩みが同じ会社で交互に起こります。条件を厳しくすると止まり、緩めると広がりすぎるからです。**結論から言うと、管理職の応募を増やすには、経験年数で絞るのをやめて「率いた中身」で条件を書き直し、あわせて在職中の課長が動ける選考の時間を用意することが先です。** 症状ごとに、見直す場所を説明します。

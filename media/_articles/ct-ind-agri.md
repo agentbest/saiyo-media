@@ -9,7 +9,7 @@ tags: ["求人広告", "農業", "食品業界", "中途採用", "原稿の書�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-agri"
-related: ["ct-ind-agri-media", "ct-ind-game", "ct-ind-local", "ct-ind-startup"]
+related: ["ct-ind-agri-media", "ct-ind-agri-oubo", "ct-ind-agri-shokuba", "ct-ind-game"]
 ---
 
 青空の下の畑、湯気の立つ出来たての惣菜。農業や食品の会社には、求人に使いたくなる写真がそろっています。ところが応募した人が初日に見るのは、長靴の洗い場や、手洗いの手順が貼られた前室です。**農業・食品の求人広告では、商品の魅力を語る前に、働く人が朝どこに立ち、何を扱い、どんな決まりの中で動くのかを書きます。** 農業法人、食品工場、原料や惣菜のメーカーが、入社後の食い違いを減らすための原稿の作り方をまとめます。

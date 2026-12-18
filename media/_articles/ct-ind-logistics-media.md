@@ -9,7 +9,7 @@ tags: ["物流", "求人広告", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-logistics-media"
-related: ["ct-ind-logistics", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-logistics", "ct-ind-logistics-oubo", "ct-ind-logistics-shokuba", "ct-ind-advertising-media"]
 ---
 
 大型免許を持つ運転手を一人。来春に開く倉庫の立ち上げ要員を二十人。本社で配送網を見直す企画の担当を一人。同じ物流会社の、同じ月の募集です。**結論から言うと、この三つに同じ求人広告を買うと、どれかが無駄になります。免許、人数、勤務する場所の三点で募集を分け、それぞれに合う出し先を選ぶのが物流の媒体選びの基本です。** この記事では、三点の見方と、稼働日に合わせた期間の組み方、見積もりの比べ方を順に整理します。

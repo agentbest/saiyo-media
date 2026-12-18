@@ -9,7 +9,7 @@ tags: ["求人広告", "管理職採用", "中途採用", "求人原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-manager"
-related: ["ct-job-manager-oubo", "ct-job-consultant", "ct-job-designer", "ct-job-is"]
+related: ["ct-job-manager-oubo", "ct-job-manager-kyuyo", "ct-job-manager-media", "ct-job-manager-renraku"]
 ---
 
 同じ「課長」でも、十数人の評価を担う会社もあれば、部下が一人もいない会社もあります。役職名は社内の言葉なので、社外の人には重さが伝わりません。**結論から言うと、管理職の求人広告は「見る人数と顔ぶれ」「自分で決められること」「自分の担当業務の割合」の三つを数行で書くと、読み手が自分の経験と比べられるようになります。** この記事では、三つの書き方と、つまずきやすい給与欄、原稿の見本を順に説明します。

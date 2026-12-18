@@ -9,7 +9,7 @@ tags: ["求人広告", "事業開発", "応募改善", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-bizdev-oubo"
-related: ["ct-job-bizdev", "ct-job-consultant-oubo", "ct-job-manager-oubo", "ct-job-accounting"]
+related: ["ct-job-bizdev", "ct-job-bizdev-kyuyo", "ct-job-bizdev-media", "ct-job-bizdev-renraku"]
 ---
 
 事業開発に向いている人の多くは、自分の仕事を「事業開発」と呼んでいません。代理店の開拓をしてきた営業、新店の立ち上げを任された店舗の責任者、社内の新サービスを担当した企画職。いずれも、求人を探すときに別の言葉を使います。**結論から言うと、事業開発の応募を増やす見直しは、魅力を足すことではなく「その仕事をしてきた人が使う言葉」で原稿を書き直すことから始めます。** あわせて、条件、不安への答え、選考の負担を順番に直していきます。

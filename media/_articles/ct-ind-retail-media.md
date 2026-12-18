@@ -9,7 +9,7 @@ tags: ["小売", "EC", "求人広告", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-retail-media"
-related: ["ct-ind-retail", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-retail", "ct-ind-retail-oubo", "ct-ind-retail-shokuba", "ct-ind-advertising-media"]
 ---
 
 小売の会社は、求人広告を買う前から宣伝の場所を持っています。店の入り口、レジの横、買い物袋、会員向けのメール、自社の通販サイト。毎日たくさんの人の目に触れるこれらの場所を使い切らないまま、外の媒体に費用をかけている例は少なくありません。**結論から言うと、小売・ECの求人広告は、自社の店とサイトで届く人を先に引き算し、届かない人のために選ぶのが順当です。** この記事では、引き算の仕方、店舗とECで異なる媒体の見方、店が複数あるときの載せ方、掲載を避けたい時期を整理します。

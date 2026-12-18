@@ -9,7 +9,7 @@ tags: ["求人広告", "経営コンサルタント", "中途採用", "求人原
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-consultant"
-related: ["ct-job-consultant-oubo", "ct-job-designer", "ct-job-is", "ct-job-it-consul"]
+related: ["ct-job-consultant-kyuyo", "ct-job-consultant-oubo", "ct-job-consultant-renraku", "ct-job-consultant-media"]
 ---
 
 経営コンサルタントの求人は、「経営者の課題を解決する」と書いた瞬間に、ほかの会社と見分けがつかなくなります。大企業の組織改革も、家族で営む旅館の資金繰りも、同じ言葉で表せてしまうからです。**結論から言うと、経営コンサルタントの原稿では、お客様の規模と悩みを一つに決め、依頼が来てから手を離れるまでの流れを書くことで、仕事の中身が初めて伝わります。** 支援会社や会計事務所が、求人広告を作る場合を中心に説明します。

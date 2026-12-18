@@ -9,7 +9,7 @@ tags: ["教育業界", "求人広告", "媒体選び", "中途採用", "学習�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-education-media"
-related: ["ct-ind-education", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-education", "ct-ind-education-oubo", "ct-ind-education-shokuba", "ct-ind-advertising-media"]
 ---
 
 数学の講師を探す広告と、教室長を探す広告を、同じ転職サイトに並べて出す。塾やスクールでよくある形ですが、片方にだけ応募が寄ることがあります。**結論から言うと、教育の求人広告は、会社で一つに決めるのではなく、「教科を教える席」か「教科を問わない席」かで分けて選びます。** 教科で探す人と、働き方や役割で探す人とでは、仕事を見つける道筋が違うからです。媒体の料金や仕様には触れず、選ぶ順番をまとめます。

@@ -9,7 +9,7 @@ tags: ["製造業", "求人広告", "中途採用", "工場", "原稿作成"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-manufacturing"
-related: ["ct-ind-manufacturing-media", "ct-ind-advertising", "ct-ind-care", "ct-ind-construction"]
+related: ["ct-ind-manufacturing-oubo", "ct-ind-manufacturing-shokuba", "ct-ind-manufacturing-media", "ct-ind-advertising"]
 ---
 
 「精密部品の製造・販売」。会社案内では通じるこの説明も、求人広告で初めて社名を見た人には、何の会社なのか分かりません。完成品を売らない会社ほど、ここでつまずきます。**結論から言うと、製造業の求人広告は「その製品がどこで使われるか」「どの工程を受け持つか」「本人が何を任されるか」の順に書くと伝わります。** 設備や沿革の紹介は、その後で足ります。この記事では、部品、素材、機械、日用品などのメーカーで採用を担当する方に向けて、原稿の組み立てと工場への聞き取りの進め方を説明します。

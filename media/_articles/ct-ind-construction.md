@@ -9,7 +9,7 @@ tags: ["建設", "不動産", "求人広告", "中途採用", "原稿作成"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-construction"
-related: ["ct-ind-construction-media", "ct-ind-advertising", "ct-ind-care", "ct-ind-manufacturing"]
+related: ["ct-ind-construction-media", "ct-ind-construction-oubo", "ct-ind-construction-shokuba", "ct-ind-advertising"]
 ---
 
 賃貸の仲介をしてきた人と、マンションの修繕を受け持ってきた人。どちらも「建設・不動産の経験者」ですが、同じ求人を読んで応募を決めることは、まずありません。**結論から言うと、建設・不動産の求人広告で最初に示すべきなのは、土地や建物の流れの中で自社がどこを担っているかです。** 「総合不動産業」「街づくりの会社」という紹介では、その位置が読み取れません。この記事では、工務店、専門工事会社、仲介、賃貸管理、開発の会社などの採用担当者に向けて、職種をまたいで使える原稿の作り方を説明します。

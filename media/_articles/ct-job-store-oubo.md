@@ -9,7 +9,7 @@ tags: ["店長", "応募を増やす", "店舗運営", "求人広告", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-job-store-oubo"
-related: ["ct-job-store", "ct-job-accounting-oubo", "ct-job-call-oubo", "ct-job-construction-oubo"]
+related: ["ct-job-store", "ct-job-store-kyuyo", "ct-job-store-media", "ct-job-store-renraku"]
 ---
 
 店長が辞めた店を、エリアの担当者が掛け持ちで支えている。募集は出しているが、届くのは接客未経験の応募ばかり。店を持つ会社で起きやすい状況です。**結論から言うと、店長の応募を増やすには、経験者が警戒する点を先に消し、そのうえで「店を回したことのある別業種の人」へ対象を広げます。** 広告の枠を増やすのは、その後で間に合います。どこから手を付けるかを、店の事情に沿って見ていきます。

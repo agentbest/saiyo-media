@@ -9,7 +9,7 @@ tags: ["人材サービス", "求人広告", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-hr-media"
-related: ["ct-ind-hr", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-hr", "ct-ind-hr-oubo", "ct-ind-hr-shokuba", "ct-ind-advertising-media"]
 ---
 
 媒体の特徴を誰よりも知っているはずの会社が、自社の採用では「付き合いのある媒体にとりあえず載せる」で済ませている。人材サービスの業界では珍しくない光景です。**結論から言うと、人材サービスの会社が求人広告を選ぶときは、媒体の知識より先に、「売っている媒体」「求職者を集めている媒体」「自社の社員を募る媒体」の三つを切り離して考えることが肝心です。** 混ざったままでは、費用も応募者も正しく数えられません。この記事では、切り離し方、相手による出し分け、社内での通し方を扱います。

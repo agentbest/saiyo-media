@@ -9,7 +9,7 @@ tags: ["建設", "不動産", "求人広告", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-construction-media"
-related: ["ct-ind-construction", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-construction", "ct-ind-construction-oubo", "ct-ind-construction-shokuba", "ct-ind-advertising-media"]
 ---
 
 監理技術者になれる人を一名。賃貸仲介の営業を三名。経理の補助を一名。こうした依頼が同じ月に重なると、つい「一番大きな求人サイトに全部載せよう」と考えたくなります。**結論から言うと、建設・不動産の求人広告は、有資格者、営業、事務や未経験者の三つに分け、それぞれ違う手段を割り当てるほうが無駄が出ません。** 資格のある人は数が限られ、営業は見比べられ、事務は広く集まるという違いがあるからです。この記事では、三つの分け方をもとに、媒体の選び方、掲載の時期、応募を受けた後の連絡までを説明します。

@@ -9,7 +9,7 @@ tags: ["Web制作", "アプリ開発", "求人広告", "ポートフォリオ", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-web"
-related: ["ct-ind-web-media", "ct-ind-advertising", "ct-ind-advertising-media", "ct-ind-agri"]
+related: ["ct-ind-web-oubo", "ct-ind-web-shokuba", "ct-ind-web-media", "ct-ind-advertising"]
 ---
 
 募集しているのは「Webデザイナー」。ところが仕事内容を読むと、画面の設計もコーディングも、お客様との打ち合わせも、公開後の更新も入っている。Web・アプリ開発の会社では、一人が受け持つ範囲が広く、職種名だけでは中身が分かりません。**結論から言うと、この業界の求人広告は、兼務する作業の割合と、公開した後の関わり方を書くことで、ほかの会社との違いが出ます。** この記事では、仕事の線引き、実績の見せ方、作品の提出の頼み方、忙しさの書き方を順に説明します。

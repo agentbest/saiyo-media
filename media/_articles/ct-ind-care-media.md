@@ -9,7 +9,7 @@ tags: ["介護・福祉", "求人広告", "媒体選び", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-care-media"
-related: ["ct-ind-care", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-care", "ct-ind-care-oubo", "ct-ind-care-shokuba", "ct-ind-advertising-media"]
 ---
 
 ハローワークに出し、貼り紙もし、知り合いにも声をかけた。それでも相談員の席だけが空いたまま。介護・福祉の法人が求人広告を検討するのは、たいていこの段階です。**結論から言うと、広告は全部の欠員に使うものではなく、公的な窓口や職員の紹介では届かない職に絞って選ぶのが、費用の面でも手間の面でも無理のないやり方です。** 絞る職が決まれば、合う広告の性格も見えてきます。この記事では、欠員の分け方、地域の見方、契約の持ち方、媒体の担当者に聞くことを整理します。

@@ -9,7 +9,7 @@ tags: ["求人広告", "地方採用", "中小企業", "媒体選び", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-local-media"
-related: ["ct-ind-local", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-local", "ct-ind-local-oubo", "ct-ind-local-shokuba", "ct-ind-advertising-media"]
 ---
 
 「この辺りで転職サイトを見ている人なんて、いるのだろうか」。地方の会社が求人広告を考えるとき、まず出てくる疑問です。一方で、新聞の折込に出しても若い世帯には届かなくなった、という声もあります。**地方の中小企業が求人広告を選ぶときは、媒体の名前より先に、働きに来られる範囲を地図に描き、その中の誰に知らせるのかを決めます。** 範囲が決まれば、紙が向くのか、全国型の転職サイトが向くのかが見えてきます。

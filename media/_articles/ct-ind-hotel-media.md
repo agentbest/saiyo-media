@@ -9,7 +9,7 @@ tags: ["ホテル業界", "観光業", "求人広告", "媒体選び", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-hotel-media"
-related: ["ct-ind-hotel", "ct-ind-advertising-media", "ct-ind-agri-media", "ct-ind-auto-media"]
+related: ["ct-ind-hotel", "ct-ind-hotel-oubo", "ct-ind-hotel-shokuba", "ct-ind-advertising-media"]
 ---
 
 行楽の季節が近づくと、宿泊施設の採用は「とにかく人手を」という話になります。慌てて求人広告を出し、社員として迎えた人が、忙しさが去ったころに辞めていく。そんな経験のある施設もあるでしょう。**ホテル・観光の求人広告は、「忙しい時期を乗り切る人手」と「館を続けていく社員」の募集を切り離してから選びます。** この二つを混ぜたまま媒体を比べても、基準が定まりません。社員の中途採用を中心に、媒体を決めるまでの考え方をまとめます。
