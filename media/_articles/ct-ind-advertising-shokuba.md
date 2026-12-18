@@ -9,7 +9,7 @@ tags: ["広告", "マーケティング", "求人広告", "職場の見せ方", 
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-advertising-shokuba"
-related: ["ct-ind-advertising-oubo", "ct-ind-advertising", "ct-ind-advertising-media", "ct-ind-agri-shokuba"]
+related: ["ct-ind-advertising-oubo", "ct-ind-advertising", "ct-ind-advertising-media", "ct-ad-ind-advertising"]
 ---
 
 広告の会社の求人には、おしゃれなオフィスや、ガラス張りの会議室の写真がよく載っています。見た目は華やかですが、読み手が知りたいのは、そこで企画がどう生まれ、取引先とどうやり取りしているかです。**結論から言うと、広告・マーケティングの求人広告で職場を見せるには、建物の写真より、企画会議の進め方や、取引先と社内の間に立つ一日の流れを書くのが近道です。** この記事では、企画会議、成果物、取引先との間に立つ一日、報告を作る日、職種どうしの距離、材料の集め方の順に紹介します。

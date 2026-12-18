@@ -9,7 +9,7 @@ tags: ["出版", "メディア", "求人広告", "職場の見せ方", "編集�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-media-shokuba"
-related: ["ct-ind-media-oubo", "ct-ind-media", "ct-ind-media-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-media-oubo", "ct-ind-media", "ct-ind-media-media", "ct-ad-ind-media"]
 ---
 
 出版社の求人には、本棚がずらりと並んだ写真や、刊行物を並べた写真がよく使われます。何を作っている会社かは分かりますが、編集部の中で人がどう働いているかは見えてきません。**結論から言うと、メディア・出版の求人広告で職場を見せるには、刊行物の写真より、校正紙の赤字のやり取りや、編集会議、校了前の夜といった「作る過程」を言葉で描くのが近道です。** この記事では、校正紙、編集会議、取材の日と社内の日、校了前の夜、世に出た日、材料の集め方の順に紹介します。

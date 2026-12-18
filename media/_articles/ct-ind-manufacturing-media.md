@@ -9,7 +9,7 @@ tags: ["製造業", "求人広告", "媒体選び", "中途採用", "工場採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-manufacturing-media"
-related: ["ct-ind-manufacturing", "ct-ind-manufacturing-oubo", "ct-ind-manufacturing-shokuba", "ct-ind-advertising-media"]
+related: ["ct-ind-manufacturing", "ct-ind-manufacturing-oubo", "ct-ind-manufacturing-shokuba", "ct-ad-ind-manufacturing"]
 ---
 
 組立の担当者と回路設計の技術者を、同じ求人サイトに、同じ形で載せている。工場を持つ会社ではよくある光景です。しかし前者は家から通える職場を探し、後者は住む場所を変えてでも扱いたい製品を選ぶことがあります。**結論から言うと、製造業の求人広告は、媒体名を比べる前に「通える人の中から採る席か、広い地域から探す席か」を分けると選びやすくなります。** この記事では、席の分け方、載せ方の違い、見積りで聞くこと、掲載を始める時期を順に見ていきます。

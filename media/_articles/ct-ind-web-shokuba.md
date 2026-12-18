@@ -9,7 +9,7 @@ tags: ["Web制作", "アプリ開発", "求人広告", "職場の見せ方", "�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-web-shokuba"
-related: ["ct-ind-web", "ct-ind-web-oubo", "ct-ind-web-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-web", "ct-ind-web-oubo", "ct-ind-web-media", "ct-ad-ind-web"]
 ---
 
 サイトやアプリを作る職場で、働く人の相性が最も表れるのは、作ったものを見せ合うときです。デザインの案に意見が付き、書いたコードに指摘が入る。そのやり取りの温度は、オフィスの写真からは読み取れません。**結論から言うと、Web・アプリ開発の求人広告で職場を見せるには、レビューの進め方と、公開日の前後の過ごし方を具体的に書くのが近道です。** この記事では、レビュー、案件の流れ、公開日、学びの習慣、作業の環境の順に、原稿に落とす方法を紹介します。

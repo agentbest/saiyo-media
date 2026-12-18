@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "セキュリティエンジニア", "情報管�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-security"
-related: ["gr-security-kyujin", "gr-security-scout", "gr-dk-job-bizdev", "gr-dk-job-corp-it"]
+related: ["gr-dk-job2-security", "gr-security-kyujin", "gr-security-scout", "gr-dk-job-bizdev"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "SaaS", "カスタマーサクセス", "募�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-saas"
-related: ["wt-saas-katsuyou", "wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education"]
+related: ["wt-saas-katsuyou", "wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto"]
 ---
 
 SDR、FS、CS、PMM。SaaSの会社の組織図には、社外の人が読めない略語が並びます。この略語のまま外の会社に募集記事を頼むと、書き手は意味を調べて、どこかの解説に似た文章を返してきます。**SaaSの会社がWantedlyの運用を相談するときは、「略語を使わずに、自社のその職種は何をしているか」を説明するところから始めるのが近道です。** 加えて、文章を作る部門がすでに社内にある会社が多いので、誰がどこまで書くかも初回で決めます。

@@ -9,7 +9,7 @@ tags: ["コンサルティング", "求人広告", "応募数", "中途採用", 
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-consulting-oubo"
-related: ["ct-ind-consulting", "ct-ind-consulting-shokuba", "ct-ind-consulting-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-consulting", "ct-ind-consulting-shokuba", "ct-ind-consulting-media", "ct-ad-ind-consulting"]
 ---
 
 「コンサルタント募集」。この題名の求人は、転職サイトの検索結果にいくつも並びます。大きなファームから数人の事務所まで、同じ言葉で人を探しているからです。読み手は、題名だけでは違いが分からず、名前を知っている会社から開いていきます。**結論から言うと、コンサルティングの求人広告で応募を増やすには、題名と冒頭に「誰の、どんな困りごとを、どう支える仕事か」を書き、名前で選ばれない分を中身で補うことが近道です。** この記事では、題名の直し方、選考の予告、信頼の作り方、育ち方の示し方、直したあとの見方の順に説明します。

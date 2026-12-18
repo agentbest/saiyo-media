@@ -9,7 +9,7 @@ tags: ["小売業", "EC", "求人広告", "職場の見せ方", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-retail-shokuba"
-related: ["ct-ind-retail-oubo", "ct-ind-retail", "ct-ind-retail-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-retail-oubo", "ct-ind-retail", "ct-ind-retail-media", "ct-ad-ind-retail"]
 ---
 
 お店で買い物をしたことのない人はいません。だからこそ、小売の職場は「知っているつもり」で読まれます。読み手が見たことのあるのは売り場の表側だけで、段ボールが積まれた倉庫や、閉店後に売上を締める事務所は知りません。**結論から言うと、小売・ECの求人広告で職場を見せるには、お客様の目に入らない裏側の場所と時間を、写真と文章で具体的に見せることが要になります。** この記事では、店と通販それぞれの職場の見せ方を整理します。

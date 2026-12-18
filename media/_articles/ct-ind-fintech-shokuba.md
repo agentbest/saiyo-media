@@ -9,7 +9,7 @@ tags: ["フィンテック", "金融", "求人広告", "職場の見せ方", "�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-fintech-shokuba"
-related: ["ct-ind-fintech", "ct-ind-fintech-oubo", "ct-ind-fintech-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-fintech", "ct-ind-fintech-oubo", "ct-ind-fintech-media", "ct-ad-ind-fintech"]
 ---
 
 お金や個人の情報を扱う会社の執務室は、多くの場合、気軽に写真を撮れる場所ではありません。画面にはお客様の取引が映り、机の上の書類にも決まりがあります。**結論から言うと、金融・フィンテックの求人広告で職場を見せるには、写せない理由になっている決まりそのものを、働き方の説明として書くことが近道です。** 決まりの厳しさは、隠すほど不安になり、書くほど誠実さに変わります。この記事では、執務室の決まり、二つの文化、新機能の確認、夜間の当番、服装と言葉づかいの順に、原稿に落とす方法を紹介します。

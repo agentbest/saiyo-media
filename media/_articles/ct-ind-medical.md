@@ -9,7 +9,7 @@ tags: ["医療", "ヘルスケア", "求人広告", "中途採用", "原稿作�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-medical"
-related: ["ct-ind-medical-media", "ct-ind-medical-oubo", "ct-ind-medical-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-medical-media", "ct-ind-medical-oubo", "ct-ind-medical-shokuba", "ct-ad-ind-medical"]
 ---
 
 診療所の受付、医療機器の営業、オンラインで健康相談を行う会社の開発者。どれも「医療に関わる仕事」ですが、患者と顔を合わせるのはこのうち一人だけです。**結論から言うと、医療・ヘルスケアの求人広告では、「患者や利用者と、どの距離で関わる仕事か」を最初に示すと、読み手が自分に合うかを判断しやすくなります。** 社会への貢献を語る文章は、その後で十分です。この記事では、病院や診療所、薬局、医療機器の会社、健康サービスの会社で採用を担当する方に向けて、業界ならではの原稿の作り方と、公開前の確認の進め方を説明します。

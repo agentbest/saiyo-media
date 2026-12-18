@@ -9,7 +9,7 @@ tags: ["SIer", "ITサービス", "求人広告", "職場の見せ方", "中途�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-it-service-shokuba"
-related: ["ct-ind-it-service", "ct-ind-it-service-oubo", "ct-ind-it-service-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-it-service", "ct-ind-it-service-oubo", "ct-ind-it-service-media", "ct-ad-ind-it-service"]
 ---
 
 システム開発を受託する会社では、社員の多くが一日の大半を自社ではなく、お客様の事業所や開発の拠点で過ごします。求人広告に自社のオフィスの写真を載せても、入社した人が毎日座る机はそこにありません。**結論から言うと、ITサービス・SIerの求人広告で職場を見せるには、自社と客先という二つの職場があることを最初に示し、それぞれで何が起きるかを書き分けることが要です。** この記事では、二つの職場の関係、帰社日、現場のチーム、客先の決まり、写真の代わりになる材料の順に紹介します。

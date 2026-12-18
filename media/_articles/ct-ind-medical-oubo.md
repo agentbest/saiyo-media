@@ -9,7 +9,7 @@ tags: ["医療", "ヘルスケア", "求人広告", "応募数", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-medical-oubo"
-related: ["ct-ind-medical", "ct-ind-medical-media", "ct-ind-medical-shokuba", "ct-ind-advertising-oubo"]
+related: ["ct-ind-medical", "ct-ind-medical-media", "ct-ind-medical-shokuba", "ct-ad-ind-medical"]
 ---
 
 看護師やリハビリの専門職が職場を移るとき、最初に見るのは給与より「どんな施設で、どんな患者さんを受け持つか」です。急性期の病棟か、外来か、訪問か、健診か。そこが原稿に書かれていないと、資格を持つ人ほど自分の経験と照らし合わせられず、次の求人へ移ります。**結論から言うと、医療・ヘルスケアの求人広告で応募を増やすには、施設の種類・患者の層・当番の回り方を、資格を持つ人が判断できる言葉で書き直すのが先です。** ここでは、資格職とヘルスケア企業の席のそれぞれで、原稿のどこを、どの順に直すかを説明します。

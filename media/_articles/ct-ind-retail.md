@@ -9,7 +9,7 @@ tags: ["小売", "EC", "求人広告", "中途採用", "店舗採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-retail"
-related: ["ct-ind-retail-media", "ct-ind-retail-oubo", "ct-ind-retail-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-retail-media", "ct-ind-retail-oubo", "ct-ind-retail-shokuba", "ct-ad-ind-retail"]
 ---
 
 「うちの服が大好きです」。小売の会社の面接では、こう話してくれる応募者によく出会います。うれしい言葉ですが、好きなのは買う側としての体験であって、品出しや在庫の数え直しではないかもしれません。**結論から言うと、小売・ECの求人広告では、商品の魅力より先に「売り場で何を任され、何を自分で決められるか」を書くことを勧めます。** 買う人に向けた言葉を、働く人に向けた言葉へ置き換える作業です。この記事では、店舗とECの両方で人を採る会社に向けて、原稿の書き方を順番に説明します。

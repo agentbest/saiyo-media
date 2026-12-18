@@ -9,7 +9,7 @@ tags: ["ホテル", "旅館", "観光", "求人広告", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-hotel-oubo"
-related: ["ct-ind-hotel-shokuba", "ct-ind-hotel", "ct-ind-hotel-media", "ct-ind-advertising"]
+related: ["ct-ind-hotel-shokuba", "ct-ind-hotel", "ct-ind-hotel-media", "ct-ad-ind-hotel"]
 ---
 
 駅前のビジネスホテル、温泉地の旅館、海辺のリゾート。同じ「ホテルのフロント」でも、迎えるお客様も一日の流れも大きく違います。宿の仕事を探す人は、まずどんな宿で働くのかを知りたがっています。**結論から言うと、ホテル・観光の求人広告で応募を増やすには、題名と冒頭で「宿の型」と「立地」を名乗り、飲食や販売で接客をしてきた人が自分を重ねられる書き方に直すことが近道です。** この記事では、題名、接客経験者への呼びかけ、中抜けのシフト、移り住む人への町の見せ方、選考、直したあとの見方の順に説明します。

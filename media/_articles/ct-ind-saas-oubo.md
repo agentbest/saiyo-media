@@ -9,7 +9,7 @@ tags: ["SaaS", "求人広告", "応募数", "中途採用", "原稿の見直し"
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-saas-oubo"
-related: ["ct-ind-saas", "ct-ind-saas-shokuba", "ct-ind-saas-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-saas", "ct-ind-saas-shokuba", "ct-ind-saas-media", "ct-ad-ind-saas"]
 ---
 
 月額で使われるソフトを売る会社の求人は、同じ業界の経験者に向けて書かれていることがよくあります。ところが、その経験者は他のSaaS企業からも声をかけられていて、広告を探して読む側にはあまりいません。**結論から言うと、SaaSの求人広告で応募を増やすには、業界の外にいる人が「自分の経験が使える」と気づける原稿に直すのが先です。** 掲載の枠を広げたり期間を延ばしたりするのは、その後で考えても遅くありません。この記事では、止まっている場所の見つけ方から、直す順番、変えたあとの見方までを説明します。

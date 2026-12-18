@@ -9,7 +9,7 @@ tags: ["ホテル業界", "観光業", "求人広告", "中途採用", "旅館"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-hotel"
-related: ["ct-ind-hotel-media", "ct-ind-hotel-oubo", "ct-ind-hotel-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-hotel-media", "ct-ind-hotel-oubo", "ct-ad-ind-hotel", "ct-ind-hotel-shokuba"]
 ---
 
 朝の会計が終わり、次のお客さまが着くまでの数時間。館の中では客室の仕上げ、予約の確認、夕食の仕込みが同時に進みます。ホテルや旅館の仕事は、この時間の使い方に会社ごとの違いが出ます。**中途の求人広告では、笑顔やおもてなしを語る前に、館の一日のどこを受け持ち、どんなシフトで働くのかを書いてください。** 宿泊施設の経験者は業務の分担を、他業界から来る人は生活のリズムを知りたいからです。ホテル、旅館、観光施設、旅行の会社に向けて、原稿の組み立てを紹介します。

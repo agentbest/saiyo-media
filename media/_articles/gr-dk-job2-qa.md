@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "QAエンジニア", "スカウト文面"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "gr-dk-job2-qa"
-related: ["gr-dk-job-qa", "gr-qa-scout", "gr-dk-job2-data", "gr-dk-job2-designer"]
+related: ["gr-dk-job-qa", "gr-qa-scout", "gr-dk-job2-accounting", "gr-dk-job2-corp-it"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

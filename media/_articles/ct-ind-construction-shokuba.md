@@ -9,7 +9,7 @@ tags: ["建設業", "不動産", "求人広告", "職場の見せ方", "中途�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-construction-shokuba"
-related: ["ct-ind-construction-oubo", "ct-ind-construction", "ct-ind-construction-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-construction-oubo", "ct-ind-construction", "ct-ind-construction-media", "ct-ad-ind-construction"]
 ---
 
 建設の仕事をする人の職場は、工事が終わるたびに別の場所へ移ります。完成した建物の写真は会社の実績を伝えますが、そこで働く人が毎日どう過ごしたかまでは伝えません。**結論から言うと、建設・不動産の求人広告で職場を見せるには、完成品より、工事の途中や店舗の裏側で人がどう動いているかを書くことが要になります。** この記事では、現場事務所、工事の流れ、本社との行き来、不動産の店舗という四つの角度から、見せ方を整理します。

@@ -9,7 +9,7 @@ tags: ["SaaS", "求人媒体", "媒体選び", "中途採用", "営業採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-saas-media"
-related: ["ct-ind-saas", "ct-ind-saas-oubo", "ct-ind-saas-shokuba", "ct-ind-consulting-media"]
+related: ["ct-ind-saas", "ct-ind-saas-oubo", "ct-ind-saas-shokuba", "ct-ad-ind-saas"]
 ---
 
 飲食店向けの注文サービスを売る営業は、どこから来るでしょうか。ほかのSaaSの営業かもしれませんし、食材の卸や厨房機器の販売をしていた人かもしれません。前者と後者では、転職サイトで打ち込む言葉も、足を止める求人も変わります。**結論から言うと、SaaSの求人広告は「来てほしい人の前職」を募集ごとに決め、その人が職種で探すか業界で探すかを考えて選びます。** この記事では、媒体ごとの見方、枠の分け方、掲載の時期、申し込む前の確認までを順に説明します。料金や登録者の数は扱いません。

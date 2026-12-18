@@ -9,7 +9,7 @@ tags: ["製造業", "求人広告", "職場の見せ方", "中途採用", "工�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-manufacturing-shokuba"
-related: ["ct-ind-manufacturing", "ct-ind-manufacturing-oubo", "ct-ind-manufacturing-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-manufacturing", "ct-ind-manufacturing-oubo", "ct-ind-manufacturing-media", "ct-ad-ind-manufacturing"]
 ---
 
 工場で働いたことのない人にとって、ラインの内側は想像がつきにくい場所です。広告に載る写真が外観と製品だけだと、読み手は「中で何人が、どんな格好で、どれくらい動くのか」を思い描けません。**結論から言うと、製造業の求人広告で職場を見せるには、建物や製品ではなく、持ち場に立つ人の姿と、交替の合間の過ごし方を具体的に書くことが要になります。** この記事では、工場ならではの見せ方を、写真と文章の両面から整理します。

@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "フィンテック", "金融", "コンプラ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-fintech"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-food"]
+related: ["wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto", "wt-dk-ind-care"]
 ---
 
 社員インタビューの原稿が仕上がったのに、法務と審査部門の確認で何週間も止まる。決済、融資、保険、資産運用に関わる会社では、採用の記事にも社外向けの文章としての確認が入ることがあります。**金融・フィンテックの会社がWantedlyの運用を相談するときは、記事の企画より先に、「社内の審査を誰が、どの順番で、何日かけて行うか」を調べて伝えてください。** 審査の流れが分かっている外の会社は、最初から通りやすい原稿を作れます。知らない会社は、直しのたびに予定を崩します。

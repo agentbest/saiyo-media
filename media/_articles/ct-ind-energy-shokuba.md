@@ -9,7 +9,7 @@ tags: ["エネルギー", "発電所", "求人広告", "職場の見せ方", "�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-energy-shokuba"
-related: ["ct-ind-energy-oubo", "ct-ind-energy", "ct-ind-energy-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-energy-oubo", "ct-ind-energy", "ct-ind-energy-media", "ct-ad-ind-energy"]
 ---
 
 発電所やガスの施設は、守りの決まりが厳しく、設備の写真を自由に載せられないことがよくあります。求人に載るのは、施設の外観か、ヘルメットをかぶった集合写真になりがちです。**結論から言うと、エネルギーの求人広告で職場を見せるには、設備そのものより、作業の前の話し合いや監視室での引き継ぎなど、人と人がどう安全を守っているかを言葉で描くほうが伝わります。** この記事では、作業前の話し合い、監視室と現場の行き来、詰所と道具、協力会社との関わり、災害のときの動き、材料の集め方の順に紹介します。

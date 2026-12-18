@@ -9,7 +9,7 @@ tags: ["コンサルティング", "求人広告", "職場の見せ方", "中途
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-consulting-shokuba"
-related: ["ct-ind-consulting", "ct-ind-consulting-oubo", "ct-ind-consulting-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-consulting", "ct-ind-consulting-oubo", "ct-ind-consulting-media", "ct-ad-ind-consulting"]
 ---
 
 コンサルティング会社のオフィスは、昼間に訪ねると空席が目立つことがあります。社員の多くが、お客様の会社や移動の途中にいるからです。求人広告にオフィスの写真を載せても、そこで過ごす時間は一日のほんの一部です。**結論から言うと、コンサルティングの求人広告で職場を見せるには、建物ではなく、案件のチームの組み方と、資料を直し合うやり取りを書くことが近道です。** この記事では、社内にいない時間の伝え方、赤入れ、チームの組み替え、案件の合間、移動の多さの順に、原稿に落とす方法を紹介します。

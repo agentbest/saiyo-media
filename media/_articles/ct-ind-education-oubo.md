@@ -9,7 +9,7 @@ tags: ["教育", "塾", "求人広告", "応募数", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-education-oubo"
-related: ["ct-ind-education-shokuba", "ct-ind-education", "ct-ind-education-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-education-shokuba", "ct-ind-education", "ct-ind-education-media", "ct-ad-ind-education"]
 ---
 
 塾や予備校、学校法人、研修会社の求人を探す人は、まず「誰に教えるのか」を知りたがっています。小学生の算数と高校生の物理では、同じ「講師」でも求められる準備がまるで違うからです。**結論から言うと、教育の求人広告で応募を増やすには、題名と冒頭で「教える相手の学年」「授業と教室運営のどちらが主か」を名乗り、学校や別の業界から移る人が自分を重ねられる書き方に直すことが近道です。** この記事では、題名、移ってくる人への呼びかけ、模擬授業の知らせ方、営業の席、直したあとの見方の順に説明します。

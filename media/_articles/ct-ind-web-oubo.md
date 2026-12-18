@@ -9,7 +9,7 @@ tags: ["Web制作", "アプリ開発", "求人広告", "応募数", "中途採�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-web-oubo"
-related: ["ct-ind-web", "ct-ind-web-shokuba", "ct-ind-web-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-web", "ct-ind-web-shokuba", "ct-ind-web-media", "ct-ad-ind-web"]
 ---
 
 Webサイトやアプリを作る会社の求人は、自社の制作実績を誇らしく並べた原稿になりがちです。作品が良いほど、会社紹介に力が入ります。ところが読み手が知りたいのは、作品の出来よりも、その作品の中で自分がどの部分を担うのかです。**結論から言うと、Web・アプリ開発の求人広告で応募を増やすには、実績の紹介と募集の中身を切り分け、入社した人が触る道具と仕事の比率を書くことが先です。** この記事では、実績との切り分け、道具の並べ方、職種ごとの相手、運用の比率、選考の予告、直したあとの見方の順に説明します。

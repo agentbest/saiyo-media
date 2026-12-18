@@ -9,7 +9,7 @@ tags: ["ホテル", "旅館", "観光", "求人広告", "職場の見せ方"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-hotel-shokuba"
-related: ["ct-ind-hotel-oubo", "ct-ind-hotel", "ct-ind-hotel-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-hotel-oubo", "ct-ind-hotel", "ct-ind-hotel-media", "ct-ad-ind-hotel"]
 ---
 
 ホテルや旅館の求人に載る写真は、整えられた客室や、ロビーで笑顔を見せる制服の社員が多くなりがちです。どれもお客様に向けた表の顔で、働く人が一日をどう過ごしているかは見えてきません。**結論から言うと、ホテル・観光の求人広告で職場を見せるには、表の顔の写真を増やすより、お客様が出発してから次のお客様が着くまでの間に、部署どうしがどう動いているかを描くほうが伝わります。** この記事では、館内の動き、部署どうしの連絡、お客様の声、季節の違い、寮の暮らし、材料の集め方の順に紹介します。

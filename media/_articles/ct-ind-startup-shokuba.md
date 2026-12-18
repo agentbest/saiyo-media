@@ -9,7 +9,7 @@ tags: ["スタートアップ", "ベンチャー", "求人広告", "職場の見
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-startup-shokuba"
-related: ["ct-ind-startup-oubo", "ct-ind-startup", "ct-ind-startup-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-startup-oubo", "ct-ind-startup", "ct-ind-startup-media", "ct-ad-ind-startup"]
 ---
 
 設立して間もない会社では、オフィスが共有の作業場の一角だったり、全員が在宅で働いていたりします。写真に撮れる景色が少なく、求人広告ではロゴと集合写真だけ、という原稿もよく見かけます。**結論から言うと、スタートアップの求人広告で職場を見せるには、場所の写真に頼らず、物事がどう決まり、情報がどう回っているかを、チャットや会議の様子で描くことです。** この記事では、チャット、価値観、全体の会議、社員の顔ぶれ、まだ決まっていないこと、入社の初週の順に紹介します。

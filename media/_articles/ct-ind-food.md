@@ -9,7 +9,7 @@ tags: ["飲食", "求人広告", "中途採用", "店長", "調理"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-food"
-related: ["ct-ind-food-media", "ct-ind-food-oubo", "ct-ind-food-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-food-media", "ct-ind-food-oubo", "ct-ind-food-shokuba", "ct-ad-ind-food"]
 ---
 
 席は何席で、平日の夜に何人で回しているのか。飲食の経験者は、求人を開くとまずこの二つを探します。それが分かれば、厨房の忙しさも、休憩が取れるかも、おおよそ見当が付くからです。**結論から言うと、飲食の求人広告は、料理や空間の魅力より先に「店の規模と人数」「営業の流れ」「帰れる時刻」を書くと、経験者の目に留まります。** 食材へのこだわりは、その後に置けば十分に伝わります。この記事では、レストラン、居酒屋、カフェ、惣菜の店などを営む会社に向けて、原稿の中身と集め方を説明します。

@@ -9,7 +9,7 @@ tags: ["教育業界", "求人広告", "中途採用", "教室長", "講師採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-education"
-related: ["ct-ind-education-media", "ct-ind-education-oubo", "ct-ind-education-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-education-media", "ct-ind-education-oubo", "ct-ind-education-shokuba", "ct-ad-ind-education"]
 ---
 
 塾の教室長、学校の事務職員、研修会社の企画担当。どれも「教育の仕事」と呼ばれますが、夕方六時にしていることはまるで違います。**結論から言うと、教育の求人広告では、子どもや学びへの思いを問う前に、教える時間とそれ以外の時間の割合を見せます。** 思いの強い人ほど、授業の外にある仕事を知らないまま応募し、入社後に戸惑うからです。学習塾、スクール、学校法人、研修や教材の会社に向けて、原稿の組み立てを説明します。

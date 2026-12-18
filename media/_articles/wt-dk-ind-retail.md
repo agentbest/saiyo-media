@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "小売", "EC", "店舗採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-retail"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto", "wt-dk-ind-care"]
 ---
 
 昨日レジに並んでいた人が、今夜は採用のページを読んでいるかもしれない。小売やECの会社のWantedlyには、ほかの業界にない特徴があります。候補者とお客様が、同じ人であることです。**小売・ECの会社がWantedlyの運用を相談するときは、「お客様が読んでも困らない書き方」と「売り場と物流が忙しい時期」の二つを、最初に伝えてください。** 前者は記事の中身を、後者は進め方を決めます。店舗、本部、EC部門のどこを採るかによる頼み方の違いも説明します。

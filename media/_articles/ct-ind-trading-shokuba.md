@@ -9,7 +9,7 @@ tags: ["商社", "専門商社", "求人広告", "職場の見せ方", "中途�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-trading-shokuba"
-related: ["ct-ind-trading-oubo", "ct-ind-trading", "ct-ind-trading-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-trading-oubo", "ct-ind-trading", "ct-ind-trading-media", "ct-ad-ind-trading"]
 ---
 
 商社の求人の写真は、ビルの外観か、会議室で資料を囲む姿が多くなりがちです。商社は品を作る工場を持たないことが多く、扱う品そのものも社内には置いていません。**結論から言うと、商社の求人広告で職場を見せるには、品の写真を探すより、受発注の電話が鳴る机や、営業と事務が一つの取引先をどう受け持っているかを言葉で描くほうが伝わります。** この記事では、事務の机、営業と事務の組み方、外に出かける週、海外とのやり取り、展示会、材料の集め方の順に紹介します。

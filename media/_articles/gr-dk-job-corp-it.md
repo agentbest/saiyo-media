@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "情シス", "社内SE", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-corp-it"
-related: ["gr-dk-job-bizdev", "gr-dk-job-cs", "gr-dk-job-data", "gr-dk-job-designer"]
+related: ["gr-dk-job2-corp-it", "gr-dk-job-bizdev", "gr-dk-job-cs", "gr-dk-job-data"]
 ---
 
 「パソコンが動かない」「入社する人のアカウントを作ってほしい」「この見積もりは高いのか」。情シスには、種類の違う頼みごとが毎日届きます。ところが求人票になると、それが「社内システムの企画・運用」の一行に縮まってしまいます。**情シス・社内SEの採用でGreen運用代行を使うなら、整えた求人票より先に、社内から届いた依頼の記録を代行会社に渡すのが近道です。** 記録があれば、社外の人でも仕事の姿を具体的に書けます。渡し方と、面接の組み方を説明します。

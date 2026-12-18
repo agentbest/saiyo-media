@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "プロジェクトマネージャー", "案件�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-pm"
-related: ["gr-pm-kyujin", "gr-pm-scout", "gr-dk-job-bizdev", "gr-dk-job-corp-it"]
+related: ["gr-dk-job2-pm", "gr-pm-kyujin", "gr-pm-scout", "gr-dk-job-bizdev"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

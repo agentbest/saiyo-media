@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "Web開発", "アプリ開発", "エンジニ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-web"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-auto", "wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-care"]
 ---
 
 読み手が、開いたページの作りまで見てしまう業界です。Web・アプリ開発の会社に興味を持つエンジニアやデザイナーは、募集記事を読む前に、御社のサービスを触り、公開しているコードや技術の記事まで見に行きます。**Web・アプリ開発の会社がWantedlyの運用を相談するときは、「技術の話はどこに書き、Wantedlyには何を書くか」を先に分けてください。** すべてをWantedlyに集めようとすると、技術者には浅く、ほかの職種には難しい記事になります。分け方と、開発の進め方になじむ頼み方を紹介します。

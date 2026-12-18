@@ -9,7 +9,7 @@ tags: ["出版", "メディア", "求人広告", "応募数", "編集者"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-media-oubo"
-related: ["ct-ind-media-shokuba", "ct-ind-media", "ct-ind-media-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-media-shokuba", "ct-ind-media", "ct-ind-media-media", "ct-ad-ind-media"]
 ---
 
 出版社や編集の会社で働きたい人は、たいてい好きな本や雑誌、よく読むWebの記事を思い浮かべながら求人を探しています。ところが原稿には「編集者募集」とだけあり、どの媒体を、どんな読者に向けて作るのかが書かれていないことがよくあります。**結論から言うと、メディア・出版の求人広告で応募を増やすには、題名と冒頭に作る媒体と読者を書き、紙とWebの比重や、著者や取材先とのやり取りといった仕事の実際を応募の前に見せることが近道です。** この記事では、題名の直し方、紙とWebの比重、やり取りの相手、業界の外から来る人への呼びかけ、応募書類の負担、直したあとの見方の順に説明します。

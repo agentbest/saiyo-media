@@ -9,7 +9,7 @@ tags: ["教育", "塾", "求人広告", "職場の見せ方", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-education-shokuba"
-related: ["ct-ind-education-oubo", "ct-ind-education", "ct-ind-education-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-education-oubo", "ct-ind-education", "ct-ind-education-media", "ct-ad-ind-education"]
 ---
 
 塾や予備校の求人に載る写真は、明るい教室で講師が黒板の前に立つ姿か、生徒の後ろ姿が多くなりがちです。未成年の生徒の顔や成績は守るべき情報なので、職場をそのまま写すことはできません。**結論から言うと、教育の求人広告で職場を見せるには、授業そのものより、授業の前後に講師どうしが何をしているかを言葉で描くほうが伝わります。** この記事では、講師室、教室の掲示、研修、保護者面談、季節の講習、材料の集め方の順に紹介します。

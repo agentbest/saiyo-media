@@ -9,7 +9,7 @@ tags: ["Wantedly", "インサイドセールス", "営業", "スカウト", "職
 pubDate: 2026-09-20
 reviewedAt: 2026-09-20
 slug: "wt-inside-sales-scout"
-related: ["wt-inside-sales-boshu", "wt-sales-scout", "wt-backend-scout", "wt-bizdev-scout"]
+related: ["wt-inside-sales-boshu", "wt-dk-job-is", "wt-sales-scout", "wt-backend-scout"]
 sources:
   - name: "Wantedly ヘルプ｜「スカウト」とは"
     url: "https://help.wantedly.com/hc/ja/articles/9237683031065"

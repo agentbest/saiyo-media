@@ -9,7 +9,7 @@ tags: ["エネルギー", "電力", "ガス", "求人広告", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-energy-oubo"
-related: ["ct-ind-energy-shokuba", "ct-ind-energy", "ct-ind-energy-media", "ct-ind-advertising"]
+related: ["ct-ind-energy-shokuba", "ct-ind-energy", "ct-ind-energy-media", "ct-ad-ind-energy"]
 ---
 
 発電所や変電設備、ガスの導管、太陽光の発電所。エネルギーの求人を探す技術者は、自分が触ってきた設備に近いかどうかで求人を選んでいます。**結論から言うと、エネルギーの求人広告で応募を増やすには、題名と冒頭で「扱う設備」と「保守か運転か工事か」を名乗り、電気工事やビル管理など隣の仕事から移る人に、近い経験を名指しで示すことが近道です。** この記事では、題名、隣の仕事からの呼びかけ、夜間の呼び出し、安全教育、営業の席、直したあとの見方の順に説明します。

@@ -9,7 +9,7 @@ tags: ["スタートアップ", "ベンチャー", "求人広告", "応募数", 
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-startup-oubo"
-related: ["ct-ind-startup-shokuba", "ct-ind-startup", "ct-ind-startup-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-startup-shokuba", "ct-ind-startup", "ct-ind-startup-media", "ct-ad-ind-startup"]
 ---
 
 設立して間もない会社の求人は、転職サイトの検索結果で、名前を知られた会社の原稿と並んで表示されます。読み手は社名を知らないので、題名と最初の数行で「何をしている会社か」が分からなければ開きません。**結論から言うと、スタートアップの求人広告で応募を増やすには、社名の代わりに「誰のどんな困りごとを解く事業か」を題名に置き、応募の前に話せる場と選考の流れを先に見せることです。** この記事では、題名、「ひとり目」の書き方、給与の幅、応募前の面談、選考の流れ、直したあとの見方の順に説明します。

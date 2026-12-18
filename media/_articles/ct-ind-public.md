@@ -9,7 +9,7 @@ tags: ["求人広告", "公共団体", "財団法人", "中途採用", "募集�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-public"
-related: ["ct-ind-public-media", "ct-ind-public-oubo", "ct-ind-public-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-public-media", "ct-ind-public-oubo", "ct-ind-public-shokuba", "ct-ad-ind-public"]
 ---
 
 「主事級」「事務局付」「別に定める給与規程による」。募集要項では正しい言葉でも、民間の会社で働いてきた人には意味がつかめません。自治体、独立行政法人、財団や社団、協同組合が中途の人を迎えるとき、最初の壁はここにあります。**公共・団体の求人広告は、募集要項の要約ではなく、要項を読む気になってもらうための案内として作ります。** 正確さは要項に任せ、広告では、仕事と待遇と手続きの三つを外の人に分かる言葉で伝えます。

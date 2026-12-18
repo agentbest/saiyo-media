@@ -9,7 +9,7 @@ tags: ["医療", "ヘルスケア", "求人広告", "媒体選び", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-medical-media"
-related: ["ct-ind-medical", "ct-ind-medical-oubo", "ct-ind-medical-shokuba", "ct-ind-advertising-media"]
+related: ["ct-ind-medical", "ct-ind-medical-oubo", "ct-ind-medical-shokuba", "ct-ad-ind-medical"]
 ---
 
 薬剤師が一人辞めると、薬局は営業の組み方から見直すことになります。一方、健康アプリの会社で広報の担当が一人抜けても、すぐに事業が止まることはないでしょう。同じ業界でも、席が空いたときの重さはこれほど違います。**結論から言うと、医療・ヘルスケアの求人広告は、資格がないと就けない職種と、それ以外の職種を分け、前者は専門の媒体、後者は総合型の転職サイトから検討するのが基本です。** この記事では、その分け方に沿って、媒体の見方、急ぎの度合いの決め方、費用の比べ方を整理します。

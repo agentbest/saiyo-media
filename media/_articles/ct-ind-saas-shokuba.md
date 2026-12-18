@@ -9,7 +9,7 @@ tags: ["SaaS", "求人広告", "職場の見せ方", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-saas-shokuba"
-related: ["ct-ind-saas", "ct-ind-saas-oubo", "ct-ind-saas-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-saas", "ct-ind-saas-oubo", "ct-ind-saas-media", "ct-ad-ind-saas"]
 ---
 
 SaaSの会社で働く人の一日は、机の上より画面の中で多くのことが起きます。チャットでの相談、オンラインの商談、数字の並んだ管理画面。オフィスの写真をいくら工夫しても、その姿はなかなか写りません。**結論から言うと、SaaSの求人広告で職場を見せるには、建物や雰囲気ではなく、やり取りの流れと、毎日見ている数字の扱い方を書くのが近道です。** この記事では、画面越しの一日、朝の数字、要望の通り道、出社の日、合わない人への伝え方の順に、原稿に落とす方法を紹介します。

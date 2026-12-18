@@ -9,7 +9,7 @@ tags: ["エネルギー業界", "求人広告", "媒体選び", "中途採用", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-energy-media"
-related: ["ct-ind-energy", "ct-ind-energy-oubo", "ct-ind-energy-shokuba", "ct-ind-advertising-media"]
+related: ["ct-ind-energy", "ct-ind-energy-oubo", "ct-ind-energy-shokuba", "ct-ad-ind-energy"]
 ---
 
 発電所は、人が多く住む場所に建つとは限りません。海沿い、山あい、工業地帯の端。本社が街の中にあっても、採りたい人が働く土地は遠く離れている、というのがエネルギーの採用の難しさです。**そこで、求人広告を選ぶ前に決めたいのは、「設備の近くに住む人」を探すのか、「遠くから移ってくる人」を探すのかという一点です。** この違いで、見てもらうべき媒体も、原稿の書き方も変わります。電力、ガス、石油製品、再生可能エネルギーの会社に向けて、順番に説明します。

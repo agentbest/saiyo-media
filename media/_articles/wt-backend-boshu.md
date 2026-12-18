@@ -9,7 +9,7 @@ tags: ["Wantedly", "バックエンドエンジニア", "募集記事", "職種�
 pubDate: 2026-09-20
 reviewedAt: 2026-09-20
 slug: "wt-backend-boshu"
-related: ["wt-backend-scout", "wt-engineer-boshu", "wt-frontend-boshu", "wt-infra-boshu"]
+related: ["wt-backend-scout", "wt-dk-job-engineer-be", "wt-engineer-boshu", "wt-frontend-boshu"]
 sources:
   - name: "Wantedly ヘルプ｜募集のガイドライン"
     url: "https://help.wantedly.com/hc/ja/articles/8624292682521"

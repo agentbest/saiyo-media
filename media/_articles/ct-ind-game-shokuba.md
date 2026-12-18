@@ -9,7 +9,7 @@ tags: ["ゲーム業界", "エンタメ", "求人広告", "職場の見せ方", 
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-game-shokuba"
-related: ["ct-ind-game-oubo", "ct-ind-game", "ct-ind-game-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-game-oubo", "ct-ind-game", "ct-ind-game-media", "ct-ad-ind-game"]
 ---
 
 ゲーム会社の求人に載る写真は、キャラクターの絵が飾られた受付か、モニターが並ぶ執務室のどちらかになりがちです。開発中の画面は権利と守秘の都合で写せず、どの会社も同じ景色に見えてしまいます。**結論から言うと、ゲーム・エンタメの求人広告で職場を見せるには、作品の画面ではなく「作る人どうしがどう関わっているか」を、席の並び、試遊会、振り返り、クレジットの扱いといった仕組みで描くことです。** この記事では、制作の現場を中心に、ライブや興行の現場にも触れながら、材料の集め方まで紹介します。

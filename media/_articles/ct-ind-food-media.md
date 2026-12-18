@@ -9,7 +9,7 @@ tags: ["飲食", "求人広告", "媒体選び", "中途採用", "新店採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-food-media"
-related: ["ct-ind-food", "ct-ind-food-oubo", "ct-ind-food-shokuba", "ct-ind-advertising-media"]
+related: ["ct-ind-food", "ct-ind-food-oubo", "ct-ind-food-shokuba", "ct-ad-ind-food"]
 ---
 
 料理人が来月で辞める店と、半年後に二号店を開く会社。同じ「調理の経験者を一名」という募集でも、選ぶ求人広告は変わります。前者は早く会える人を、後者は開業に向けてじっくり話せる人を探しているからです。**結論から言うと、飲食の求人広告は「欠員の穴埋めか、開業の準備か」を分けることから始めると、媒体も載せる期間も決めやすくなります。** この記事では、二つの状況の違い、専門の求人サイトと総合型の転職サイトの使い分け、応募を営業中に取りこぼさない受け方を説明します。

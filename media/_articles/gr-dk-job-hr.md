@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "人事採用", "採用担当", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-hr"
-related: ["gr-dk-job-bizdev", "gr-dk-job-corp-it", "gr-dk-job-cs", "gr-dk-job-data"]
+related: ["gr-dk-job2-hr", "gr-dk-job-bizdev", "gr-dk-job-corp-it", "gr-dk-job-cs"]
 ---
 
 採用担当を採る仕事には、ほかの職種にない特徴があります。入社した人が、その日から代行会社の相手役になるかもしれないのです。**人事・採用担当の採用でGreen運用代行を使うなら、「この人が入ったあと、代行との関係をどうするか」を声をかける前に決めておくのが要点です。** ここが空白のままだと、候補者は「外注の管理だけをする仕事なのか」と受け取ります。頼む前の整理から、面接の題材、入社後の見直しまでを順に見ていきます。

@@ -9,7 +9,7 @@ tags: ["介護", "福祉", "求人広告", "職場の見せ方", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-care-shokuba"
-related: ["ct-ind-care-oubo", "ct-ind-care", "ct-ind-care-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-care-oubo", "ct-ind-care", "ct-ind-care-media", "ct-ad-ind-care"]
 ---
 
 介護施設の求人に載っている写真は、笑顔の職員が並んだ集合写真か、明るい食堂の写真が多くなりがちです。利用者さんの顔や暮らしの様子は、守るべき個人の情報なので、そのまま写すことはできません。**結論から言うと、介護・福祉の求人広告で職場を見せるには、写真に頼るより、申し送りや記録、夜勤の一晩といった「職員どうしの仕事の流れ」を言葉で描くほうが伝わります。** この記事では、申し送り、日課、介助の分担、記録の道具、夜勤、材料の集め方の順に紹介します。

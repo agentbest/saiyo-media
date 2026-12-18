@@ -9,7 +9,7 @@ tags: ["求人広告", "スタートアップ", "中途採用", "ストックオ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-startup"
-related: ["ct-ind-startup-media", "ct-ind-startup-oubo", "ct-ind-startup-shokuba", "ct-ind-agri"]
+related: ["ct-ind-startup-media", "ct-ind-startup-oubo", "ct-ind-startup-shokuba", "ct-ad-ind-startup"]
 ---
 
 投資家に見せる資料の言葉を、そのまま求人広告に移していないでしょうか。市場の大きさや目指す世界は、お金を出す人には響いても、来月から働く人が知りたいこととは少しずれています。**スタートアップの求人広告では、伸びている話より先に、今できていないことと、それを誰に任せたいのかを書きます。** 足りないところがそのまま仕事になる会社だからです。創業者や一人目の人事が、自分で原稿を書く前提で進め方をまとめます。

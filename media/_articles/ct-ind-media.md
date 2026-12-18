@@ -9,7 +9,7 @@ tags: ["メディア・出版", "求人広告", "中途採用", "編集者"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-media"
-related: ["ct-ind-media-media", "ct-ind-media-oubo", "ct-ind-media-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-media-media", "ct-ind-media-oubo", "ct-ind-media-shokuba", "ct-ad-ind-media"]
 ---
 
 「本が好きな方、歓迎」。出版社の求人に昔から添えられてきた言葉です。間違いではありませんが、これを読んで応募する人の多くは、読者としての愛を語りに来ます。**結論から言うと、メディア・出版の求人広告に要るのは、媒体への愛を問う言葉ではなく、担当する欄、締め切りの周期、決められる範囲の三つです。** 読者としての応募と、作り手としての応募は、ここで分かれます。書籍、雑誌、新聞、Webの媒体を持つ会社に向けて、原稿の作り方を説明します。

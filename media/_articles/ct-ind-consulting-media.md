@@ -9,7 +9,7 @@ tags: ["コンサルティング", "求人媒体", "媒体選び", "中途採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-consulting-media"
-related: ["ct-ind-consulting", "ct-ind-consulting-oubo", "ct-ind-consulting-shokuba", "ct-ind-fintech-media"]
+related: ["ct-ind-consulting", "ct-ind-consulting-oubo", "ct-ind-consulting-shokuba", "ct-ad-ind-consulting"]
 ---
 
 人事制度のコンサルタントに向いている人が、転職サイトの検索欄に「コンサルタント」と入れるとは限りません。「人事 企画」「労務 改善」と入れ、今の仕事の延長で次を探していることもあります。業界の名前で待っていると、この人とはすれ違います。**結論から言うと、コンサルティングの求人広告は、採りたい人が今どんな言葉で仕事を探しているかを先に調べ、その検索に出てくる媒体と題名を選びます。** この記事では、会社の規模による広告の役目、階層ごとの使い分け、説明会との組み合わせ、結果の見方を順に説明します。

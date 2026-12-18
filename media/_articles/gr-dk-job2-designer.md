@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "UI/UXデザイナー", "スカウト文面"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "gr-dk-job2-designer"
-related: ["gr-dk-job-designer", "gr-designer-kyujin", "gr-designer-scout", "gr-dk-job2-data"]
+related: ["gr-dk-job-designer", "gr-designer-kyujin", "gr-designer-scout", "gr-dk-job2-accounting"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

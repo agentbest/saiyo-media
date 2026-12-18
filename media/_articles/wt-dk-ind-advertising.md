@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "広告業界", "マーケティング", "採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-advertising"
-related: ["wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-startup", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-startup", "wt-dk-ind-agri"]
 ---
 
 コピーを書ける人がいて、写真を撮れる人がいて、数字を読める人もいる。それなのに、自社の会社ページは二年前のまま止まっている。広告会社やマーケティング支援の会社では、珍しくない光景です。**この業界がWantedlyの運用を外に相談するなら、頼むべき中心は「上手に書いてもらうこと」ではなく、「得意先の仕事に押されても止まらない進行」です。** 書く力は社内にあります。足りないのは、自社の採用を締め切りのある仕事として扱う人です。この前提で、相談の前に決めておくことと、代行会社に聞くことを並べます。

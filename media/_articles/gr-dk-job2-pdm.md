@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "プロダクトマネージャー", "スカウ�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "gr-dk-job2-pdm"
-related: ["gr-dk-job-pdm", "gr-dk-job2-data", "gr-dk-job2-designer", "gr-dk-job2-engineer-be"]
+related: ["gr-dk-job-pdm", "gr-dk-job2-accounting", "gr-dk-job2-corp-it", "gr-dk-job2-cs"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

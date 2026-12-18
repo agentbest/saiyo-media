@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "出版", "Webメディア", "編集者採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-media"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto", "wt-dk-ind-care"]
 ---
 
 外の人が書いた自社の紹介文に、編集長が赤を入れる。副編集長がさらに直し、戻ってきた原稿に社長が別の意見を書く。気づけば公開の予定日を三週間過ぎている。メディア・出版の会社がWantedlyの運用を外に頼むと、こんな渋滞が起こりがちです。**相談の前に決めておきたいのは、どの代行会社にするかより先に、「誰が、何回まで直すか」です。** 言葉を仕事にしている会社だからこそ、ここを決めずに始めると、外に出した意味が薄れます。

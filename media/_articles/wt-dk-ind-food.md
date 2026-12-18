@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "飲食", "店長候補", "新規出店"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-food"
-related: ["wt-inshoku-katsuyou", "wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education"]
+related: ["wt-inshoku-katsuyou", "wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto"]
 ---
 
 店長の携帯が鳴るのは、たいてい仕込みの最中か、予約の客が着いた直後です。飲食の会社で採用の外注がうまく回らないとき、原因は記事の質ではなく、この連絡の取りにくさにあることがあります。**飲食の会社がWantedlyの運用を相談するときは、記事の案より先に「店の人に連絡してよい時間」と「応募の返信を誰がするか」を決めてください。** 店の営業を邪魔しない形を作れば、料理人や店長の話は、どの業界よりも読みごたえのある記事になります。取材、写真、開業と閉店の扱いまで順に説明します。

@@ -9,7 +9,7 @@ tags: ["物流", "求人広告", "職場の見せ方", "倉庫", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-logistics-shokuba"
-related: ["ct-ind-logistics", "ct-ind-logistics-media", "ct-ind-logistics-oubo", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-logistics", "ct-ind-logistics-media", "ct-ind-logistics-oubo", "ct-ad-ind-logistics"]
 ---
 
 物流の求人でよく見る写真は、天井の高い倉庫に棚がずらりと並んだ景色です。広さは伝わりますが、そこで人がどう働いているかは写っていません。トラックの写真も同じで、運転席にいる人の一日は見えてきません。**結論から言うと、物流の求人広告で職場を見せるには、建物や車両より、朝の点呼、季節ごとの温度、運転席と事務所の連絡といった「人の動き」を書くのが近道です。** この記事では、点呼、温度、運転席からの連絡、荷待ちと休憩、機械と手の仕事、材料の集め方の順に紹介します。

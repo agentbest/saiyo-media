@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "SIer", "ITサービス", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-it-service"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto", "wt-dk-ind-care"]
 ---
 
 顧客のシステムを作り、動かし続けるのがITサービスやSIerの仕事です。その顧客との約束があるため、採用の記事では「何を作っているか」を書けないことがよくあります。何も知らされていない外の会社に頼むと、書けない話を聞き出して原稿が差し戻されるか、当たり障りのない記事になるかのどちらかです。**ITサービス・SIerがWantedlyの運用を相談するときは、「案件について書ける範囲の表」と「声をかけない会社の一覧」の二つを、契約より先に作っておきましょう。** この二つがあれば、任せたあとの差し戻しと気まずい事故を減らせます。

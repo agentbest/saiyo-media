@@ -9,7 +9,7 @@ tags: ["SIer", "ITサービス", "求人広告", "応募数", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-it-service-oubo"
-related: ["ct-ind-it-service", "ct-ind-it-service-shokuba", "ct-ind-it-service-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-it-service", "ct-ind-it-service-shokuba", "ct-ind-it-service-media", "ct-ad-ind-it-service"]
 ---
 
 システム開発を請け負う会社の求人には、「配属は案件により決定」という一行がよく入ります。会社としては正直に書いたつもりでも、読み手はそこで「どこに行かされるか分からない」と感じて手を止めます。**結論から言うと、ITサービス・SIerの求人広告で応募を増やすには、未確定の部分を消そうとするのではなく、決まっている部分と決め方を具体的に書くことが近道です。** 掲載の枠を大きくする前に、原稿の中の分からなさを減らします。この記事では、配属、工程、商流、条件、面接前の説明の順に、見直す場所を紹介します。

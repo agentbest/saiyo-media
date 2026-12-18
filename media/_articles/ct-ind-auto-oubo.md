@@ -9,7 +9,7 @@ tags: ["自動車", "整備士", "求人広告", "応募数", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-auto-oubo"
-related: ["ct-ind-auto-shokuba", "ct-ind-auto", "ct-ind-auto-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-auto-shokuba", "ct-ind-auto", "ct-ind-auto-media", "ct-ad-ind-auto"]
 ---
 
 整備士の求人を探す人は、まず「どんな車を、どこまで触れるのか」を知りたがっています。軽自動車の点検が中心の工場と、輸入車や大型トラックを扱う工場では、腕の磨き方がまるで違うからです。**結論から言うと、自動車・モビリティの求人広告で応募を増やすには、題名と冒頭で「扱う車」と「作業の範囲」を名乗り、工具や設備、研修といった技術者が見る材料を前に出すことが近道です。** この記事では、題名、工具と設備、隣の業界からの呼びかけ、電動化の研修、見学、直したあとの見方の順に説明します。

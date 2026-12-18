@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "地方企業", "中小企業", "Uターン�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-local"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto", "wt-dk-ind-care"]
 ---
 
 町の人なら、看板を見れば何の会社か分かる。祭りの寄付にも名前が載り、親子で勤めている社員もいる。ところが、県外に出た若い人がスマートフォンで調べると、出てくるのは住所と電話番号だけ。地方の中小企業がWantedlyを使う理由は、この差を埋めることにあります。**運用を外に相談するなら、まず「地元では説明しなくても通じていること」を書き出し、離れた場所の書き手に渡せる形にするのが先です。** それがないまま頼むと、どの町の会社にも当てはまる記事ができます。

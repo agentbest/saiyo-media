@@ -9,7 +9,7 @@ tags: ["SIer", "ITサービス", "求人広告", "客先常駐", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-it-service"
-related: ["ct-ind-it-service-oubo", "ct-ind-it-service-shokuba", "ct-ind-it-service-media", "ct-ind-advertising"]
+related: ["ct-ind-it-service-oubo", "ct-ind-it-service-shokuba", "ct-ind-it-service-media", "ct-ad-ind-it-service"]
 ---
 
 求人に書いた案件が、応募者の入社日には終わっている。受注で仕事が動くSIerでは、珍しくない話です。だからといって「案件による」とだけ書けば、読み手は何も判断できません。**結論から言うと、ITサービス・SIerの求人広告は、いまの代表的な案件と、案件が変わっても続く決まりを分けて書くのが作り方の軸です。** 前者で仕事の姿を見せ、後者で入社後の安心を支えます。この記事では、案件の載せ方、勤務地、評価、待機の扱い、材料の集め方を順に見ていきます。

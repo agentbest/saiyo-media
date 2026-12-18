@@ -9,7 +9,7 @@ tags: ["医療", "ヘルスケア", "求人広告", "職場の見せ方", "中�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-medical-shokuba"
-related: ["ct-ind-medical", "ct-ind-medical-media", "ct-ind-medical-oubo", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-medical", "ct-ind-medical-media", "ct-ind-medical-oubo", "ct-ad-ind-medical"]
 ---
 
 病院や診療所の求人で職場を見せようとすると、すぐに壁に当たります。患者さんのいる場所は写真に撮れず、仕事の中身も個人の情報に触れるため細かく書けません。**結論から言うと、医療・ヘルスケアの求人広告で職場を見せるには、患者さんの姿ではなく、働く人どうしの話し方と、職種をまたいだ関わり方を書くことが要になります。** この記事では、撮れないものが多い職場ならではの見せ方を整理します。

@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "製造業", "工場", "技術職採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-manufacturing"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-education", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-advertising", "wt-dk-ind-agri", "wt-dk-ind-auto", "wt-dk-ind-care"]
 ---
 
 火花、切りくず、金型の並ぶ棚。製造業の現場には、写真にすれば目を引く光景がいくらでもあります。ところが、いざ撮ろうとすると、図面が写る、試作品が写る、保護具を着けていない人が写る。結局、会議室の写真だけが載ったページになりがちです。**製造業の会社がWantedlyの運用を相談するときは、最初に「工場のどこを、誰の立ち会いで撮れるか」を決めてください。** 撮れる範囲が決まると、書ける話も、載せるべき職種も自然に絞れます。相談の前に用意するものと、現場を巻き込む手順を紹介します。

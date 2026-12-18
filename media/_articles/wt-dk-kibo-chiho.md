@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "地方企業", "Uターン", "採用広報"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-kibo-chiho"
-related: ["wt-dk-kibo-kyuzo", "wt-dk-kibo-1000nin", "wt-dk-kibo-100nin", "wt-dk-kibo-10nin"]
+related: ["wt-dk-kibo-kyuzo", "wt-dk-kibo-multi", "wt-dk-kibo-1000nin", "wt-dk-kibo-100nin"]
 ---
 
 最寄り駅の名前を言っても、打ち合わせ相手に通じない。地方に本社がある会社が都市部の代行会社と話すと、最初にぶつかる小さな壁です。Wantedlyは写真と文章で会社を知ってもらう場所なので、土地を知らない人が書くと、きれいだけれど誰の町でもない記事になりがちです。**地方に本社がある会社がWantedlyの運用を頼むなら、毎月の本数より先に、「書く人に現地を見てもらう一日」をどう使うかを決めてください。** その日に集めた写真と話が、その後の記事を長く支えます。

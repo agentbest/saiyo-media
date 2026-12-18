@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "教育業界", "学習塾", "採用広報"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-ind-education"
-related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-startup", "wt-dk-ind-fintech"]
+related: ["wt-dk-ind-advertising", "wt-dk-ind-consulting", "wt-dk-ind-startup", "wt-dk-ind-agri"]
 ---
 
 「子どもの可能性を広げたい」。学習塾でも、プログラミング教室でも、学校向けの教材を作る会社でも、募集の文章はこの言葉に近づいていきます。気持ちに偽りはなくても、これだけでは隣の教室の募集と見分けがつきません。**教育の会社がWantedlyの運用を相談するときは、理念を上手にまとめてくれる相手かより、授業の前と後にある仕事を聞き出して書ける相手かを見てください。** 思いに共感して会いに来た人が、働く姿まで描けるかどうかは、そこで決まります。

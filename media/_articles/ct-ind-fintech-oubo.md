@@ -9,7 +9,7 @@ tags: ["フィンテック", "金融", "求人広告", "応募数", "中途採�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-fintech-oubo"
-related: ["ct-ind-fintech", "ct-ind-fintech-shokuba", "ct-ind-fintech-media", "ct-ind-advertising-oubo"]
+related: ["ct-ind-fintech", "ct-ind-fintech-shokuba", "ct-ind-fintech-media", "ct-ad-ind-fintech"]
 ---
 
 決済や融資、資産運用の仕組みをITで作る会社の求人は、二つの読み手に同時に話しかけようとして、どちらにも届かない原稿になることがあります。銀行や証券会社で働いてきた人と、Webサービスの会社でものを作ってきた人です。**結論から言うと、金融・フィンテックの求人広告で応募を増やすには、募集ごとにどちらの出身者を主な読み手にするかを決め、その人が抱く不安に先回りして書くことが近道です。** この記事では、読み手の決め方、事業の続き方の示し方、知識の前提、選考の予告、直したあとの見方の順に説明します。

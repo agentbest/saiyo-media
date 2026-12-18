@@ -9,7 +9,7 @@ tags: ["エネルギー業界", "求人広告", "中途採用", "設備保守", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-energy"
-related: ["ct-ind-energy-media", "ct-ind-energy-oubo", "ct-ind-energy-shokuba", "ct-ind-advertising"]
+related: ["ct-ind-energy-media", "ct-ind-energy-oubo", "ct-ind-energy-shokuba", "ct-ad-ind-energy"]
 ---
 
 太陽光の発電所を巡回する人と、家庭にガスボンベを届ける人と、工場に電気の契約を提案する人。求人サイトでは、この三人の仕事が同じ「エネルギー業界」に並びます。**原稿づくりの出発点は、業界の大きさを語ることではなく、入社した人が来週どこへ行き、どの設備の前に立つのかを書くことです。** 意義の説明はそのあとで十分に届きます。発電、ガス、石油製品、再生可能エネルギー、電力の小売に関わる会社に向けて、欄ごとの書き方をまとめます。

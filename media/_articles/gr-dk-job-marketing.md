@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "マーケター", "Webマーケティング", "
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-marketing"
-related: ["gr-marketer-kyujin", "gr-marketer-scout", "gr-dk-job-bizdev", "gr-dk-job-corp-it"]
+related: ["gr-dk-job2-marketing", "gr-marketer-kyujin", "gr-marketer-scout", "gr-dk-job-bizdev"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

@@ -9,7 +9,7 @@ tags: ["自動車", "整備工場", "求人広告", "職場の見せ方", "中�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-ind-auto-shokuba"
-related: ["ct-ind-auto-oubo", "ct-ind-auto", "ct-ind-auto-media", "ct-ind-advertising-shokuba"]
+related: ["ct-ind-auto-oubo", "ct-ind-auto", "ct-ind-auto-media", "ct-ad-ind-auto"]
 ---
 
 販売店や整備工場の求人に載る写真は、ショールームに新車が並ぶ姿か、制服の社員が並んだ集合写真が多くなりがちです。お客様の車のナンバーや、開発中の車は、そのまま写すことができません。**結論から言うと、自動車・モビリティの求人広告で職場を見せるには、きれいな車の写真より、整備ピットの床や工具の棚、車が入庫してから納車されるまでの人の受け渡しを描くほうが伝わります。** この記事では、ピットと工具、入庫から納車まで、販売店の裏側、開発や工場の職場、引き継ぎ、材料の集め方の順に紹介します。

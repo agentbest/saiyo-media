@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "法人営業", "営業採用", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-sales"
-related: ["gr-dk-job-bizdev", "gr-dk-job-corp-it", "gr-dk-job-cs", "gr-dk-job-data"]
+related: ["gr-dk-job2-sales", "gr-dk-job-bizdev", "gr-dk-job-corp-it", "gr-dk-job-cs"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

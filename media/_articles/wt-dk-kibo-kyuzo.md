@@ -9,7 +9,7 @@ tags: ["Wantedly", "運用代行", "急成長", "募集記事", "採用広報"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "wt-dk-kibo-kyuzo"
-related: ["wt-dk-kibo-chiho", "wt-dk-kibo-1000nin", "wt-dk-kibo-100nin", "wt-dk-kibo-10nin"]
+related: ["wt-dk-kibo-chiho", "wt-dk-kibo-multi", "wt-dk-job-marketing", "wt-dk-kibo-1000nin"]
 ---
 
 半年前の集合写真に、いまの社員の半分しか写っていない。募集記事には、もう存在しないチームの名前が残っている。伸びている会社のWantedlyは、放っておくとこうなります。**事業が急拡大中の会社がWantedlyの運用を外に頼むなら、最初の依頼は「新しい記事を書くこと」ではなく「古くなった記述を見つけて直すこと」です。** 土台が合ってから増やせば、読んで会いに来た人との話が食い違いません。頼む順番と、社内で詰まりやすい箇所をまとめます。

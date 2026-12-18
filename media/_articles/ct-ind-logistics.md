@@ -9,7 +9,7 @@ tags: ["物流", "求人広告", "中途採用", "ドライバー", "倉庫"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-logistics"
-related: ["ct-ind-logistics-oubo", "ct-ind-logistics-shokuba", "ct-ind-logistics-media", "ct-job-logistics"]
+related: ["ct-ind-logistics-oubo", "ct-ind-logistics-shokuba", "ct-ind-logistics-media", "ct-ad-ind-logistics"]
 ---
 
 飲料の箱を手で積む仕事と、かご台車を押して積む仕事。どちらも求人では「ルート配送」と書かれます。一日が終わったときの腰の疲れはまるで違うのに、読む人には見分けがつきません。**結論から言うと、物流の求人広告は、荷物の形と重さ、運び方、体を使う箇所を最初に書くことで、読み手が働く姿を思い描けるようになります。** 会社の規模や取引先の立派さは、その次です。この記事では、ドライバー、庫内作業、配車や荷主の担当を抱える会社に向けて、原稿の組み立てを説明します。

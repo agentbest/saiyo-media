@@ -9,7 +9,7 @@ tags: ["求人広告", "スタートアップ", "媒体選び", "中途採用", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ct-ind-startup-media"
-related: ["ct-ind-startup", "ct-ind-startup-oubo", "ct-ind-startup-shokuba", "ct-ind-advertising-media"]
+related: ["ct-ind-startup", "ct-ind-startup-oubo", "ct-ind-startup-shokuba", "ct-ad-ind-startup"]
 ---
 
 資金調達を終えた翌週、代表のもとに求人媒体の営業から連絡が続く。採用計画の人数は多く、どれも良さそうに見える。ここで一度に申し込むと、応募への返信も面接も追いつかなくなることがあります。**スタートアップの求人広告は、知り合いの紹介やスカウトでは出会えない人を補うものとして、社内で対応できる量に合わせて選びます。** 有名な媒体から順に試すのではなく、自社の採り方の穴を見つけるところから始める方法を説明します。
