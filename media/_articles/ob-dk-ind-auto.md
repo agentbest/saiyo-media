@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "自動車業界", "モビリティ", "新卒
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-auto"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-care", "ob-dk-ind-consulting"]
+related: ["ob-dk-ind-auto-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-care"]
 ---
 
 ドアが静かに閉まるのは、縁に付いたゴムの形を何度も直した人がいるからです。けれど、その部品を作る会社の名前を知る学生は多くありません。自動車の仕事は、完成した車の陰に隠れています。**結論から言うと、自動車・モビリティの会社がOfferBoxの運用代行を使うときは、「車に関わる会社です」で始めず、車のどの部分を、誰のために受け持つ会社なのかを最初に渡すことが出発点になります。** 部品、販売、整備、移動のサービスでは、会うべき学生も面談に出る人も変わります。会社の種類ごとに、代行会社との分担を考えます。

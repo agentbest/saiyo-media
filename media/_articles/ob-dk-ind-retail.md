@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "小売業界", "EC", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-retail"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-retail-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 ドラッグストア、雑貨店、家電量販店、通販サイト。小売の会社は、学生が昨日も買い物をした相手かもしれません。社名を説明する手間は省けますが、そのぶん「もう知っている」と思われ、仕事の中身まで読んでもらえないことがあります。**小売・ECの会社がOfferBoxの運用代行を使うなら、売場の裏側で起きていることを代行会社に渡し、学生がお客として見ていない部分を書いてもらうことです。** 販売の忙しい時期と重ならない回し方や、店舗とECの頼み分けも合わせて整理します。

@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "バックエンドエンジニア", "中途採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-engineer-be"
-related: ["gr-backend-scout", "gr-backend-kyujin", "gr-dk-job-pdm", "gr-dk-job-bizdev"]
+related: ["gr-dk-job2-engineer-be", "gr-backend-scout", "gr-backend-kyujin", "gr-dk-job-pdm"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

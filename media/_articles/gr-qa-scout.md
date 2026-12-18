@@ -9,7 +9,7 @@ tags: ["Green", "中途採用", "QAエンジニア", "スカウト", "スカウ�
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "gr-qa-scout"
-related: ["gr-corporate-it-scout", "gr-data-scientist-scout", "gr-dk-job-qa", "gr-ml-engineer-scout"]
+related: ["gr-corporate-it-scout", "gr-data-scientist-scout", "gr-dk-job-qa", "gr-dk-job2-qa"]
 sources:
   - name: "Green運用代行の料金（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/#price"

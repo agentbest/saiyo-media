@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "介護", "福祉", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-care"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-consulting"]
+related: ["ob-dk-ind-care-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 入浴介助が終わった昼前、施設長が事務所に戻ると、学生からの返信が二日前に届いていた。介護・福祉の法人でOfferBoxが続かなくなるとき、起きているのはこうした行き違いです。**結論から言うと、介護・福祉の法人が運用代行を使うなら、文面の上手さより先に「施設長が空く時間」「利用者について出してよい話」「配属する施設」の三つを決めて渡すことが大切です。** この三つは外の会社には決められません。決まっていれば、学生探しから面談の予約までは離れた場所からでも進みます。ここでは、法人本部と施設、代行会社の三者で仕事を分ける方法を説明します。

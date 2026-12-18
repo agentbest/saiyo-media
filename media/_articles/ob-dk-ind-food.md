@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "飲食業界", "店舗運営", "新卒採用
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-food"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-food-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 sources:
   - name: "OfferBox運用代行（株式会社エージェントベスト）"
     url: "https://offerboxapp.com/"

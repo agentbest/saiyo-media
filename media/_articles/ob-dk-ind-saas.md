@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "SaaS", "新卒採用", "インサイドセ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-saas"
-related: ["ob-saas-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
+related: ["ob-dk-ind-saas-bunmen", "ob-saas-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri"]
 ---
 
 勤怠管理、請求書の処理、店舗の予約台帳。SaaSの会社が売っているものの多くは、学生がまだ触れたことのない業務ソフトです。その説明を外の会社に任せると、「急成長」「DX」といった言葉だけのオファーになりやすくなります。**SaaSの会社がOfferBoxの運用代行を使うなら、営業資料を渡す前に、製品の画面と、それを使う顧客の一日を代行会社に見てもらうことです。** そのうえで役割ごとに学生の探し方を分ければ、任せた後のずれはかなり減らせます。

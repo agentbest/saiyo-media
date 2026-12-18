@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "専門学校生", "新卒採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ob-dk-gakusei-senmon"
-related: ["ob-dk-gakusei-daigaku", "ob-dk-gakusei-daigakuin", "ob-dk-gakusei-kosen", "ob-dk-gakusei-ryugakusei"]
+related: ["ob-dk-gakusei-chiho-shusshin", "ob-dk-gakusei-daigaku", "ob-dk-gakusei-daigakuin", "ob-dk-gakusei-kosen"]
 sources:
   - name: "OfferBox運用代行（株式会社エージェントベスト）"
     url: "https://offerboxapp.com/"

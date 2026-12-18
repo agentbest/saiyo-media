@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "スタートアップ", "新卒一期生", "
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-startup"
-related: ["ob-startup-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
+related: ["ob-dk-ind-startup-bunmen", "ob-startup-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri"]
 sources:
   - name: "OfferBox運用代行（株式会社エージェントベスト）"
     url: "https://offerboxapp.com/"

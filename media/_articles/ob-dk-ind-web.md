@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "Web業界", "アプリ開発", "エンジニ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-web"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-web-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-advertising-bunmen", "ob-dk-ind-agri"]
 ---
 
 ハッカソンで作った地図アプリ、サークルの予約サイト、公開して数人だけが使っている小さなゲーム。Web・アプリ開発の会社が会いたい学生は、こうした「作ったもの」を持っています。けれども、その出来や工夫を採用代行の担当者が見きわめるのは簡単ではありません。**Web・アプリ開発の会社がOfferBoxの運用代行を使うなら、作品を見る役は社内のエンジニアやデザイナーに残し、作品にたどり着くまでの仕事を外に出すことです。** 分け方が決まっていれば、忙しい開発チームの時間を長く奪わずに済みます。

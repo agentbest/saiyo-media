@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "エネルギー業界", "技術職", "新卒
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-energy"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-energy-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 台風の夜に設備を見に行く人がいるから、翌朝の電気やガスが使える。エネルギーの会社の仕事は、止まったときにしか話題になりません。そのため学生は、仕事の中身をほとんど知らないままオファーを読みます。**結論から言うと、エネルギーの会社がOfferBoxの運用代行を使うなら、環境への貢献を語る文章より先に「当番と呼び出しの体制」と「外に言える計画の範囲」を渡しておくことが、あとで困らない組み方です。** 都市ガスやLPガスの販売、発電所の保守、再生可能エネルギーの開発。会社の種類による違いにも触れながら説明します。

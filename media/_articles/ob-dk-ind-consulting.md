@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "コンサルティング業界", "新卒採�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-consulting"
-related: ["ob-consul-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
+related: ["ob-dk-ind-consulting-bunmen", "ob-consul-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri"]
 ---
 
 コンサルティング会社にとって、社員の一時間は顧客に請求する一時間でもあります。学生との面談に誰を出すかは、そのまま売上の話になり、採用の優先順位が案件に負けがちです。**コンサルティング会社がOfferBoxの運用代行を使うなら、学生に声をかける前に、面談に出るコンサルタントの時間をプロジェクトの切れ目で押さえ、その分だけ送ってもらうことです。** 探す仕事を外に出しても、会う人の時間は買えません。この前提から、分担と文面、見送りの連絡まで組み立てます。

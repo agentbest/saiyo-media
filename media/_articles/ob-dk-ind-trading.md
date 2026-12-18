@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "専門商社", "営業職", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-trading"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-trading-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 ねじ、樹脂、冷凍の魚、医療機器の部品。商社が扱うものは幅広いのに、学生に届く文面では「世界をつなぐ商社です」の一つにまとまってしまう。外の会社に書いてもらうと、この傾向はさらに強くなります。**結論から言うと、商社がOfferBoxの運用代行を使うときは、会社案内よりも先に「何を、どこから仕入れ、誰に、どんな困りごとのために売っているか」の図を渡すと、文面も検索も自社らしくなります。** 専門商社、メーカー系の商社、地域の商社を主に想定し、代行会社との組み方を説明します。

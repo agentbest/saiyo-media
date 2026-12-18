@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "教育業界", "学習塾", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-education"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-education-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 塾の教室には、すでに大学生がいます。アルバイトの講師です。それでも、社員として教室を運営する人や、教材を作る人の新卒採用は別の苦労があります。**結論から言うと、教育の会社がOfferBoxの運用代行を使うなら、「教えるのが好きな学生」を広く集めるのではなく、教室の外の仕事まで含めて関心を持てる学生を探す役目を任せると、入社後のずれが減ります。** 学習塾、教材や教育サービスの会社、学校法人では、働く時間も相手も違います。代行会社に何を渡し、何を自社に残すかを見ていきましょう。

@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "製造業", "理系採用", "工場見学"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-manufacturing"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-manufacturing-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-advertising-bunmen", "ob-dk-ind-agri"]
 ---
 
 自動車のドアの奥にある小さなばね、食品工場の配管をつなぐ継手、半導体の装置を支える台座。製造業には、製品が完成品の中に隠れて、学生の目に触れない会社がたくさんあります。**製造業がOfferBoxの運用代行を使うなら、代行会社の担当者に工場を一度見てもらい、音や匂いや人の動きまで知ったうえで書いてもらうことです。** 会社案内だけを渡した文面と、現場を見て書いた文面では、学生に伝わるものが変わります。見学の組み方から、学校との関係、工場の暦まで、頼み方を具体的に見ていきます。

@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "農業法人", "食品メーカー", "新卒
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-agri"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-auto", "ob-dk-ind-care", "ob-dk-ind-consulting"]
+related: ["ob-dk-ind-agri-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-auto", "ob-dk-ind-auto-bunmen"]
 ---
 
 収穫が始まれば、社長も事務の人も畑に出る。年末商戦の前は、工場の責任者が製造ラインから離れられない。農業と食品の会社には、採用どころではなくなる季節があります。その間にも、オファーを承認した学生は返事を待っています。**農業・食品の会社が運用代行に頼みたいのは、自然や食べ物の魅力を華やかに書くことより、忙しい季節にも学生との連絡を切らさないことです。** 生産と製造で異なる頼み方、現場の条件の渡し方、会う日の決め方を説明します。

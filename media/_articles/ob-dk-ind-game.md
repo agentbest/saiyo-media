@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "ゲーム業界", "エンタメ業界", "新
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-game"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-game-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 発売前のタイトル、出演者の決まっていない公演、権利元との調整が続く企画。ゲームやエンタメの会社には、社外の人に話せない仕事がいくつもあります。採用の運用を代行会社に頼むと、この「話せないこと」が最初の壁になります。**この業界で運用代行を使うなら、学生を探して声をかける作業は外に出し、作品を評価する仕事と、何を公表してよいかの判断は社内に残してください。** その線の引き方と、代行会社に渡すもの、制作の忙しい時期との付き合い方を順に見ていきます。

@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "金融業界", "フィンテック", "新卒
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-fintech"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-fintech-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 代行会社が書いたオファー文を、法務とコンプライアンスの担当者に回す。戻ってきたのは十日後で、声をかけたかった学生はもう別の会社の選考に進んでいた。金融の会社では、こうした待ち時間が採用の速さを左右します。**金融・フィンテックの会社がOfferBoxの運用代行を使うなら、文面を一通ずつ審査に回すのではなく、確認を終えた部品を先に用意し、その組み合わせで送れるようにすることです。** 委託先の審査から、学生の不安への応え方まで、始める前の準備を順に書きます。

@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "業界団体", "財団・社団", "新卒採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-public"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-public-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 財団、社団、協同組合、業界団体、公社、独立行政法人。公共に近い仕事をする組織が新しい採り方を始めるとき、担当者の前に立つのは学生ではなく、内規と決裁です。起案をしてから「その契約の形は前例がない」と戻されると、学生に会うはずだった季節が過ぎてしまいます。**公共・団体でOfferBox運用代行を検討するなら、代行会社を比べるより前に、使ってよい採用かどうか、どの手続きで契約するかを確かめてください。** そのうえで、公募との両立、予算、文面の決裁、学生への伝え方を組み立てます。

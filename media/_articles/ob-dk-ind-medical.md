@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "医療業界", "ヘルスケア", "新卒採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-medical"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-medical-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 病院の看護部、クリニックの受付、医療機器の営業、健康管理アプリの開発。どれも医療・ヘルスケアの仕事ですが、進路の決まり方はまったく違います。看護や薬学の学生は実習と国家試験を軸に動き、事務や営業をめざす学生はほかの業界と比べながら動きます。**医療・ヘルスケアの会社や法人がOfferBoxの運用代行を使うなら、免許の要る仕事と要らない仕事で依頼を分け、代行は学生との接点が足りないほうから使うことです。** 分け方、表現の注意、院内の承認の順に、頼む前の準備を書いていきます。

@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "建設業界", "不動産業界", "施工管
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-construction"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-construction-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-advertising-bunmen", "ob-dk-ind-agri"]
 ---
 
 朝は現場の朝礼、日中は職人との打ち合わせ、夕方に事務所へ戻って写真と書類の整理。学生に会ってほしい現場監督ほど、採用の連絡に気づくのが夜になります。仲介や販売の社員も、物件の案内で外に出ている時間が長い仕事です。**建設・不動産の会社がOfferBoxの運用代行を使うなら、工事の仕事と不動産の仕事で依頼を分け、現場の人が連絡に出られる時間帯に合わせて回すことです。** 一つの会社やグループに両方の事業がある場合ほど、最初の切り分けがものを言います。

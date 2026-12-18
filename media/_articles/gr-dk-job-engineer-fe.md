@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "フロントエンドエンジニア", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-engineer-fe"
-related: ["gr-frontend-kyujin", "gr-frontend-scout", "gr-dk-job-bizdev", "gr-dk-job-corp-it"]
+related: ["gr-dk-job2-engineer-fe", "gr-frontend-kyujin", "gr-frontend-scout", "gr-dk-job-bizdev"]
 ---
 
 入力欄を一つ増やすだけの修正に、なぜ二日かかるのか。その理由を説明できる会社と、できない会社があります。フロントエンドエンジニアは、求人を読みながらその差を感じ取ります。画面の仕事は誰の目にも見えるので、社内では「見た目を整える人」と思われがちだからです。**Greenの運用代行に頼む前に決めたいのは、使う技術の一覧ではなく、デザインとサーバー側の間で、どこからどこまでを任せる仕事なのかです。** ここが曖昧だと、代行会社は幅の広すぎる相手に声をかけることになります。

@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "物流", "倉庫", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-logistics"
-related: ["ob-butsuryu-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
+related: ["ob-dk-ind-logistics-bunmen", "ob-butsuryu-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri"]
 ---
 
 荷物の量は、曜日でも季節でも変わります。セールの前、決算の前、連休の前。出荷が増えると、倉庫の所長も本社の人事も現場の応援に入り、学生への連絡は後ろに回ります。**結論から言うと、物流会社がOfferBoxの運用代行を生かせるかどうかは、出荷の波と採用の予定を一つの表に重ね、忙しい週に誰が何を代わるかを決めておけるかで変わります。** 作業を丸ごと渡すより、波に合わせて持ち分を動かすほうが、物流の会社には合っています。職種の分け方から倉庫見学まで、順に見ていきます。

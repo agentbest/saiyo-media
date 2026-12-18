@@ -9,7 +9,7 @@ tags: ["Green", "運用代行", "UI/UXデザイナー", "ポートフォリオ",
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "gr-dk-job-designer"
-related: ["gr-designer-scout", "gr-designer-kyujin", "gr-dk-job-bizdev", "gr-dk-job-corp-it"]
+related: ["gr-dk-job2-designer", "gr-designer-scout", "gr-designer-kyujin", "gr-dk-job-bizdev"]
 sources:
   - name: "Green運用代行（株式会社エージェントベスト）"
     url: "https://saiyo-media.agent-best.net/service/green/"

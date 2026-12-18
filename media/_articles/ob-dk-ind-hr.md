@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "人材サービス", "人材紹介", "新卒
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-hr"
-related: ["ob-jinzai-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
+related: ["ob-dk-ind-hr-bunmen", "ob-jinzai-katsuyou", "ob-dk-ind-advertising", "ob-dk-ind-agri"]
 ---
 
 顧客の採用は毎日手伝っているのに、自社の新卒採用はいつも最後になる。紹介、派遣、求人広告、採用支援。人材サービスの会社では、この逆転がよく起こります。**結論から言うと、人材サービス会社がOfferBoxの運用代行を検討するときは「自社でできるか」ではなく「売上の仕事が入った日にも続くか」で判断し、頼むなら、代行会社が同業であることを前提に情報の線を引きます。** 採用の知識がある会社だからこそ、外に出す理由と出さない理由をはっきりさせておきましょう。

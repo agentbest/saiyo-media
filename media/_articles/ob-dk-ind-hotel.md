@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "ホテル", "観光業界", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-hotel"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-hotel-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 満室の日のフロントでは、到着が重なり、電話が鳴り、荷物の預かりが続きます。同じころ、就職先を探す学生からの返信も届いています。**結論から言うと、ホテル・観光の会社がOfferBoxの運用代行を使う一番の意味は、忙しい季節にも学生とのやり取りを切らさないことです。そのためには、繁忙期に代行会社が自分の判断で進めてよい範囲を、静かな季節のうちに決めておきます。** 憧れで来てくれる学生をどう見るか、離れた土地での勤務をどう伝えるかも含め、宿泊と観光の会社に合った頼み方を説明します。

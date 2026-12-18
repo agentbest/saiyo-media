@@ -9,7 +9,7 @@ tags: ["OfferBox", "運用代行", "出版", "メディア", "新卒採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "ob-dk-ind-media"
-related: ["ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto", "ob-dk-ind-care"]
+related: ["ob-dk-ind-media-bunmen", "ob-dk-ind-advertising", "ob-dk-ind-agri", "ob-dk-ind-auto"]
 ---
 
 「編集者になりたい」という手紙のような応募は毎年届く。けれど、書店を回る営業や、電子版の売り方を考える席には誰も手を挙げない。メディア・出版の会社の新卒採用には、こうした偏りがあります。**結論から言うと、出版社や新聞社、Webメディアの運営会社がOfferBoxの運用代行を使うなら、志望者が集まる席ではなく「学生に知られていない席」を任せると役割がはっきりします。** 編集の選考を無理に作り替える必要はありません。独自の選考と代行をどう並べるかを、校了日のある会社の暮らしに合わせて説明します。
