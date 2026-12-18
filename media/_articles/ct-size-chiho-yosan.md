@@ -9,7 +9,7 @@ tags: ["求人広告", "採用予算", "地方企業", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-size-chiho-yosan"
-related: ["ct-size-chiho", "ct-size-chiho-oubo", "ct-size-10nin-yosan", "ct-size-30nin-yosan"]
+related: ["ct-size-chiho", "ct-size-chiho-oubo", "ct-ad-size-chiho", "ct-size-10nin-yosan"]
 ---
 
 海沿いの町で水産加工を営む会社が、品質管理の経験者を探していました。地元の求人誌には毎年載せていますが、経験者は町の中にほとんどいません。全国向けの求人サイトにも出すかを決める段になって、社長は「町の外の人に、いくらかける価値があるのか」と迷いました。**地方の会社の予算は、全国向けと地元向けを別々の財布で持ち、掲載の費用だけでなく、来社や引っ越しにかかる費用まで同じ表に並べると、町の外に呼びかける価値を比べやすくなります。** この会社を例に見ていきます。

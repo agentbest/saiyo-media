@@ -9,7 +9,7 @@ tags: ["求人広告", "中途採用", "地方企業", "Uターン"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-size-chiho-oubo"
-related: ["ct-size-chiho", "ct-size-chiho-yosan", "ct-size-1000nin", "ct-size-1000nin-oubo"]
+related: ["ct-size-chiho", "ct-size-chiho-yosan", "ct-ad-size-chiho", "ct-size-1000nin"]
 ---
 
 山あいの町に工場と本社を置く精密板金の会社が、設計の経験者を募りました。条件は悪くないのに、応募はほとんど地元の人からで、経験者は来ません。原稿を読み返すと、仕事の説明は丁寧でも、町で暮らすことについては何も書かれていませんでした。**地方の会社が応募を集めるときは、仕事の魅力を足すより先に、町に移る人・戻る人が気にする暮らしの段取りを原稿で答えておくことが効きます。** この板金の会社を例に、順に見ていきます。

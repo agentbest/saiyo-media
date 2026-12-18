@@ -9,7 +9,7 @@ tags: ["Infra", "長期インターン", "社長室", "経営企画", "求人原
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "if-shachoushitsu-genkou"
-related: ["if-shachoushitsu-ukeire", "if-bizdev-genkou", "if-consul-genkou", "if-cs-genkou"]
+related: ["if-shachoushitsu-ukeire", "if-x-job-shachoushitsu-hyouka", "if-x-job-shachoushitsu-shinsotsu", "if-bizdev-genkou"]
 sources:
   - name: "Infra 採用担当者様向け（長期インターン採用について）"
     url: "https://www.in-fra.jp/pages/contact-for-corp"

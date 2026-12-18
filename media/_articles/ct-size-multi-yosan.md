@@ -9,7 +9,7 @@ tags: ["求人広告", "採用予算", "多拠点", "中途採用"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-size-multi-yosan"
-related: ["ct-size-multi", "ct-size-multi-oubo", "ct-size-10nin-yosan", "ct-size-30nin-yosan"]
+related: ["ct-size-multi", "ct-size-multi-oubo", "ct-ad-size-multi", "ct-size-10nin-yosan"]
 ---
 
 いくつかの市に学習塾の教室を構える会社では、教室長や社員講師の求人広告を、教室ごとに出してきました。本部が費用を払い、教室長が原稿の中身を考える。年度末に集計すると、どの教室にいくら使ったのか、本部の担当者もすぐには答えられませんでした。**拠点が複数ある会社の予算は、まず本部がまとめて持つか拠点に配るかを決め、配るなら社員の人数ではなく、空席が続いたときの困りごとの大きさで割ると、拠点長にも説明がつきます。** この塾の会社を例に見ていきます。

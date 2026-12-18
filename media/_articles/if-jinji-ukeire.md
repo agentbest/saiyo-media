@@ -9,7 +9,7 @@ tags: ["Infra", "長期インターン", "人事", "採用アシスタント", "
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "if-jinji-ukeire"
-related: ["if-jinji-genkou", "if-bizdev-ukeire", "if-consul-ukeire", "if-cs-ukeire"]
+related: ["if-jinji-genkou", "if-x-job-jinji-hyouka", "if-x-job-jinji-shinsotsu", "if-bizdev-ukeire"]
 sources:
   - name: "Infra 採用担当者様向け（長期インターン採用について）"
     url: "https://www.in-fra.jp/pages/contact-for-corp"

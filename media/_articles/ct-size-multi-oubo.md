@@ -9,7 +9,7 @@ tags: ["求人広告", "中途採用", "多拠点", "応募数"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "ct-size-multi-oubo"
-related: ["ct-size-multi", "ct-size-multi-yosan", "ct-size-1000nin-oubo", "ct-size-100nin-oubo"]
+related: ["ct-size-multi", "ct-size-multi-yosan", "ct-ad-size-multi", "ct-size-1000nin-oubo"]
 ---
 
 県内に自動車の整備工場をいくつも構える会社では、整備士の募集を毎年出しています。同じ会社、同じ条件の募集なのに、市街地の工場には応募が来て、郊外の工場には来ない。本部は「場所が悪いから仕方ない」と考えていました。**拠点が複数ある会社が応募を集めるときは、場所のせいにする前に、応募の多い拠点と少ない拠点の原稿を並べて、何が違うかを確かめることが出発点になります。** 違いが見つかれば、少ない拠点の原稿は直せます。この整備の会社を例に、順に見ていきます。

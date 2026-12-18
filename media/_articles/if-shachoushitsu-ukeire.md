@@ -9,7 +9,7 @@ tags: ["Infra", "長期インターン", "社長室", "経営企画", "受け入
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "if-shachoushitsu-ukeire"
-related: ["if-shachoushitsu-genkou", "if-bizdev-ukeire", "if-consul-ukeire", "if-cs-ukeire"]
+related: ["if-shachoushitsu-genkou", "if-x-job-shachoushitsu-hyouka", "if-x-job-shachoushitsu-shinsotsu", "if-bizdev-ukeire"]
 sources:
   - name: "Infra 採用担当者様向け（長期インターン採用について）"
     url: "https://www.in-fra.jp/pages/contact-for-corp"

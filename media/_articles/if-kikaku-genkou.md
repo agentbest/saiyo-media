@@ -9,7 +9,7 @@ tags: ["Infra", "長期インターン", "企画職", "求人原稿"]
 pubDate: 2026-11-04
 reviewedAt: 2026-11-04
 slug: "if-kikaku-genkou"
-related: ["if-kikaku-ukeire", "if-bizdev-genkou", "if-consul-genkou", "if-cs-genkou"]
+related: ["if-kikaku-ukeire", "if-x-job-kikaku-hyouka", "if-x-job-kikaku-shinsotsu", "if-bizdev-genkou"]
 sources:
   - name: "Infra 採用担当者様向け（長期インターン採用について）"
     url: "https://www.in-fra.jp/pages/contact-for-corp"
