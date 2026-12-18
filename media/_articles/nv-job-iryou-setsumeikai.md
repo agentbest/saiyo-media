@@ -9,7 +9,7 @@ tags: ["新卒採用", "医療福祉", "会社説明会", "合同説明会"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-iryou-setsumeikai"
-related: ["nv-job-iryou", "nv-job-consul-setsumeikai", "nv-job-eigyo-setsumeikai", "nv-job-jimu-setsumeikai"]
+related: ["nv-job-iryou", "nv-job-iryou-intern", "nv-job-iryou-media", "nv-job-iryou-mensetsu"]
 ---
 
 「『ありがとう』と言ってもらえる仕事です」。医療や福祉の説明会で、何度も語られてきた言葉です。うそではありません。ただ、聞いた学生が「自分にはそこまでの優しさがない」と感じて席を立つこともあります。**結論から言うと、医療・福祉職の新卒説明会では、優しさを語るよりも、職員が相手の何に気づき、どう考えて手を動かしたかを話します。** 仕事が専門の技術であると分かれば、資格を学ぶ学生にも、別の学部の学生にも届くからです。高齢者の施設と、障害のある方の通う場所を運営する社会福祉法人を例に考えます。

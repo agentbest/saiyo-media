@@ -9,7 +9,7 @@ tags: ["新卒採用", "管理部門", "就職サイト", "採用原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kanri"
-related: ["nv-job-kanri-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-jimu"]
+related: ["nv-job-kanri-media", "nv-job-kanri-intern", "nv-job-kanri-mensetsu", "nv-job-kanri-naitei"]
 ---
 
 「管理部門」と聞いて、学生が思い浮かべるのは何でしょうか。人を管理する部署、と受け取る人もいれば、書類を片づける部屋を想像する人もいます。**管理部門の新卒募集で伝えたいのは、社員の困りごとを受け止め、会社として続けられる決まりに変えていく仕事だということです。** この記事では、工場の計測機器を作る会社が、人事・経理・法務・情報システムの候補として新卒を採る例で、就職サイトの書き方をまとめます。

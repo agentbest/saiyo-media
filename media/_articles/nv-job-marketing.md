@@ -9,7 +9,7 @@ tags: ["新卒採用", "マーケティング職", "商品企画", "就職サイ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-marketing"
-related: ["nv-job-marketing-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-marketing-media", "nv-job-marketing-intern", "nv-job-marketing-mensetsu", "nv-job-marketing-naitei"]
 ---
 
 「マーケティング職」と書いた募集は、学生の目を引きます。ただし、思い浮かべている仕事は会社の実態とかなり違うかもしれません。有名人を起用した広告、会議室でのアイデア出し、新商品の名付け。実際の一年目は、売場の写真を整理し、アンケートの自由記述を読み、表の数字が合わない理由を探していることもあります。**マーケティング職の原稿では、最初の配属と、一年目に手を動かす作業を先に書き、企画に関わるまでの道のりを続けて示します。** 冷凍食品のメーカーを例に、書き方を考えていきます。

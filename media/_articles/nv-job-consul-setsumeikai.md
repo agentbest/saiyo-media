@@ -9,7 +9,7 @@ tags: ["新卒採用", "コンサルタント", "会社説明会", "合同説明
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-consul-setsumeikai"
-related: ["nv-job-consul", "nv-job-eigyo-setsumeikai", "nv-job-iryou-setsumeikai", "nv-job-jimu-setsumeikai"]
+related: ["nv-job-consul", "nv-job-consul-intern", "nv-job-consul-media", "nv-job-consul-mensetsu"]
 ---
 
 説明会が終わり、学生の感想を読むと「論理的な方が多いと感じました」と並んでいる。話した側は仕事の面白さを語ったつもりなのに、残ったのは社員の印象だけだった。コンサル職の説明会では、こうしたすれ違いが起こります。**結論から言うと、話す中身の中心は会社の特徴ではなく、一つの案件です。相談を受けた日から終わる日までを、学生にも途中で考えてもらいながらたどります。** 従業員の多くない企業に向けて、人事制度づくりを支援する会社を例に組み立てます。

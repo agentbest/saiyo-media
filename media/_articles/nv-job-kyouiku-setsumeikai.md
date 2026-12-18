@@ -9,7 +9,7 @@ tags: ["新卒採用", "教育職", "会社説明会", "模擬授業"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kyouiku-setsumeikai"
-related: ["nv-job-kyouiku", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-kyouiku", "nv-job-kyouiku-intern", "nv-job-kyouiku-media", "nv-job-kyouiku-mensetsu"]
 ---
 
 教える会社の説明会が分かりにくかったら、学生はどう思うでしょうか。資料を読み上げるだけの三十分を過ごしたあとで「生徒の目線を大切にしています」と言われても、うなずきにくいはずです。**教育職の説明会では、会社の概要を話す時間を短くして、実際の授業や面談の一部をその場で見せます。** 学生を一時だけ受講者の席に座らせ、そのあとで教える側の裏側を明かす。この順で進めると、仕事の面白さと難しさが一度に伝わります。

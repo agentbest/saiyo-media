@@ -9,7 +9,7 @@ tags: ["新卒採用", "施工管理", "建設業", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-sekou"
-related: ["nv-job-sekou-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-sekou-media", "nv-job-sekou-intern", "nv-job-sekou-mensetsu", "nv-job-sekou-naitei"]
 ---
 
 校舎の改修は、子どもたちが夏休みの間に終わらせなければなりません。足場を組む会社、塗装の会社、電気の会社。その順番を決め、危ない作業がないかを見て回り、予定の日に学校へ返す。施工管理とは、こうした段取りを受け持つ仕事です。**新卒募集でまず伝えたいのは、自分が工具を持つ仕事ではないこと、そして休日と残業の実際です。** 学校や診療所の新築・改修を手がける地域の建築会社を例に、就職サイトの原稿に書くことを整理します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "物流職", "会社説明会", "倉庫見学"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-butsuryu-setsumeikai"
-related: ["nv-job-butsuryu", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai", "nv-job-eigyo-setsumeikai"]
+related: ["nv-job-butsuryu", "nv-job-butsuryu-intern", "nv-job-butsuryu-media", "nv-job-butsuryu-mensetsu"]
 ---
 
 段ボール箱を一つ、机の上に置くところから始めてみてください。ネットで注文した本、コンビニの飲み物、下宿に届いた米。物流の世話になっていない学生はいません。それでも、箱が届くまでに誰が何を決めているかは知られていません。**物流職の説明会では、会社の規模や車両の数を並べるより先に、一つの荷物がたどる道を一緒に追い、途中の判断を学生にも考えてもらいます。** 倉庫を見せられる会社にも、そうでない会社にも使える進め方を紹介します。

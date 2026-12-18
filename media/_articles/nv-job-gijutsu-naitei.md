@@ -9,7 +9,7 @@ tags: ["新卒採用", "技術職", "メーカー", "内定者フォロー"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "nv-job-gijutsu-naitei"
-related: ["nv-job-gijutsu", "nv-job-gijutsu-intern", "nv-job-gijutsu-mensetsu", "nv-job-gijutsu-setsumeikai"]
+related: ["nv-job-gijutsu", "nv-job-gijutsu-intern", "nv-job-gijutsu-media", "nv-job-gijutsu-mensetsu"]
 ---
 
 メーカーの技術職の内定者は、内定を受けたあとも、研究や卒業論文、学会の準備で忙しい日々が続きます。会社が懇親会や研修の予定を増やすほど、内定者は研究との板挟みに悩みます。**技術職の内定者フォローで伝えるのは、研究を優先してよいという約束と、配属の決め方、勤務する工場、入社後の教わり方の具体です。** 工場の配管や設備に付ける圧力計や流量計を作る計測機器メーカーの例で整理します。

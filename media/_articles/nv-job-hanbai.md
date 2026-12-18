@@ -9,7 +9,7 @@ tags: ["新卒採用", "販売職", "サービス職", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-hanbai"
-related: ["nv-job-hanbai-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-hanbai-setsumeikai", "nv-job-hanbai-media", "nv-job-hanbai-intern", "nv-job-hanbai-mensetsu"]
 ---
 
 接客のアルバイトをしたことのある学生は、店の仕事を知っています。だからこそ「社員になると何が違うのか」を厳しく見ています。**販売・サービス職の新卒募集では、接客の楽しさを語るより先に、社員だけが担う仕事と、休みの決まり方を書くことが応募の納得につながります。** この記事では、視力測定から眼鏡の加工までを店で行う眼鏡チェーンを例に、就職サイトの原稿に入れる内容を考えます。

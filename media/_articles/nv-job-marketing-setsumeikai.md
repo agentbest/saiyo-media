@@ -9,7 +9,7 @@ tags: ["新卒採用", "マーケティング職", "会社説明会", "体験ワ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-marketing-setsumeikai"
-related: ["nv-job-marketing", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-marketing", "nv-job-marketing-intern", "nv-job-marketing-media", "nv-job-marketing-mensetsu"]
 ---
 
 人気の商品の裏話は、会場を沸かせます。開発の秘密、広告の撮影、名前が決まった夜のこと。学生は楽しそうに聞き、アンケートの満足度も高くなります。ところが、それで志望が固まるのは「その商品が好きな人」であって、「その仕事をしたい人」とは限りません。**マーケティング職の説明会では、売れなかった商品や外れた予想を取り上げ、社員が何を調べ、何を変えたかを話します。** 飲料のメーカーを例に、題材の選び方から閉会後の案内までを見ていきます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "教育職", "学習塾", "就職サイト", "採用原�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kyouiku"
-related: ["nv-job-kyouiku-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-jimu"]
+related: ["nv-job-kyouiku-media", "nv-job-kyouiku-mensetsu", "nv-job-kyouiku-intern", "nv-job-kyouiku-naitei"]
 ---
 
 学生は、教育の仕事を十年以上「受ける側」から見てきました。黒板の前に立つ先生の姿はよく知っています。けれど、生徒が帰ったあとの教室で先生が何をしているかは、ほとんど見たことがありません。**教育職の新卒募集では、授業のやりがいを語る前に、教えていない時間の仕事を書くことから始めます。** この記事では、小中学生が通う学習塾を主な例にして、就職サイトの原稿に何を載せるかを順に見ていきます。研修会社や教材の会社でも、考え方は同じように使えます。

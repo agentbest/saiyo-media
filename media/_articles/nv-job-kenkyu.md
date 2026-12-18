@@ -9,7 +9,7 @@ tags: ["新卒採用", "研究職", "大学院生", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kenkyu"
-related: ["nv-job-kenkyu-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-kenkyu-intern", "nv-job-kenkyu-media", "nv-job-kenkyu-mensetsu", "nv-job-kenkyu-naitei"]
 ---
 
 修士課程の学生が、企業の研究職の募集を開く。目で追っているのは、初任給でも福利厚生でもなく、「ここで自分は何を明らかにしようとするのか」という一点です。ところが原稿には「新素材の研究開発」としか書かれていない。これでは、大学に残る道や他社と比べようがありません。**結論から言うと、研究職の新卒募集では、研究の段階、テーマの決まり方、一年の時間の使い方を先に示し、そのあとで求める専攻を書きます。** 味噌や醤油に使う麹の研究から、食品の素材をつくる会社を例に説明します。

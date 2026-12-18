@@ -9,7 +9,7 @@ tags: ["新卒採用", "医療福祉", "看護・介護", "就職サイト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-iryou"
-related: ["nv-job-iryou-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-iryou-intern", "nv-job-iryou-media", "nv-job-iryou-mensetsu", "nv-job-iryou-naitei"]
 ---
 
 実習の記録を書き終えた夜に、学生が就職先を探し始める。看護や介護、リハビリを学ぶ人は、すでに現場を見ています。忙しい廊下も、声をかけてくれた職員も、質問できずに立ちすくんだ時間も覚えています。だから「寄り添う心を大切にしています」という原稿だけでは、判断の材料になりません。**結論から言うと、医療・福祉職の新卒募集では、「資格が要る仕事と要らない仕事の区別」「一人で任されるまでの手順」「困ったときに呼べる人」の三つを具体的に書きます。** 病院と介護施設、訪問の事業を運営する法人を例に説明します。

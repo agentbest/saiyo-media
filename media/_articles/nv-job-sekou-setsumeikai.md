@@ -9,7 +9,7 @@ tags: ["新卒採用", "施工管理", "会社説明会", "現場見学"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-sekou-setsumeikai"
-related: ["nv-job-sekou", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-sekou", "nv-job-sekou-intern", "nv-job-sekou-media", "nv-job-sekou-mensetsu"]
 ---
 
 「おはようございます。本日の作業は、橋の床板のコンクリート打ちです。生コン車が続けて入るので、搬入路には立ち入らないでください」。説明会を、こんな朝礼から始める方法があります。**施工管理の説明会では、会社概要の前に現場の一日を再現し、予定どおりに進まない日の判断を見せると、仕事の像がはっきりします。** 道路や橋の補修を行う土木会社を例に、話す内容と準備をまとめます。

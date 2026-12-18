@@ -9,7 +9,7 @@ tags: ["新卒採用", "物流職", "倉庫", "配車", "採用原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-butsuryu"
-related: ["nv-job-butsuryu-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-jimu"]
+related: ["nv-job-butsuryu-intern", "nv-job-butsuryu-mensetsu", "nv-job-butsuryu-media", "nv-job-butsuryu-naitei"]
 ---
 
 「物流の会社」と聞いて、大学生の多くはトラックの運転席か、宅配の制服を思い浮かべます。倉庫の中で人と物の動きを組み立てる仕事や、翌日の便を決める仕事は、街を歩いていても目に入りません。**物流職の新卒募集では、まず「運転する人のほかに、どんな持ち場があるか」を書き、続けて現場に入る期間と理由を示します。** 仕事の姿が見えれば、物流を志望していなかった学生にも読んでもらえる原稿になります。食品や日用品の保管と配送を請け負う会社を例に、欄ごとに考えていきます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "技術職", "メーカー", "インターンシップ"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "nv-job-gijutsu-intern"
-related: ["nv-job-gijutsu", "nv-job-gijutsu-mensetsu", "nv-job-gijutsu-naitei", "nv-job-gijutsu-setsumeikai"]
+related: ["nv-job-gijutsu", "nv-job-gijutsu-media", "nv-job-gijutsu-mensetsu", "nv-job-gijutsu-naitei"]
 ---
 
 メーカーの技術職のインターンシップは、会社説明と工場見学、技術者の講義を並べる形になりがちです。学生は製品と工場の大きさに感心しますが、技術者が日々何を考えているかまでは持ち帰れません。**技術職のインターンシップは、見せる場ではなく、一つの不具合の原因を技術者と一緒に追う場として組み立てると、設計・生産技術・品質保証の仕事のつながりが伝わります。** ビルや工場の給水に使う産業用ポンプのメーカーの例で整理します。

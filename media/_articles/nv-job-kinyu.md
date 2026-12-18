@@ -9,7 +9,7 @@ tags: ["新卒採用", "金融職", "信用金庫", "就職サイト", "採用�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kinyu"
-related: ["nv-job-kinyu-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-jimu"]
+related: ["nv-job-kinyu-media", "nv-job-kinyu-intern", "nv-job-kinyu-mensetsu", "nv-job-kinyu-naitei"]
 ---
 
 銀行、信用金庫、保険、証券、リース。募集の原稿を横に並べると、どこも「お客様の未来を支える」「地域の発展に貢献する」と書いてあり、社名を隠すと見分けがつきません。扱う物がお金や契約で、写真に写らないからです。**金融職の新卒募集では、商品や理念の説明を短くして、「誰が、何を決めようとしているときに、社員がどう関わるか」を書きます。** この記事は、地域の個人と中小の会社を相手にする信用金庫を主な例に、保険やリースの会社にも当てはまる形でまとめました。

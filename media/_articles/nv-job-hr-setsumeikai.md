@@ -9,7 +9,7 @@ tags: ["新卒採用", "人事職", "会社説明会", "労務"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-hr-setsumeikai"
-related: ["nv-job-hr", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-hr", "nv-job-hr-intern", "nv-job-hr-media", "nv-job-hr-mensetsu"]
 ---
 
 営業や技術の説明会では、人事は司会に回り、現場の社員に話を任せます。人事職の説明会だけは事情が違います。受付に立つ人、椅子を並べる人、前で話す人。その全員が、学生の志望している仕事の見本になります。**この立場を生かして、「今日の説明会は、どう準備されたのか」を種明かしするところから始めてみてください。** 続けて、学生の目に触れない給与や相談の仕事へ話を進めます。介護施設をいくつか運営する法人の人事を例に、流れを組み立てます。

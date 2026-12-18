@@ -9,7 +9,7 @@ tags: ["新卒採用", "公務員志望", "会社説明会", "合同説明会"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-koumuin-hikaku-setsumeikai"
-related: ["nv-job-koumuin-hikaku", "nv-job-consul-setsumeikai", "nv-job-eigyo-setsumeikai", "nv-job-iryou-setsumeikai"]
+related: ["nv-job-koumuin-hikaku", "nv-job-koumuin-hikaku-intern", "nv-job-koumuin-hikaku-media", "nv-job-koumuin-hikaku-mensetsu"]
 ---
 
 説明会のアンケートに「志望業界：公務員」と書いた学生がいたとき、会社の人はつい身構えます。学生のほうも、書いてよかったのかと気にしています。**公務員志望の学生が来る説明会では、最初に併願を話せる空気を作り、そのあと役所と会社が一つの仕事をどう分け合っているかを見せると、民間で働く姿を考えてもらえます。** ここでは、市から図書館と市民ホールの運営を任されている会社の説明会を例にします。

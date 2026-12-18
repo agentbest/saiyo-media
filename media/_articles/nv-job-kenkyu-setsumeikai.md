@@ -9,7 +9,7 @@ tags: ["新卒採用", "研究職", "会社説明会", "研究所見学"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kenkyu-setsumeikai"
-related: ["nv-job-kenkyu", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-kenkyu", "nv-job-kenkyu-intern", "nv-job-kenkyu-media", "nv-job-kenkyu-mensetsu"]
 ---
 
 研究職の説明会に来る学生は、発表を聞くことに慣れています。研究室の報告会や学会で、ふだんから他人の研究に質問をしているからです。整った成果の紹介を聞かせると、感心はしても「で、入社したら自分は何をするのだろう」という疑問が残ります。**結論から言うと、研究職の新卒説明会では、うまくいった製品の話よりも、「行き詰まったとき、誰が何を根拠に次を決めたか」を話の中心に据えます。** 肌に塗る化粧品の原料をつくる会社を例に、話す順番と見学の組み立てを紹介します。

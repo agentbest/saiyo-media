@@ -9,7 +9,7 @@ tags: ["新卒採用", "サービス職", "販売職", "会社説明会"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-hanbai-setsumeikai"
-related: ["nv-job-hanbai", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-hanbai", "nv-job-hanbai-intern", "nv-job-hanbai-media", "nv-job-hanbai-mensetsu"]
 ---
 
 説明会の会場に着いた学生が、最初に目にするのは受付です。傘から水が落ちているのに気づいて、拭く布を渡すのか。名前を確かめて席を指すだけなのか。接客を仕事にする会社では、その数十秒が会社案内より雄弁になります。**販売・サービス職の説明会で大切なのは、接客の心得を語ることより、参加者を実際にもてなし、その裏にある判断を種明かしすることです。** ここでは、駅の近くで宿泊とレストランを営むホテルを例に、当日の組み立てを考えます。

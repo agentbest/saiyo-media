@@ -9,7 +9,7 @@ tags: ["新卒採用", "デザイナー", "会社説明会", "作品講評"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-designer-setsumeikai"
-related: ["nv-job-designer", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-eigyo-setsumeikai"]
+related: ["nv-job-designer", "nv-job-designer-intern", "nv-job-designer-media", "nv-job-designer-mensetsu"]
 ---
 
 受賞した作品を大きく映し、制作の意図を語る。会場の学生は感心して見ていますが、終わったあとの質問は「どんなソフトを使いますか」だけ。見事な完成品は、学生と会社の距離をかえって広げることがあります。**結論から言うと、デザイナー職の説明会で見せたいのは、選ばれなかった案と、選んだ人たちの会話です。** 仕事としてのデザインが、学校の制作とどこで違うのかが、そこにいちばんよく表れます。家計簿アプリの画面をつくる会社を例に、話の組み立てを考えます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "ITエンジニア", "会社説明会", "製品の実演"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-it-setsumeikai"
-related: ["nv-job-it", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-it", "nv-job-it-intern", "nv-job-it-media", "nv-job-it-mensetsu"]
 ---
 
 説明会の会場で、開発の責任者が技術の構成図を映す。前列の数人は身を乗り出し、残りの学生は静かにメモを閉じる。別の日に人事だけで話すと、今度は前列の数人が物足りない顔で帰っていく。ITエンジニア職の説明会は、聞き手の知識に開きがあるところから始まります。**結論から言うと、最初に動く製品を見せ、次に「一つの直し」がどう進んだかを話し、最後に経験に応じて分かれて質問を受ける。この三部の構成なら、知識の差があっても全員に持ち帰るものが残ります。** 学校と保護者をつなぐ連絡アプリの会社を例に説明します。

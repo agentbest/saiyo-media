@@ -9,7 +9,7 @@ tags: ["新卒採用", "内定辞退", "内定者フォロー", "オファー面
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-kadai-naitei-jitai"
-related: ["nv-kadai-hogo", "nv-kadai-ooki", "nv-job-eigyo-naitei", "nv-job-jimu-naitei"]
+related: ["nv-kadai-hogo", "nv-kadai-ooki", "nv-ind-advertising-naitei", "nv-ind-care-naitei"]
 ---
 
 五人に内定を出し、残ったのは一人。住宅のリフォームを手がける会社は、翌年の計画で懇親会の予算を増やそうとしていました。ところが、辞退した四人のうち三人は、懇親会の案内を送る前に断っています。**内定辞退が多いときにまず見直すのは、内定後の催しではなく、内定を出す瞬間までに学生の疑問がどれだけ片づいていたかです。** 出す前、伝えるとき、待つ間の順に、見直す所を整理します。

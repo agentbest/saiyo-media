@@ -9,7 +9,7 @@ tags: ["新卒採用", "管理部門", "会社説明会", "合同説明会"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kanri-setsumeikai"
-related: ["nv-job-kanri", "nv-job-consul-setsumeikai", "nv-job-eigyo-setsumeikai", "nv-job-iryou-setsumeikai"]
+related: ["nv-job-kanri", "nv-job-kanri-intern", "nv-job-kanri-media", "nv-job-kanri-mensetsu"]
 ---
 
 人事が五分、経理が五分、法務が五分、情報システムが五分。順番に業務を説明していく会は、公平ではあっても、聞く側には四つの別々の話が残るだけです。**管理部門の説明会では、会社で起きた一つの出来事を選び、各部門がいつ、何を決めたかを重ねて話すと、働く姿が浮かびます。** この記事では、衣類のクリーニング店を各地に開いている会社が、本社の管理部門で新卒を採る説明会を例にします。

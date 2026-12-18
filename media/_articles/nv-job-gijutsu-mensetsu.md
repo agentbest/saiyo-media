@@ -9,7 +9,7 @@ tags: ["新卒採用", "技術職", "メーカー", "面接"]
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "nv-job-gijutsu-mensetsu"
-related: ["nv-job-gijutsu", "nv-job-gijutsu-intern", "nv-job-gijutsu-naitei", "nv-job-gijutsu-setsumeikai"]
+related: ["nv-job-gijutsu", "nv-job-gijutsu-intern", "nv-job-gijutsu-media", "nv-job-gijutsu-naitei"]
 ---
 
 メーカーの技術職の新卒面接では、学生が研究の内容を熱心に話し、面接官はその専門性の高さに感心して終わる、ということが起きがちです。ところが、研究の成果が大きい学生ほど入社後に活躍する、とは限りません。**技術職の新卒面接で見るのは、研究の成果の大きさではなく、うまくいかなかった実験をどう切り分けたかと、専門の違う人に仕事を説明できるかです。** 家電や自動車に使われる樹脂の成形部品を作るメーカーの例で整理します。

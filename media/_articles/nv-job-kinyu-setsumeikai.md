@@ -9,7 +9,7 @@ tags: ["新卒採用", "金融職", "会社説明会", "ケース体験"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-kinyu-setsumeikai"
-related: ["nv-job-kinyu", "nv-job-butsuryu-setsumeikai", "nv-job-consul-setsumeikai", "nv-job-designer-setsumeikai"]
+related: ["nv-job-kinyu", "nv-job-kinyu-intern", "nv-job-kinyu-media", "nv-job-kinyu-mensetsu"]
 ---
 
 濃い色のスーツの社員が並び、組織図と沿革を順に説明する。金融の会社の説明会と聞いて、そんな光景を思い浮かべる学生は少なくありません。きちんとした印象は残りますが、帰り道で「結局、毎日何をするのだろう」という疑問も残ります。**金融職の説明会は、架空のお客様を一人用意し、学生に「あなたが担当なら何を確かめるか」を考えてもらうと、仕事の中身が伝わります。** 地方銀行や信用金庫の融資を例に取りながら、保険や証券でも使える組み立てを紹介します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "ITエンジニア", "就職サイト", "未経験採用"
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-it"
-related: ["nv-job-it-setsumeikai", "nv-job-consul", "nv-job-designer", "nv-job-eigyo"]
+related: ["nv-job-it-setsumeikai", "nv-job-it-intern", "nv-job-it-media", "nv-job-it-mensetsu"]
 ---
 
 ITエンジニア職の原稿は、まったく違う二人に読まれています。一人は、授業や趣味でプログラムを書いてきた情報系の学生。もう一人は、パソコンは好きだけれど書いた経験はない文系の学生です。前者は使う技術の名前を探し、後者は「未経験でも大丈夫か」を探します。**結論から言うと、ITエンジニア職の新卒募集では、作っているものと働く場所を共通の土台として先に書き、そのうえで経験のある学生と初めての学生に向けた説明を分けて置きます。** 運送会社向けの配車システムを作る会社を例に見ていきます。

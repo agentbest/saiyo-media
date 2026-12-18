@@ -9,7 +9,7 @@ tags: ["新卒採用", "公務員志望", "就職サイト", "採用原稿"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-job-koumuin-hikaku"
-related: ["nv-job-koumuin-hikaku-setsumeikai", "nv-job-eigyo", "nv-job-hr", "nv-job-jimu"]
+related: ["nv-job-koumuin-hikaku-media", "nv-job-koumuin-hikaku-intern", "nv-job-koumuin-hikaku-mensetsu", "nv-job-koumuin-hikaku-naitei"]
 ---
 
 市役所を第一に考えている学生が、就職サイトで民間の会社も見ている。採用担当者から見ると「どうせ試験に受かったら行ってしまう人」に思えるかもしれません。**公務員志望の学生に向けた募集では、公務員と比べて勝とうとするより、その人が公務員を選ぼうとした理由と自社の仕事が重なるところを書くほうが届きます。** この記事では、市や町から水道設備の点検と更新を請け負う会社が、自治体担当と技術職を採る例で考えます。
