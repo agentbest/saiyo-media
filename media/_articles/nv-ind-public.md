@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "団体職員", "公共", "企業ペ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-public"
-related: ["nv-ind-public-event", "nv-ind-advertising", "nv-ind-agri", "nv-ind-education"]
+related: ["nv-ind-public-event", "nv-ind-public-intern", "nv-ind-public-naitei", "nv-ind-advertising"]
 ---
 
 商工会議所、業界団体、財団法人、協同組合、公的な機関の外郭にあたる法人。どれも暮らしや産業を支えていますが、学生が就職先として思い浮かべる機会は多くありません。名前を見つけても「役所の仲間だろう」で理解が止まります。**公共・団体の新卒採用では、活動の理念より先に「誰のお金で、誰のために動き、職員が何をしているか」を就職サイトに書くと、公務員志望の学生にも民間志望の学生にも検討の材料が渡ります。** この記事では、団体ならではの仕組みと日常を企業ページに落とし込む方法を書きます。

@@ -9,7 +9,7 @@ tags: ["大学院生", "新卒採用", "就職サイト", "修士", "博士"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-daigakuin"
-related: ["nv-gakusei-daigakuin-setsumeikai", "nv-gakusei-chiho-shusshin", "nv-gakusei-daigaku", "nv-gakusei-kosen"]
+related: ["nv-gakusei-daigakuin-intern", "nv-gakusei-daigakuin-setsumeikai", "nv-gakusei-daigakuin-naitei", "nv-gakusei-chiho-shusshin"]
 ---
 
 「大学院卒も可」。募集の対象にそう添えた原稿を、修士の二年目を控えた学生はどう読むでしょうか。断られはしないが、待たれてもいない。そんな温度に映ります。**大学院生の新卒採用で就職サイトに書きたいのは、「応募できる」という許可ではなく、学部を出て入社した人と何が同じで、何が違うのかという説明です。** 土壌の分析を手がける架空の環境調査会社を例に、研究、処遇、時間、将来の四つの面から原稿を整えていきます。

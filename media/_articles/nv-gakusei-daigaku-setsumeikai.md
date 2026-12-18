@@ -9,7 +9,7 @@ tags: ["大学生", "会社説明会", "新卒採用", "話し方", "台本"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-daigaku-setsumeikai"
-related: ["nv-gakusei-daigaku", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigakuin-setsumeikai", "nv-gakusei-kosen-setsumeikai"]
+related: ["nv-gakusei-daigaku", "nv-gakusei-daigaku-intern", "nv-gakusei-daigaku-naitei", "nv-gakusei-chiho-shusshin-setsumeikai"]
 ---
 
 説明会の帰り道、学生が友人に話すのは「創業が何年だった」ではなく、「クレームの電話を受けた人の話が面白かった」のほうです。大学の講義で、話を聞いて要点をまとめることに慣れている人たちです。会社の概要なら、配られた資料を読めば足ります。**大学生向けの説明会で話すことは、資料に書ける情報を減らし、仕事で迷った出来事と、そのときの考え方を中心に組み立てるのがよいでしょう。** ここでは、給食を届ける架空の会社を例に、話の中身と時間の配り方を具体的にしていきます。

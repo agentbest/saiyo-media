@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "地元就職", "Uターン"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-chiho-shusshin"
-related: ["nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku", "nv-gakusei-daigakuin", "nv-gakusei-kosen"]
+related: ["nv-gakusei-chiho-shusshin-intern", "nv-gakusei-chiho-shusshin-naitei", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku"]
 ---
 
 通学路の途中に看板があった。友人の家族が勤めていた。地元出身の学生にとって、町の会社は「名前は知っているけれど、何をしているかは知らない」相手です。**結論を言うと、地元出身の学生に向けた原稿で足すべきなのは、郷土愛に訴える言葉ではなく、その学生が知らなかった仕事の中身と、離れて暮らしながらでも進められる選考の段取りです。** この記事では、就職サイトの原稿と案内文をどう書き換えるかを、学生の今いる場所から考えていきます。

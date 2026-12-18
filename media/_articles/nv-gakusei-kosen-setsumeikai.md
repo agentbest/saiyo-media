@@ -9,7 +9,7 @@ tags: ["新卒採用", "高専生", "会社説明会", "技術職", "学校訪�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-kosen-setsumeikai"
-related: ["nv-gakusei-kosen", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-daigakuin-setsumeikai"]
+related: ["nv-gakusei-kosen", "nv-gakusei-kosen-intern", "nv-gakusei-kosen-naitei", "nv-gakusei-chiho-shusshin-setsumeikai"]
 ---
 
 エレベーターの保守と改修を手がける会社が、高専の教室で説明会を開きます。売上の推移を映しても反応は薄いのに、使い終わったブレーキの部品を机に置いた途端、前の席の学生が身を乗り出しました。**高専生向けの説明会は、会社概要から入らず、実物や図面を前に「なぜこの形なのか」を話すところから始めると、仕事の中身が伝わりやすくなります。** 技術の話を加減なくしてよい相手だと考えると、準備するものが変わります。この記事では、このエレベーターの会社を例に、話す順番、社員の役割、先生への渡し物を説明します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "会社説明会", "体育会", "学生の層別"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-taiikukai-setsumeikai"
-related: ["nv-gakusei-taiikukai", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-daigakuin-setsumeikai"]
+related: ["nv-gakusei-taiikukai", "nv-gakusei-taiikukai-intern", "nv-gakusei-taiikukai-naitei", "nv-gakusei-chiho-shusshin-setsumeikai"]
 ---
 
 朝の練習を終え、授業に出て、夕方にはまたグラウンドへ戻る。体育会の学生が会社説明会に来るのは、その合間に空いた短い時間です。**先に結論を書くと、話す中心は「体力や根性に期待しています」ではなく、「入社した人がどう育ち、どんな準備をして仕事に臨むか」に置きます。** 部活動への敬意は、ほめ言葉より日程の組み方と質問の仕方で伝わります。ここでは、開く曜日の決め方から質疑の備えまでを、説明会の流れに沿って整理します。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "高専生", "就職サイト", "設備保全", "技術�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-kosen"
-related: ["nv-gakusei-kosen-setsumeikai", "nv-gakusei-chiho-shusshin", "nv-gakusei-daigaku", "nv-gakusei-daigakuin"]
+related: ["nv-gakusei-kosen-intern", "nv-gakusei-kosen-setsumeikai", "nv-gakusei-kosen-naitei", "nv-gakusei-chiho-shusshin"]
 ---
 
 製紙会社の採用ページを、電気を学ぶ高専の学生が開いたとします。「大学・大学院卒対象」とあり、その下に小さく「ほか」と書かれています。自分は応募できるのか、給与はどの欄なのか。分からないまま、ページは閉じられます。**高専生に就職サイトで伝えるときは、まず「高専卒」の文字で応募の区分と待遇を示し、そのうえで学校で触れてきた機器と自社の設備を結びつけます。** 高専の就職は学校を通して進むことが多く、サイトは学生が会社を調べる場所としても働きます。この記事では、抄紙機という大きな機械を動かす製紙会社を例に、書く内容を具体的に示します。

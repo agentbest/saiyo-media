@@ -9,7 +9,7 @@ tags: ["大学生", "新卒採用", "就職サイト", "原稿", "学年"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-daigaku"
-related: ["nv-gakusei-daigaku-setsumeikai", "nv-gakusei-chiho-shusshin", "nv-gakusei-daigakuin", "nv-gakusei-kosen"]
+related: ["nv-gakusei-daigaku-intern", "nv-gakusei-daigaku-naitei", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-chiho-shusshin"]
 ---
 
 同じ教室で隣に座る二人でも、一人は業界を三つまで絞り、もう一人は自分が何をしたいか分からずにいる。大学生向けの原稿が難しいのは、専攻が幅広いからだけではありません。**大学生の新卒採用で就職サイトに情報を載せるときは、「どの学部の人か」より先に「いま何に迷っている人か」を決めると、書くことの順番が定まります。** この記事では、オフィス家具を作って売る架空の会社を例に、迷いの段階ごとの伝え方と、大学の授業や卒業論文に合わせた選考の示し方を考えます。

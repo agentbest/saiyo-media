@@ -9,7 +9,7 @@ tags: ["新卒採用", "大学院生", "会社説明会", "修士", "博士"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-daigakuin-setsumeikai"
-related: ["nv-gakusei-daigakuin", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-kosen-setsumeikai"]
+related: ["nv-gakusei-daigakuin", "nv-gakusei-daigakuin-intern", "nv-gakusei-daigakuin-naitei", "nv-gakusei-chiho-shusshin-setsumeikai"]
 ---
 
 工場向けのガスセンサーを作る会社が、大学院生だけを招いた説明会を開くとします。学部生向けの資料をそのまま映し、沿革と福利厚生を話したところ、最後の質問は「研究していない人でも入れますか」でした。実は、研究を続けてきた学生ほど、自分が呼ばれた理由を知りたがっています。**大学院生向けの説明会では、会社の紹介を短くし、「研究と会社の開発では、何をもって仕事の終わりとするか」を話の軸に据えます。** この記事では、このセンサーの会社を例に、開く時間帯から質問への備えまでを順に説明します。

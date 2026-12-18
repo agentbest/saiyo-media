@@ -9,7 +9,7 @@ tags: ["新卒採用", "採用再開", "就職サイト", "年齢構成", "受�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-kadai-saikai"
-related: ["nv-kadai-hajimete", "nv-kadai-bunkei-dake", "nv-kadai-chiho", "nv-kadai-chimeido"]
+related: ["nv-size-saikai-yosan", "nv-kadai-hajimete", "nv-kadai-bunkei-dake", "nv-kadai-chiho"]
 ---
 
 共有フォルダの奥から、以前の会社説明会の資料が見つかりました。表紙の写真には、もう退職した社員が写っています。受注の落ち込みで新卒採用を止めていた金型メーカーが、再開を決めた日のことです。日付だけ直せば使えそうに見えますが、そこに落とし穴があります。**結論から言うと、数年ぶりの採用は「前回の続き」ではなく、止めた理由と、その間に変わったことを確かめてから組み直します。** この記事では、この金型メーカーを例に、残っているものの仕分け、年代の空きへの備え、学生への話し方を整理します。

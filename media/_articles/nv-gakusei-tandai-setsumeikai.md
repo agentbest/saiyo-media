@@ -9,7 +9,7 @@ tags: ["新卒採用", "短大生", "会社説明会", "保育", "実習"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-tandai-setsumeikai"
-related: ["nv-gakusei-tandai", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-daigakuin-setsumeikai"]
+related: ["nv-gakusei-tandai", "nv-gakusei-tandai-intern", "nv-gakusei-tandai-naitei", "nv-gakusei-chiho-shusshin-setsumeikai"]
 ---
 
 保育園をいくつか運営する会社の説明会に、短大の学生が二人で来ました。一人は実習を終えたばかりで、もう一人は「保育か一般の会社か、まだ迷っていて」と小さな声で話します。園の数や運営の方針を話す前に、この二人に届けたい話があります。**短大生向けの説明会では、会社の全体像は後に回し、「最初の一年に、誰と、何を、どこまでするのか」を中心に話します。** 卒業までの時間が限られ、働き始める日が近い学生にとって、それが一番の関心事だからです。この記事では、この保育の会社を例に、話の割り振りと受け止め方を説明します。

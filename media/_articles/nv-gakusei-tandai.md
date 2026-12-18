@@ -9,7 +9,7 @@ tags: ["新卒採用", "短大生", "就職サイト", "営業事務", "原稿�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-tandai"
-related: ["nv-gakusei-tandai-setsumeikai", "nv-gakusei-ryugakusei", "nv-gakusei-chiho-shusshin", "nv-gakusei-daigaku"]
+related: ["nv-gakusei-tandai-intern", "nv-gakusei-tandai-naitei", "nv-gakusei-tandai-setsumeikai", "nv-gakusei-ryugakusei"]
 ---
 
 オフィス用品の卸会社が、受注を担当する社員を募集しています。過去に短大を出て入社し、今は受注チームをまとめている社員もいます。ところが就職サイトの応募資格は「四年制大学卒業見込みの方」。前年の原稿を引き継いだだけで、短大生を外す意図は誰にもありませんでした。**短大生に就職サイトで伝えるときは、応募できることを明記し、四年制大学卒の社員と仕事・待遇がどう違うか、または同じかを先に示します。** 短大生の多くは二年ほどの在学中に就職活動をするため、分からない会社に時間を割く余裕がありません。この記事では、この卸会社の原稿を直しながら、要点を説明します。

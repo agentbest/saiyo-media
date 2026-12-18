@@ -9,7 +9,7 @@ tags: ["合同説明会", "新卒採用", "農業", "食品メーカー", "ブ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-agri-event"
-related: ["nv-ind-agri", "nv-ind-advertising-event", "nv-ind-consulting-event", "nv-ind-education-event"]
+related: ["nv-ind-agri", "nv-ind-agri-naitei", "nv-ind-agri-intern", "nv-ind-advertising-event"]
 ---
 
 食品会社のブースで新商品を配ると、人だかりができます。ところが袋を受け取った学生の多くは、会釈をして次の列へ向かいます。農業法人のブースでは逆に、作業着の社員の前を「農業は考えていないので」と通り過ぎていきます。**農業・食品の合同説明会では、食べてもらうことより、社員が毎日している見分けや判断を一つ体験してもらうほうが、仕事の話に進めます。** この記事では、机に置く題材、呼びかけの変え方、安全に関わる質問への備え、見学への案内を紹介します。

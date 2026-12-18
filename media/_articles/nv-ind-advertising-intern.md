@@ -9,7 +9,7 @@ tags: ["新卒採用", "広告・マーケティング", "インターンシッ�
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "nv-ind-advertising-intern"
-related: ["nv-ind-advertising-naitei", "nv-ind-advertising", "nv-ind-advertising-event", "nv-ind-auto-intern"]
+related: ["nv-ind-advertising-naitei", "nv-ind-advertising", "nv-ind-advertising-event", "nv-ind-agri-intern"]
 ---
 
 広告会社に届く依頼は、「チラシを作ってほしい」「ネット広告を出したい」という形で来ることが多くあります。けれども依頼主が本当に困っているのは、チラシがないことではありません。客が来ないことです。**広告・マーケティングのインターンシップは、キャッチコピーやデザインの出来を競わせるより、依頼主の話から課題を言い直し、届け方と効果の測り方まで決める題材にすると、仕事の全体が学生に伝わります。** 地元の企業や店の販促を、紙とWebの両方で手がける広告会社を例に、設計の順番を整理します。

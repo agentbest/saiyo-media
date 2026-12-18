@@ -9,7 +9,7 @@ tags: ["新卒採用", "スタートアップ", "インターンシップ", "受
 pubDate: 2026-12-18
 reviewedAt: 2026-12-18
 slug: "nv-ind-startup-intern"
-related: ["nv-ind-startup", "nv-ind-startup-event", "nv-ind-advertising-intern", "nv-ind-auto-intern"]
+related: ["nv-ind-startup", "nv-ind-startup-event", "nv-ind-startup-naitei", "nv-ind-advertising-intern"]
 ---
 
 社員が少ない会社でインターンシップを開くと、準備にかかる時間は、そのまま製品の開発や顧客対応から削られます。代表が「学生と話したい」と言っても、当日の段取りを誰が組むのかは決まっていない。スタートアップの採用担当者には見慣れた状況です。**スタートアップのインターンシップは、内容を考える前に、誰の時間をどれだけ使うかを決め、そのうえで社内にある実物に近い材料を題材にすると、少ない人数でも続けられます。** 一人で暮らす高齢の親を家族が見守るサービスを作る、創業から間もない会社を例に、設計の順番を整理します。

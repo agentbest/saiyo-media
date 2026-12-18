@@ -9,7 +9,7 @@ tags: ["新卒採用", "会社説明会", "地元就職", "学生の層別"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-chiho-shusshin-setsumeikai"
-related: ["nv-gakusei-chiho-shusshin", "nv-gakusei-taiikukai-setsumeikai", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-daigakuin-setsumeikai"]
+related: ["nv-gakusei-chiho-shusshin", "nv-gakusei-chiho-shusshin-intern", "nv-gakusei-chiho-shusshin-naitei", "nv-gakusei-taiikukai-setsumeikai"]
 ---
 
 「どこの高校？」「あの先生、まだいるんですね」。地元の学生が集まる説明会は、始まる前から話が弾みます。ところが、楽しかったのに応募は増えなかった、という結果もよく起こります。**この記事の結論は、思い出話は始めの数分で切り上げ、学生が外からしか見たことのない会社の内側に時間を使う、ということです。** 開く場所による話の違い、進行の組み立て、戻ってきた社員の話し方を、順に見ていきます。

@@ -9,7 +9,7 @@ tags: ["新卒採用", "専門学校生", "就職サイト", "自動車整備", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-senmon"
-related: ["nv-gakusei-senmon-setsumeikai", "nv-gakusei-chiho-shusshin", "nv-gakusei-daigaku", "nv-gakusei-daigakuin"]
+related: ["nv-gakusei-senmon-intern", "nv-gakusei-senmon-naitei", "nv-gakusei-senmon-setsumeikai", "nv-gakusei-chiho-shusshin"]
 ---
 
 自動車の販売会社が、整備士を目指す専門学校生に向けて募集を出します。原稿には「即戦力として活躍できます」。けれども学生は、学校の実習車しか触ったことがありません。お客様の車を前にして手が止まる自分を想像し、別の会社のページへ移っていきます。**専門学校生に向けた就職サイトの原稿は、学んだ技術をほめるより、「その技術が入社後のどの作業から使われるか」を順番どおりに書くと伝わります。** 仕事を決めてから入学した学生が多い分、仕事の中身への目は具体的です。この記事では、この販売会社の整備部門を例に、書く項目を説明します。

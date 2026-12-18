@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "初めての新卒採用", "受け入
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-size-first"
-related: ["nv-kadai-hajimete", "nv-size-saikai", "nv-size-1000nin", "nv-size-100nin"]
+related: ["nv-kadai-hajimete", "nv-size-first-yosan", "nv-size-first-event", "nv-size-saikai"]
 ---
 
 「うちに新卒の先輩はいません」。説明会で学生にそう話すのは、勇気が要ります。けれども、初めて新卒を採る会社にとって、そこは避けて通れない事実です。**初めての新卒採用は、就職サイトの比較からではなく、来てくれた一人目が最初の一年で何をするかを決めるところから始めます。** それが決まると、載せる文章も、会いたい学生も、話す社員も選べるようになります。工場で使うはかりや温度計の校正を請け負う会社が、経験者だけで続けてきた採用を変える例で説明します。

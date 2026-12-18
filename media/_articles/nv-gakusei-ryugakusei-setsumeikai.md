@@ -9,7 +9,7 @@ tags: ["新卒採用", "留学生", "会社説明会", "国際物流", "在留�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-ryugakusei-setsumeikai"
-related: ["nv-gakusei-ryugakusei", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-daigakuin-setsumeikai"]
+related: ["nv-gakusei-ryugakusei", "nv-gakusei-ryugakusei-naitei", "nv-gakusei-ryugakusei-intern", "nv-gakusei-chiho-shusshin-setsumeikai"]
 ---
 
 輸出入の荷物を扱う国際物流の会社が、留学生を招いて説明会を開きました。終わったあと、熱心にメモを取っていた学生が受付に来て尋ねます。「書類選考のあと、内々定というのは、内定とは違うのですか」。会社の話はよく分かったのに、その先の道筋が見えていなかったのです。**留学生向けの説明会では、仕事の説明と同じくらいの重みで、選考の進み方と、内定から入社までにすることを話します。** 日本で育った学生が周りから自然に聞く情報を、持っていないことがあるためです。この記事では、この物流の会社を例に、準備と当日の話し方を紹介します。

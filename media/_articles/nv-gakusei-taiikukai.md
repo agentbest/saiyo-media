@@ -9,7 +9,7 @@ tags: ["新卒採用", "体育会", "就職サイト", "営業職", "選考日�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-taiikukai"
-related: ["nv-gakusei-taiikukai-setsumeikai", "nv-gakusei-chiho-shusshin", "nv-gakusei-daigaku", "nv-gakusei-daigakuin"]
+related: ["nv-gakusei-taiikukai-intern", "nv-gakusei-taiikukai-naitei", "nv-gakusei-taiikukai-setsumeikai", "nv-gakusei-chiho-shusshin"]
 ---
 
 建設機械を貸し出す会社の原稿に、こうありました。「体力に自信のある方、大歓迎。体育会出身者多数」。読んだボート部の学生は、少し考えて画面を閉じます。仕事の中身が書かれておらず、分かったのは「きついらしい」ということだけだったからです。**体育会の学生に就職サイトで伝えるなら、体力や根性への期待を前に出すのをやめ、選考の日程が練習と重ならない工夫と、競技での役割が仕事のどこに近いかを書きます。** 部活動に多くの時間を使ってきた学生ほど、限られた時間で会社を見比べているためです。この記事では、この建設機械のレンタル会社を例に、書く内容を説明します。

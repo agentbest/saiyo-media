@@ -9,7 +9,7 @@ tags: ["合同説明会", "新卒採用", "団体職員", "公共", "ブース"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-public-event"
-related: ["nv-ind-public", "nv-ind-advertising-event", "nv-ind-agri-event", "nv-ind-consulting-event"]
+related: ["nv-ind-public", "nv-ind-public-intern", "nv-ind-public-naitei", "nv-ind-advertising-event"]
 ---
 
 「一般財団法人」から始まる長い名前が、ブースの看板いっぱいに並んでいる。通りかかった学生は、読み終える前に隣の会社へ目を移します。団体の合同説明会では、話がうまいかどうかより前に、何をしている所か分からないまま通り過ぎられることが課題になります。**公共・団体のブースでは、名前の説明をやめて、職員が昨日した仕事を一つ見せることから始めると、足が止まりやすくなります。** この記事では、掲示、会話、断るべき話題、終わったあとの案内までを順に書きます。

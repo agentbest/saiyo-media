@@ -9,7 +9,7 @@ tags: ["新卒採用", "留学生", "就職サイト", "在留資格", "原稿�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-ryugakusei"
-related: ["nv-gakusei-ryugakusei-setsumeikai", "nv-gakusei-tandai", "nv-gakusei-chiho-shusshin", "nv-gakusei-daigaku"]
+related: ["nv-gakusei-ryugakusei-naitei", "nv-gakusei-ryugakusei-setsumeikai", "nv-gakusei-ryugakusei-intern", "nv-gakusei-tandai"]
 ---
 
 業務用の厨房機器を作る会社が、就職サイトの原稿に「留学生歓迎」と加えました。応募は増えません。読んだ学生の側には、疑問が残っていたからです。日本語はどのくらい必要か。海外の仕事だけを任されるのか。在留資格の手続きを、この会社は知っているのか。**留学生に向けて就職サイトで伝えるべきなのは歓迎の気持ちより、日本語を使う作業、任せる仕事、手続きで会社がすることの三つです。** これが読み取れれば、学生は自分が応募してよいかを判断できます。この記事では、この厨房機器の会社の原稿をもとに、書き方を順に説明します。

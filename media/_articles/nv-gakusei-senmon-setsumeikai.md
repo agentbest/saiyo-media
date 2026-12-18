@@ -9,7 +9,7 @@ tags: ["新卒採用", "専門学校生", "会社説明会", "調理", "製菓"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-gakusei-senmon-setsumeikai"
-related: ["nv-gakusei-senmon", "nv-gakusei-chiho-shusshin-setsumeikai", "nv-gakusei-daigaku-setsumeikai", "nv-gakusei-daigakuin-setsumeikai"]
+related: ["nv-gakusei-senmon", "nv-gakusei-senmon-intern", "nv-gakusei-senmon-naitei", "nv-gakusei-chiho-shusshin-setsumeikai"]
 ---
 
 「生クリームは一度にどのくらい泡立てますか」。洋菓子店と社員食堂を営む会社の説明会で、製菓の専門学校生から最初に出た質問です。用意していたスライドは、創業者の思いと店舗の地図でした。学生が知りたかったのは、自分の手がそこでどう動くかだったのです。**専門学校生向けの説明会では、実習と仕事の違いを「量・時間・道具」の三つで先に話すと、その後の会社の話も聞いてもらいやすくなります。** この記事では、調理と製菓の学生を迎えるこの会社を例に、話の組み立てを紹介します。

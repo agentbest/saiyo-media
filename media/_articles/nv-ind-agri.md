@@ -9,7 +9,7 @@ tags: ["新卒採用", "就職サイト", "農業", "食品メーカー", "企�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "nv-ind-agri"
-related: ["nv-ind-agri-event", "nv-ind-advertising", "nv-ind-education", "nv-ind-energy"]
+related: ["nv-ind-agri-event", "nv-ind-agri-naitei", "nv-ind-agri-intern", "nv-ind-advertising"]
 ---
 
 夕方のスーパーで、カット野菜の袋を手に取る。裏の表示に書かれた会社の名前まで読む学生は、あまりいません。農業法人も食品の製造会社も、毎日のように口に入るものを作りながら、就職先としては気づかれにくい立場にいます。**農業・食品の新卒採用では、商品のおいしさを語るより、その一袋が畑から棚に届くまでに社員が何をしているかを書くほうが、入社後も続けられる人に伝わります。** この記事では、関心の糸口を仕事の理解へつなげる書き方を、季節や衛生といった業界の事情に沿って説明します。
