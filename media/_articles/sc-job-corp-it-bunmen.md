@@ -9,7 +9,7 @@ tags: ["情シス", "社内SE", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-corp-it-bunmen"
-related: ["sc-job-corp-it-senkou", "sc-job-corp-it-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-corp-it-casual", "sc-job-corp-it-jitai", "sc-job-corp-it-kenmei", "sc-job-corp-it-kyujin"]
 ---
 
 プリンターが動かない、会議室の画面が映らない、退職した人のパソコンが戻ってこない。情シスの一日は、予定になかった呼び出しで細切れになります。経験者がスカウトを読むときに探すのは、「ここへ移っても、また同じ毎日ではないか」への答えです。**結論から言うと、情シス・社内SEへの文面は、一週間の時間の使い方と、担当しない仕事を先に書くと、任せたい役割が伝わります。** この記事では、時間配分の書き方、環境の見せ方、言いにくい事情の扱い、例文までを整理します。

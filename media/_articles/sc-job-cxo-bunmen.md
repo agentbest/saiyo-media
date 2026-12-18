@@ -9,7 +9,7 @@ tags: ["CxO採用", "役員候補", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-cxo-bunmen"
-related: ["sc-job-cxo-senkou", "sc-job-cxo-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-cxo-jitai", "sc-job-cxo-kenmei", "sc-job-cxo-senkou", "sc-job-cxo-casual"]
 ---
 
 経営を担う席に人を迎える手紙は、募集の案内というより、相談の申し入れに近いものです。相手はいまも責任ある立場にいて、転職を急いでいないことが多い。求人の条件を並べただけの連絡には、時間を割く理由がありません。**結論から言うと、CxO・役員候補へのスカウトで先に書くべきなのは、会社の魅力ではなく「なぜ社内ではなく外から迎えるのか」と「どの経営課題を預けるのか」の二つです。** この記事では、代表から聞き出しておくこと、役職ごとの経歴の重ね方、公にできない情報の扱い、文例までを順に整理します。

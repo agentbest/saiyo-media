@@ -9,7 +9,7 @@ tags: ["経営コンサルタント", "スカウト対象", "採用要件", "経
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-consultant-target"
-related: ["sc-job-consultant-bunmen", "sc-job-consultant-senkou", "sc-job-construction-target", "sc-job-it-consul-target"]
+related: ["sc-job-consultant-bunmen", "sc-job-consultant-senkou", "sc-job-consultant-casual", "sc-job-consultant-jitai"]
 ---
 
 「経営コンサルタント出身の人がほしい」という要望は、経営者の口から出ることが多いものです。ところが理由を尋ねると、新規事業を進めたい、予算の管理を立て直したい、右腕がほしいと、中身はばらばらです。**対象を決める最初の作業は、経歴の条件を並べることではなく、その人が社員として担い続ける仕事を書くことです。** そのうえで、助言してきた分野と、案件の中で受け持っていた範囲を見ます。この記事では、コンサル会社が増員する場合と、事業会社が迎える場合の両方を扱います。

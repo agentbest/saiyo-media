@@ -9,7 +9,7 @@ tags: ["情シス", "社内SE", "選考設計", "面接"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-corp-it-senkou"
-related: ["sc-job-corp-it-bunmen", "sc-job-corp-it-target", "sc-job-call-senkou", "sc-job-construction-senkou"]
+related: ["sc-job-corp-it-bunmen", "sc-job-corp-it-casual", "sc-job-corp-it-jitai", "sc-job-corp-it-kenmei"]
 ---
 
 面接の日、オンライン会議の音声がつながらず、人事があわてて電話をかけ直す。情シスの候補者は、その様子から会社のITの状態を静かに読み取っています。責めているのではありません。「入社したら、これを直すのは自分だ」と想像しているのです。**結論から言うと、情シス・社内SEの選考は、現状を隠さずに見せ、使う人との会話で力を確かめると、双方が納得して次へ進めます。** この記事では、返信の直後から入社前の引き継ぎまでを順に整理します。

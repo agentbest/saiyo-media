@@ -9,7 +9,7 @@ tags: ["事業開発", "選考設計", "面談", "新規事業"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-bizdev-senkou"
-related: ["sc-job-bizdev-bunmen", "sc-job-bizdev-target", "sc-job-accounting-senkou", "sc-job-call-senkou"]
+related: ["sc-job-bizdev-bunmen", "sc-job-bizdev-casual", "sc-job-bizdev-kenmei", "sc-job-bizdev-target"]
 ---
 
 新しい事業をつくる人は、面談の席でも事業の話をしたがります。自分の経歴を語るより、「なぜその市場なのですか」と聞きたい人たちです。その問いに会社の側が答えられないと、候補者の関心は静かに離れていきます。**結論から言うと、事業開発をスカウトから選考へつなぐには、早い段階で自社の仮説を見せ、一緒に穴を探す対話を選考の中心に置くのが近道です。** この記事では、面談の準備、見極めの質問、社内の協力者との顔合わせ、条件の約束までを順に整理します。

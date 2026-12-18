@@ -9,7 +9,7 @@ tags: ["財務", "経営企画", "選考設計", "経営者面接"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-finance-senkou"
-related: ["sc-job-finance-bunmen", "sc-job-finance-target", "sc-job-consultant-senkou", "sc-job-accounting-senkou"]
+related: ["sc-job-finance-bunmen", "sc-job-finance-casual", "sc-job-finance-jitai", "sc-job-finance-kenmei"]
 ---
 
 人事との面談、部長との面接、役員との面接と進み、最後に社長が出てきて初めて「実は別の事業も考えている」と明かされる。財務・経営企画の候補者が、終盤で辞退を選ぶ典型的な流れです。会社の方向が分からないまま、何度も同じ経歴を説明させられたことになります。**結論から言うと、この職種は社長との対話を最初の二回のうちに置き、会社の数字をどの段階で見せるかを先に決めておくと、選考が前に進みます。** この記事では、回の順番、議論の題材、条件の伝え方を整理します。

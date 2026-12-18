@@ -9,7 +9,7 @@ tags: ["スカウト", "人事採用", "採用担当", "選考設計", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-hr-senkou"
-related: ["sc-job-hr-bunmen", "sc-job-hr-target", "sc-job-accounting-senkou", "sc-job-marketing-senkou"]
+related: ["sc-job-hr-bunmen", "sc-job-hr-target", "sc-job-hr-casual", "sc-job-hr-kenmei"]
 ---
 
 人事の候補者を面接していると、ふと立場が入れ替わったように感じることがあります。受付での案内、面接官の遅刻、結果を知らせる日。相手はふだん、それらを整える側にいます。口には出さなくても「入社したら、ここから直すのか」と考えているはずです。**結論から言うと、人事・採用担当を選考へつなぐには、整った採用を演じるより、いまのずれを開示して一緒に考えてもらうこと、そして面接では「断った話」と「話せない話」への向き合い方を見ることです。** 返信後の連絡から、内定で約束することまでを追っていきます。

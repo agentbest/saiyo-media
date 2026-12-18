@@ -9,7 +9,7 @@ tags: ["製造業", "技術職", "スカウト文面", "生産技術", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-mfg-eng-bunmen"
-related: ["sc-job-mfg-eng-target", "sc-job-mfg-eng-senkou", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-mfg-eng-target", "sc-job-mfg-eng-casual", "sc-job-mfg-eng-jitai", "sc-job-mfg-eng-kenmei"]
 ---
 
 「日本のものづくりを支える仕事です」。製造業の会社が送る文面には、この種の書き出しがよく使われます。間違ってはいませんが、受け取った技術者には、金属を削るのか樹脂を成形するのか、図面を描くのかラインを動かすのかも分かりません。**技術職への文面は、製品、受け持つ工程、生産の量と種類の三点を具体的に書くところから始めます。** この記事では、その三点の集め方と、設計・生産技術・品質保証・設備保全での書き分けを、例文を交えて説明します。

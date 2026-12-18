@@ -9,7 +9,7 @@ tags: ["スカウト", "広報", "カジュアル面談", "選考設計", "中�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pr-senkou"
-related: ["sc-job-pr-bunmen", "sc-job-pr-target", "sc-job-marketing-senkou", "sc-job-accounting-senkou"]
+related: ["sc-job-pr-casual", "sc-job-pr-bunmen", "sc-job-pr-jitai", "sc-job-pr-kenmei"]
 ---
 
 「代表は、取材を受けるのがお好きですか」。広報の候補者が面談で投げかける質問の中でも、答えに差が出るのがこれです。採用担当者が「たぶん大丈夫です」と答えると、相手の表情は曇ります。経営者の協力がなければ、発信の仕事は進まないと知っているからです。**結論から言うと、広報を選考へつなぐには、早い段階で経営者に会ってもらい、面接では掲載された話より「断られた企画」と「社内で止まった企画」を聞くことです。** 返信後の備えから、評価の約束までを見ていきます。

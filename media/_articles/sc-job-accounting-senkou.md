@@ -9,7 +9,7 @@ tags: ["経理", "選考設計", "スカウト", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-accounting-senkou"
-related: ["sc-job-accounting-bunmen", "sc-job-accounting-target", "sc-job-hr-senkou", "sc-job-marketing-senkou"]
+related: ["sc-job-accounting-bunmen", "sc-job-accounting-casual", "sc-job-accounting-jitai", "sc-job-accounting-kenmei"]
 ---
 
 月初に返信をくれた経理の方へ、「今週中にお時間をいただけますか」と送る。悪気のない一言ですが、相手はちょうど月次の締めの最中です。忙しい時期を知らない会社だと思われ、そのまま連絡が細くなることがあります。**結論から言うと、経理の選考は相手の締め日を避けて日程を組み、初回で自社の締めの流れを見せると、次の段階へ進みやすくなります。** この記事では、返信の直後から入社日の調整までを、経理の仕事の進み方に沿って整理します。

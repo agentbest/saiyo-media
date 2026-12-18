@@ -9,7 +9,7 @@ tags: ["法務", "スカウト文面", "契約審査", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-legal-bunmen"
-related: ["sc-job-legal-senkou", "sc-job-legal-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-legal-casual", "sc-job-legal-jitai", "sc-job-legal-kenmei", "sc-job-legal-kyujin"]
 ---
 
 法務の人は、文章の「等」や「原則として」に目を留めるのが仕事です。スカウトの文面も、同じ目で読まれます。「法務全般をお任せします」とあれば、全般とは何を含むのかと考え、「裁量があります」とあれば、その範囲はどこかと考えます。**結論から言うと、法務への文面は、相談がどの時点で法務に届くか、外部の弁護士とどう分けているか、法務の意見がどう扱われるかを、曖昧な語を削って書くと伝わります。** この記事では、三つの事実の書き方、直したい言葉、出身別の書き出し、例文を整理します。

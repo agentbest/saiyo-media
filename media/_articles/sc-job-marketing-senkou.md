@@ -9,7 +9,7 @@ tags: ["スカウト", "マーケター", "カジュアル面談", "選考設計
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-marketing-senkou"
-related: ["sc-job-marketing-bunmen", "sc-job-marketing-target", "sc-job-pr-senkou", "sc-job-accounting-senkou"]
+related: ["sc-job-marketing-casual", "sc-job-marketing-bunmen", "sc-job-marketing-jitai", "sc-job-marketing-kenmei"]
 ---
 
 面談に来てくれたマーケターに、つい「うちのサイトをどう思いますか」と聞いてしまう。率直な意見が返ってきて盛り上がったのに、選考の案内には返事がない。相手から見れば、会社の内情を知らされないまま助言だけを求められた時間だったのかもしれません。**結論から言うと、マーケターを選考へつなぐには、意見をもらう前に自社の費用・計測・決裁の実態を見せ、面接では成果の大きさより「やめた理由」を聞くことです。** 返信が届いた日から条件の提示まで、どこで何を渡し、何を尋ねるかを説明します。

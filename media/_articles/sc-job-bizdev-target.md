@@ -9,7 +9,7 @@ tags: ["事業開発", "スカウト対象", "新規事業", "ターゲット設
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-bizdev-target"
-related: ["sc-job-bizdev-bunmen", "sc-job-bizdev-senkou", "sc-job-call-target", "sc-job-cxo-target"]
+related: ["sc-job-bizdev-bunmen", "sc-job-bizdev-casual", "sc-job-bizdev-kenmei", "sc-job-bizdev-senkou"]
 ---
 
 事業開発の経験者を検索すると、代理店の開拓をしてきた人、投資先を探していた人、アプリを企画した人が同じ一覧に並びます。この中から「優秀そうな人」を選ぼうとすると、会社名と学歴に頼ることになりがちです。**結論から言うと、事業開発の対象は、自社の事業がいまどの工程で詰まっているかを先に特定し、その工程を自分の足で通ったことのある人に絞ると決めやすくなります。** この記事では、詰まりの見つけ方、出身ごとの強み、経歴の読み方、検索の進め方を順に見ていきます。

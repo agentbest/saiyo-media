@@ -9,7 +9,7 @@ tags: ["選考設計", "データエンジニア", "データサイエンティ�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-data-senkou"
-related: ["sc-job-data-bunmen", "sc-job-data-target", "sc-job-cs-senkou", "sc-job-engineer-be-senkou"]
+related: ["sc-job-data-casual", "sc-job-data-bunmen", "sc-job-data-jitai", "sc-job-data-kenmei"]
 ---
 
 データ職の候補者から返信が来た直後、最初に聞かれるのは待遇より「実際のデータはどうなっていますか」という話です。ここで答えに詰まると、スカウトで伝えた仕事の魅力は急にぼやけます。**データエンジニア・データサイエンティストの選考は、会社がデータの実情を先に見せ、その題材で一緒に考えてもらう順番に組むと、見極めも候補者の納得も進みます。** 返信の受け方から、SQLや分析の課題の作り方、内定前のすり合わせまでを順に説明します。

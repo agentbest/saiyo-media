@@ -9,7 +9,7 @@ tags: ["バックエンドエンジニア", "選考設計", "カジュアル面�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-engineer-be-senkou"
-related: ["sc-job-engineer-be-bunmen", "sc-job-engineer-be-target", "sc-job-engineer-fe-senkou", "sc-job-cs-senkou"]
+related: ["sc-job-engineer-be-casual", "sc-job-engineer-be-bunmen", "sc-job-engineer-be-jitai", "sc-job-engineer-be-kenmei"]
 ---
 
 スカウトに返信をくれたバックエンドエンジニアは、まだ応募を決めていません。「在庫の引き当てをどう設計しているのか」が気になって、話を聞きに来ただけのこともあります。そこへ履歴書と志望動機を求めると、会話は止まります。**結論から言うと、先に自社のシステムの現状を開いて見せ、技術の確認は自社の設計課題を題材にした議論で行うのが、無理のないつなぎ方です。** この記事では、返信から条件提示までを、バックエンドの仕事に合わせて組み立てます。

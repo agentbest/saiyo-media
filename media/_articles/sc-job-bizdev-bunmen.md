@@ -9,7 +9,7 @@ tags: ["事業開発", "スカウト文面", "新規事業", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-bizdev-bunmen"
-related: ["sc-job-bizdev-senkou", "sc-job-bizdev-target", "sc-job-accounting-bunmen", "sc-job-call-bunmen"]
+related: ["sc-job-bizdev-casual", "sc-job-bizdev-jitai", "sc-job-bizdev-kenmei", "sc-job-bizdev-kyujin"]
 ---
 
 「ゼロからイチをつくる」「新規事業の立ち上げメンバー」。この言葉で声をかけられた人の多くが、面談に行ってみたら既存商品の営業だった、という経験や話を知っています。事業開発という職種名は、会社によって中身の幅が大きいのです。**結論から言うと、事業開発へのスカウトは、夢の大きさではなく、事業の種がいまどこまで進み、何がまだ分かっていないかを書くほうが、相手の関心を引きます。** この記事では、仕事の型のそろえ方、経歴の拾い方、お金と期限の伝え方、文例を順に整理します。

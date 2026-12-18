@@ -9,7 +9,7 @@ tags: ["CxO採用", "役員候補", "ターゲット設計", "スカウト対象
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-cxo-target"
-related: ["sc-job-cxo-bunmen", "sc-job-cxo-senkou", "sc-job-bizdev-target", "sc-job-call-target"]
+related: ["sc-job-cxo-bunmen", "sc-job-cxo-casual", "sc-job-cxo-jitai", "sc-job-cxo-kenmei"]
 ---
 
 「自分の右腕になってくれる人がほしい」。経営者のこの願いは切実ですが、検索の条件にはなりません。右腕に期待する仕事は、資金繰りの相談相手から営業部隊の統率まで、会社によって大きく違うからです。**結論から言うと、CxO・役員候補の対象は、代表が手放す仕事を決め、その仕事を自社と近い段階の会社で担った人に当てはめると、現実的な広さに収まります。** この記事では、仕事の切り出し方、役員経験を求めるかどうかの判断、肩書きの外にいる候補、見送る基準を順に整理します。

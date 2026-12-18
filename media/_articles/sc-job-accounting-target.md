@@ -9,7 +9,7 @@ tags: ["スカウト", "経理", "ターゲット設計", "経理採用", "中�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-accounting-target"
-related: ["sc-job-accounting-bunmen", "sc-job-accounting-senkou", "sc-job-cs-target", "sc-job-engineer-be-target"]
+related: ["sc-job-accounting-bunmen", "sc-job-accounting-casual", "sc-job-accounting-jitai", "sc-job-accounting-kenmei"]
 ---
 
 経理の募集要件を開くと、「簿記の資格」と「決算の経験」の二つで終わっていることがあります。この条件で探すと、開示の書類を作ってきた上場会社の人と、店の現金を毎日合わせてきた人が、同じ一覧に並びます。**結論から言うと、経理の対象は、資格から決めるのではなく、自社の締めを工程に分け、名前の入らない工程を担ってきた人を探すことで決まります。** 経理に詳しくない採用担当者でも進められるよう、工程表の作り方から説明します。

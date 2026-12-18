@@ -9,7 +9,7 @@ tags: ["スカウト", "人事採用", "採用担当", "スカウト文面", "�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-hr-bunmen"
-related: ["sc-job-hr-senkou", "sc-job-hr-target", "sc-job-accounting-bunmen", "sc-job-cs-bunmen"]
+related: ["sc-job-hr-senkou", "sc-job-hr-target", "sc-job-hr-casual", "sc-job-hr-kenmei"]
 ---
 
 採用担当者に送るスカウトは、同業者に見せる答案のようなものです。相手も毎週、候補者を検索し、ひな型を直し、返信を待っています。「ご経歴を拝見し、ぜひお話ししたく」という書き出しが誰にでも使えることを、誰よりもよく知っています。**結論から言うと、人事・採用担当への文面では、上手な書き方を競うより、募集の背景、仕事の配分、経営者との距離を正直に書くほうが届きます。** 同じ仕事をする相手だから気づくことと、だから助けになることの両方を踏まえて説明します。

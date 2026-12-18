@@ -9,7 +9,7 @@ tags: ["スカウト", "広報", "スカウト文面", "広報採用", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pr-bunmen"
-related: ["sc-job-pr-target", "sc-job-pr-senkou", "sc-job-accounting-bunmen", "sc-job-cs-bunmen"]
+related: ["sc-job-pr-kenmei", "sc-job-pr-target", "sc-job-pr-casual", "sc-job-pr-jitai"]
 ---
 
 広報の仕事をしている人は、文章を受け取ると、書かれていないことに気づきます。根拠のない「注目の企業」、主語のあいまいな「話題になっています」。自分なら見出しに使わない言葉だからです。会社を知らせる仕事の募集が、会社を知らせられていない。そう見えた時点で手が止まります。**結論から言うと、広報へのスカウトには「誰に知らせたいか」「まだ知られていない話の種」「経営者とどれだけ近いか」の三つを書きます。** 立派な言い回しは要りません。記者に渡す資料と同じように、事実を並べることから始めます。

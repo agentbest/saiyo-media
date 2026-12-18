@@ -9,7 +9,7 @@ tags: ["スカウト", "広報", "ターゲット設計", "広報採用", "中�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-pr-target"
-related: ["sc-job-pr-bunmen", "sc-job-pr-senkou", "sc-job-accounting-target", "sc-job-cs-target"]
+related: ["sc-job-pr-bunmen", "sc-job-pr-casual", "sc-job-pr-jitai", "sc-job-pr-kenmei"]
 ---
 
 「テレビに出たことがある会社の広報経験者」を条件にすると、候補に並ぶのは名前の知られた会社の人ばかりになります。しかし、放っておいても取材の依頼が来る会社と、こちらから説明に行かないと気づかれない会社では、広報の一日がまったく違います。**結論から言うと、広報の対象は、前職の知名度ではなく「誰に向けて伝えてきた人か」で選びます。自社が知ってほしい相手を一つ決めれば、見るべき経歴が定まります。** 決め方と、迷いやすい点を順に取り上げます。

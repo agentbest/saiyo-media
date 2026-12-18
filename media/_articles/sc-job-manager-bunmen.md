@@ -9,7 +9,7 @@ tags: ["管理職採用", "スカウト文面", "マネージャー", "中途採
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-manager-bunmen"
-related: ["sc-job-manager-senkou", "sc-job-manager-target", "sc-job-accounting-bunmen", "sc-job-bizdev-bunmen"]
+related: ["sc-job-manager-casual", "sc-job-manager-kenmei", "sc-job-manager-kyujin", "sc-job-manager-senkou"]
 ---
 
 課長や部長として働く人は、自分の転職を考えるとき、同時に「会ったことのない部下たち」のことを考えます。どんな人たちがいて、何に困っていて、前の上司はなぜいなくなったのか。**結論から言うと、管理職へのスカウトで効くのは、役職名や待遇ではなく、預けるチームのいまの状態と、その人に渡す権限を率直に書くことです。** この記事では、席の事情の伝え方、現場仕事の割合の示し方、経歴の拾い方を、文例と言い換えを交えて整理します。

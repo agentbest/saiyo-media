@@ -9,7 +9,7 @@ tags: ["製造業", "技術職", "選考設計", "工場見学", "面接"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-mfg-eng-senkou"
-related: ["sc-job-mfg-eng-bunmen", "sc-job-mfg-eng-target", "sc-job-call-senkou", "sc-job-construction-senkou"]
+related: ["sc-job-mfg-eng-bunmen", "sc-job-mfg-eng-casual", "sc-job-mfg-eng-jitai", "sc-job-mfg-eng-kenmei"]
 ---
 
 日中はクリーンルームや工場の中にいて、私物の電話を持ち込めない。昼休みは決まった時間に一斉に始まり、終わりのベルが鳴れば作業に戻る。製造業の技術者に返信をもらったあと、事務職と同じ調子で連絡すると、すれ違いが続くことがあります。**工場の時間に合わせて連絡を組み、できるだけ早く製品と現場を見てもらうことが、選考へつなぐ近道です。** この記事では、連絡、面談、見学、面接、条件の合意まで、技術職ならではの進め方を説明します。

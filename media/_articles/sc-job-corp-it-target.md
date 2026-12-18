@@ -9,7 +9,7 @@ tags: ["情シス", "社内SE", "ターゲット設計", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-corp-it-target"
-related: ["sc-job-corp-it-bunmen", "sc-job-corp-it-senkou", "sc-job-accounting-target", "sc-job-cs-target"]
+related: ["sc-job-corp-it-casual", "sc-job-corp-it-jitai", "sc-job-corp-it-kenmei", "sc-job-corp-it-kyujin"]
 ---
 
 「パソコンに詳しい人が一人ほしい」。情シスの募集は、こうした一言から始まることがよくあります。ところが、端末の設定が得意な人と、基幹システムの入れ替えを率いる人と、社内の安全対策を整える人では、歩んできた道がまったく違います。**結論から言うと、情シス・社内SEのスカウト対象は、社内で起きている困りごとを一か月だけ記録し、一番多い仕事に合う経歴から選ぶと外れが減ります。** この記事では、記録のつけ方、仕事の四分類、出身別の見方、検索語の作り方を整理します。

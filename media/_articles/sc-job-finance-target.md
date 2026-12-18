@@ -9,7 +9,7 @@ tags: ["財務", "経営企画", "ターゲット設計", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-finance-target"
-related: ["sc-job-finance-bunmen", "sc-job-finance-senkou", "sc-job-accounting-target", "sc-job-corp-it-target"]
+related: ["sc-job-finance-casual", "sc-job-finance-jitai", "sc-job-finance-kenmei", "sc-job-finance-kyujin"]
 ---
 
 予算をまとめ、銀行と交渉し、新規事業の計画を描き、買収の検討もできる人。財務・経営企画の募集を社長に聞き取ると、こうした一人四役の要件ができあがります。検索しても、当てはまる人はまず出てきません。**結論から言うと、スカウトの対象は、自社の数字が「集まらない」「読めない」「決定につながらない」のどこで止まっているかを見つけ、その一か所を埋める経験で選びます。** この記事では、止まっている場所の見つけ方、出身別の持ち味、検索語の組み方を順に説明します。

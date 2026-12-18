@@ -9,7 +9,7 @@ tags: ["フロントエンドエンジニア", "選考設計", "カジュアル�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-engineer-fe-senkou"
-related: ["sc-job-engineer-fe-bunmen", "sc-job-engineer-fe-target", "sc-job-engineer-be-senkou", "sc-job-cs-senkou"]
+related: ["sc-job-engineer-fe-casual", "sc-job-engineer-fe-bunmen", "sc-job-engineer-fe-jitai", "sc-job-engineer-fe-kenmei"]
 ---
 
 画面は、説明するよりも触ってもらうほうが早く伝わります。フロントエンドエンジニアの採用には、この強みがあります。スカウトに返信をくれた人と同じ画面を開き、「ここが遅い」「この並びは迷う」と話せば、それだけで仕事の中身も相手の見方も分かってきます。**結論から言うと、面談も技術の確認も、自社の画面を真ん中に置いて組み立てると、スカウトから選考への流れが途切れにくくなります。** この記事では、面談の準備から条件を伝える場までを、画面を軸に整理します。

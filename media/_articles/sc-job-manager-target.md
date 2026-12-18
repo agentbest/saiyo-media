@@ -9,7 +9,7 @@ tags: ["管理職採用", "スカウト対象", "ターゲット設計", "マネ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-manager-target"
-related: ["sc-job-manager-bunmen", "sc-job-manager-senkou", "sc-job-bizdev-target", "sc-job-call-target"]
+related: ["sc-job-manager-bunmen", "sc-job-manager-casual", "sc-job-manager-kenmei", "sc-job-manager-kyujin"]
 ---
 
 「マネジメント経験三年以上」。管理職を探す条件として、真っ先に書かれる言葉です。けれど、この条件に当てはまる人の仕事を並べると、評価の面談を年に二度するだけの人から、採用も予算もすべて担う人までが含まれます。**結論から言うと、管理職の対象は、経験の年数ではなく「席が空いた理由」と「任せる管理の仕事の中身」から決めると、会うべき人が見えてきます。** この記事では、社内登用との比較から始め、肩書きの読み替え、リーダー層へ広げる条件、検索の手順までを整理します。

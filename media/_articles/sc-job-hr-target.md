@@ -9,7 +9,7 @@ tags: ["スカウト", "人事採用", "採用担当", "ターゲット設計", 
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-hr-target"
-related: ["sc-job-hr-bunmen", "sc-job-hr-senkou", "sc-job-accounting-target", "sc-job-cs-target"]
+related: ["sc-job-hr-bunmen", "sc-job-hr-senkou", "sc-job-hr-casual", "sc-job-hr-kenmei"]
 ---
 
 経営者が「人事を採りたい」と言うとき、頭の中にあるのは、応募が来ないことかもしれませんし、給与計算が月末に間に合わないことかもしれません。店長どうしの評価がばらばらなことかもしれません。どれも人事の仕事ですが、得意な人はそれぞれ別にいます。**結論から言うと、人事・採用担当の対象は、足りない仕事を一つに特定したうえで、自社がこれから迎える「社員数の節目」を経験した人から選ぶと外れにくくなります。** 人事を初めて探す会社にも使えるように、順を追って説明します。

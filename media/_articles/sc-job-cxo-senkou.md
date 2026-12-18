@@ -9,7 +9,7 @@ tags: ["CxO採用", "役員候補", "選考設計", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-cxo-senkou"
-related: ["sc-job-cxo-bunmen", "sc-job-cxo-target", "sc-job-accounting-senkou", "sc-job-call-senkou"]
+related: ["sc-job-cxo-bunmen", "sc-job-cxo-jitai", "sc-job-cxo-kenmei", "sc-job-cxo-casual"]
 ---
 
 経営の席に就く人を決める話し合いは、合否を付ける試験にはなりません。会社が相手を見ているのと同じ強さで、相手も代表の判断や会社の財布を見ています。**結論から言うと、CxO・役員候補をスカウトから選考へつなぐ鍵は、面接の回数を決めることではなく、対話ごとの論点と、会社の情報を開く順番を先に組んでおくことです。** この記事では、返信をもらった直後の応じ方から、数字の見せ方、既存の役員や株主との引き合わせ、条件の詰め方までを順にたどります。

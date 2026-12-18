@@ -9,7 +9,7 @@ tags: ["スカウト", "経理", "スカウト文面", "経理採用", "中途�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-accounting-bunmen"
-related: ["sc-job-accounting-target", "sc-job-accounting-senkou", "sc-job-cs-bunmen", "sc-job-hr-bunmen"]
+related: ["sc-job-accounting-target", "sc-job-accounting-casual", "sc-job-accounting-jitai", "sc-job-accounting-kenmei"]
 ---
 
 請求書が月初の何日まで届き続けるのか。経費の領収書を、営業は期日に出すのか。経理の人が職場を思い浮かべるとき、気になるのは売上の伸びよりも、こうした締めの風景です。ところが経理向けのスカウトの多くは「成長企業の管理部門で活躍」と書き、肝心の風景が見えません。**結論から言うと、経理への文面では、月次がどう締まるか、決算のどこまでを任せるか、誰と分担するかの三つを書くと、相手は自分の一か月を想像できます。** 経歴からの書き出し方、例文、送る時期の順に見ていきます。

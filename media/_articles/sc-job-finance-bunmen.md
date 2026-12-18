@@ -9,7 +9,7 @@ tags: ["財務", "経営企画", "スカウト文面", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-finance-bunmen"
-related: ["sc-job-finance-senkou", "sc-job-finance-target", "sc-job-consultant-bunmen", "sc-job-accounting-bunmen"]
+related: ["sc-job-finance-casual", "sc-job-finance-jitai", "sc-job-finance-kenmei", "sc-job-finance-kyujin"]
 ---
 
 「社長の右腕として、経営の中枢を担っていただきます」。財務や経営企画の経験者には、この手の誘いが繰り返し届きます。読むほうは、右腕という言葉の裏に、会議資料づくりと雑務があるのではないかと身構えます。**結論から言うと、財務・経営企画への文面は、どの会議で、何の数字をもとに、何を提案してほしいのかまで書くと、役割の重さが伝わります。** この記事では、言葉の置き換え方、財務と企画の書き分け、伏せるべき情報の線引き、例文を整理します。

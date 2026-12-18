@@ -9,7 +9,7 @@ tags: ["スカウト", "マーケター", "ターゲット設計", "マーケテ
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-marketing-target"
-related: ["sc-job-marketing-bunmen", "sc-job-marketing-senkou", "sc-job-accounting-target", "sc-job-cs-target"]
+related: ["sc-job-marketing-bunmen", "sc-job-marketing-casual", "sc-job-marketing-jitai", "sc-job-marketing-kenmei"]
 ---
 
 「広告が回せて、記事も書けて、分析もできて、ブランドの方向も考えられる人」。初めてマーケターを探す会社の要望をそのまま並べると、こうなりがちです。四つの仕事はそれぞれ別の専門で、全部を深く経験した人を探すと検索結果はほとんど残りません。**結論から言うと、マーケターの対象は「入社して最初に動かす施策」から逆算し、仕事の型、商品の買われ方、扱った予算の三つで近さを測ると決まります。** 以下では、予定表の書き方から検索語、広げるときの順番までを扱います。

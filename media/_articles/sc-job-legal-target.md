@@ -9,7 +9,7 @@ tags: ["法務", "ターゲット設計", "企業法務", "スカウト"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-legal-target"
-related: ["sc-job-legal-bunmen", "sc-job-legal-senkou", "sc-job-accounting-target", "sc-job-corp-it-target"]
+related: ["sc-job-legal-casual", "sc-job-legal-jitai", "sc-job-legal-kenmei", "sc-job-legal-kyujin"]
 ---
 
 「法務が必要だ」という声は、たいてい一つの出来事のあとに上がります。取引先との揉めごと、契約書の見落とし、上場準備での指摘。その直後に要件を作ると、起きたばかりの問題に詳しい人を探してしまいます。けれど、同じ問題が来年も続くとは限りません。**結論から言うと、法務のスカウト対象は、過去一年の契約と相談を並べ、繰り返し起きる仕事を任せられる経験から選ぶのが基本です。** この記事では、記録の仕分け方、一人目と増員の違い、資格の考え方、隣の経歴への広げ方を整理します。

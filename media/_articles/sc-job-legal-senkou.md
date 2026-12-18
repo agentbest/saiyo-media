@@ -9,7 +9,7 @@ tags: ["法務", "選考設計", "面接", "顧問弁護士"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-legal-senkou"
-related: ["sc-job-legal-bunmen", "sc-job-legal-target", "sc-job-call-senkou", "sc-job-construction-senkou"]
+related: ["sc-job-legal-bunmen", "sc-job-legal-casual", "sc-job-legal-jitai", "sc-job-legal-kenmei"]
 ---
 
 「この契約書、どう思いますか」。面接で自社の契約書を広げ、意見を求める会社があります。力を見たい気持ちは分かりますが、法務の経験者は、契約の相手に無断で見せてよいのかと先に心配します。その瞬間、見られているのは候補者ではなく会社のほうです。**結論から言うと、法務の選考は、情報の扱いに気を配った進め方で信頼を得ながら、架空の相談への答え方で「進めるための案」を出せるかを見るのが要になります。** この記事では、返信の直後から条件の面談までを整理します。

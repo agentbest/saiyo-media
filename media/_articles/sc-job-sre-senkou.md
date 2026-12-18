@@ -9,7 +9,7 @@ tags: ["SRE", "インフラエンジニア", "選考設計", "技術面接"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-sre-senkou"
-related: ["sc-job-sre-bunmen", "sc-job-sre-target", "sc-job-engineer-be-senkou", "sc-job-engineer-fe-senkou"]
+related: ["sc-job-sre-bunmen", "sc-job-sre-casual", "sc-job-sre-jitai", "sc-job-sre-kenmei"]
 ---
 
 面談の当日に「障害の対応が入ったので、時間を変えてもらえますか」と連絡が来る。SRE・インフラエンジニアの選考では起こりうることです。ここで嫌な顔をするか、すぐ別の日を出せるかで、会社が運用の仕事をどう見ているかが伝わります。**結論から言うと、つなぎ方の要点は、当番の実態を最初の面談で話すことと、技術の確認に障害の振り返りを使うことの二つです。** この記事では、返信を受けてから入社日を決めるまでを、基盤を担う人の事情に合わせて整理します。

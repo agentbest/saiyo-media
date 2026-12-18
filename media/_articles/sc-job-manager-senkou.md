@@ -9,7 +9,7 @@ tags: ["管理職採用", "選考設計", "面接", "中途採用"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-manager-senkou"
-related: ["sc-job-manager-bunmen", "sc-job-manager-target", "sc-job-call-senkou", "sc-job-is-senkou"]
+related: ["sc-job-manager-bunmen", "sc-job-manager-casual", "sc-job-manager-jitai", "sc-job-manager-kenmei"]
 ---
 
 管理職を一人迎えると、その人の下で働く全員の毎日が変わります。だから選考では、本人の力だけでなく、チームとの組み合わせを見ることになります。しかもスカウトで出会った相手は、まだこちらを選ぶと決めていません。**結論から言うと、管理職の選考は、上司になる人がはじめに会い、部下との実際のやり取りを聞き、最後に将来の部下と顔を合わせる順に組むと、双方が判断しやすくなります。** この記事では、その流れに沿って、質問の作り方、社内への説明、条件の確認までを整理します。

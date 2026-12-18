@@ -9,7 +9,7 @@ tags: ["経営コンサルタント", "スカウト文面", "経営企画", "中
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-consultant-bunmen"
-related: ["sc-job-consultant-senkou", "sc-job-consultant-target", "sc-job-finance-bunmen", "sc-job-accounting-bunmen"]
+related: ["sc-job-consultant-senkou", "sc-job-consultant-target", "sc-job-consultant-casual", "sc-job-consultant-jitai"]
 ---
 
 経営コンサルタントは、毎日のように経営者の悩みを聞き、問いの形に整える仕事をしています。その人に「経営課題の解決に携わりませんか」と書いて送っても、何の課題なのかを聞き返したくなるだけです。**結論から言うと、経営コンサルタントへのスカウトは、自社が解きたい問いを一つ示し、答えが出たあとにだれがどう動くのかまで書くと、読む理由が生まれます。** この記事では、専門テーマの見分け方、問いの書き方、事業会社と支援会社の文例、送る前の点検を順に整理します。

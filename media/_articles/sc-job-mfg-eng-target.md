@@ -9,7 +9,7 @@ tags: ["製造業", "技術職", "スカウト対象", "生産技術", "採用�
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-mfg-eng-target"
-related: ["sc-job-mfg-eng-bunmen", "sc-job-mfg-eng-senkou", "sc-job-construction-target", "sc-job-consultant-target"]
+related: ["sc-job-mfg-eng-bunmen", "sc-job-mfg-eng-casual", "sc-job-mfg-eng-jitai", "sc-job-mfg-eng-kenmei"]
 ---
 
 試作はできたのに量産の歩留まりが上がらない。客先からの問い合わせに、設計者が一日中追われている。工場で起きている困りごとを並べると、足りないのが「技術者」という大きなくくりではないと分かります。**対象を決めるときは、図面が引かれてから製品が出荷されるまでの流れを書き、どこで仕事が止まっているかを先に見つけます。** そのあとで、同業の経験にどこまでこだわるか、道具や規格の条件をどう扱うかを決めます。この記事では、その順番で整理します。

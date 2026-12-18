@@ -9,7 +9,7 @@ tags: ["経営コンサルタント", "選考設計", "面接", "経営企画"]
 pubDate: 2026-12-12
 reviewedAt: 2026-12-12
 slug: "sc-job-consultant-senkou"
-related: ["sc-job-consultant-bunmen", "sc-job-consultant-target", "sc-job-call-senkou", "sc-job-construction-senkou"]
+related: ["sc-job-consultant-bunmen", "sc-job-consultant-target", "sc-job-consultant-casual", "sc-job-consultant-jitai"]
 ---
 
 会社の強みと弱みを聞き分けることを仕事にしてきた人が、今度は応募先の会社を見ています。経営コンサルタントの選考では、会社側の説明の粗さも、社内の意見の割れ方も、相手によく見えています。**取り繕うより、課題と社内の事情を順を追って開き、本人が動ける条件をそろえていくほうが、選考は前に進みます。** この記事では、事業会社が経営企画や経営者の補佐として迎える場合を中心に、返信のあとから入社の合意までを扱います。
