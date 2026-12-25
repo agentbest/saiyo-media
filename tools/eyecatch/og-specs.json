@@ -126,7 +126,7 @@
   "pill": "タグ",
   "title": "「新卒採用」の記事",
   "chips": [
-   "1110本"
+   "1111本"
   ]
  },
  {
@@ -216,7 +216,7 @@
   "pill": "タグ",
   "title": "「IT業界」の記事",
   "chips": [
-   "116本"
+   "115本"
   ]
  },
  {
@@ -409,6 +409,15 @@
   ]
  },
  {
+  "name": "tag-f4892ab22a",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「受け入れ」の記事",
+  "chips": [
+   "51本"
+  ]
+ },
+ {
   "name": "tag-2b76450fb6",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -422,15 +431,6 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「応募数」の記事",
-  "chips": [
-   "50本"
-  ]
- },
- {
-  "name": "tag-f4892ab22a",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「受け入れ」の記事",
   "chips": [
    "50本"
   ]
@@ -1219,15 +1219,6 @@
   ]
  },
  {
-  "name": "tag-08c26eebed",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「オンボーディング」の記事",
-  "chips": [
-   "19本"
-  ]
- },
- {
   "name": "tag-2163cf4977",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1286,6 +1277,15 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「QAエンジニア」の記事",
+  "chips": [
+   "18本"
+  ]
+ },
+ {
+  "name": "tag-08c26eebed",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「オンボーディング」の記事",
   "chips": [
    "18本"
   ]
@@ -1768,15 +1768,6 @@
   ]
  },
  {
-  "name": "tag-73316fb5f5",
-  "pillar": "hikaku",
-  "pill": "タグ",
-  "title": "「料金プラン」の記事",
-  "chips": [
-   "14本"
-  ]
- },
- {
   "name": "tag-0769abcaef",
   "pillar": "hikaku",
   "pill": "タグ",
@@ -1889,6 +1880,15 @@
   "pillar": "hikaku",
   "pill": "タグ",
   "title": "「予算」の記事",
+  "chips": [
+   "13本"
+  ]
+ },
+ {
+  "name": "tag-73316fb5f5",
+  "pillar": "hikaku",
+  "pill": "タグ",
+  "title": "「料金プラン」の記事",
   "chips": [
    "13本"
   ]
